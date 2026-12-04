@@ -62,7 +62,7 @@ TYT.topic({
     },
     {
       h: "Bağlaç: sözleri ve cümleleri bağlar",
-      body: "**Bağlaçlar**, eş görevli sözcükleri, söz öbeklerini ya da cümleleri birbirine bağlayan ve aralarında anlam ilişkisi kuran sözcüklerdir. Cümleden çıkarıldıklarında cümle genellikle kurallı kalır ama anlam daralır ya da değişir.\n\n| Anlam ilişkisi | Bağlaçlar |\n| --- | --- |\n| Ekleme, eşitlik | ve, ile, de, hem…hem, hatta |\n| Karşıtlık | ama, fakat, ancak, yalnız, oysa, hâlbuki |\n| Seçenek | ya…ya, ya da, veya, yahut, ister…ister |\n| Olumsuzluk | ne…ne |\n| Neden, gerekçe | çünkü, madem, zira |\n| Açıklama | yani, ki |\n\n> Dikkat: “Ne…ne” bağlacı cümleye olumsuz anlam katar; bu yüzden yüklem **olumlu** kalmalıdır: “Ne aradı ne sordu.” Yüklemi olumsuz yapmak anlatım bozukluğudur.\n\n**“De” bağlacı** her zaman ayrı yazılır ve “te, ta” biçimine girmez. Farklı anlamlar katabilir: ekleme (“Ben de geleceğim.”), karşıtlık (“Aradım da açmadı.”), sitem (“Söyledim de dinledin mi?”), pekiştirme (“Güzel de bir ev almışlar.”)."
+      body: "**Bağlaçlar**, eş görevli sözcükleri, söz öbeklerini ya da cümleleri birbirine bağlayan ve aralarında anlam ilişkisi kuran sözcüklerdir. Cümleden çıkarıldıklarında cümle genellikle kurallı kalır ama anlam daralır ya da değişir.\n\n| Anlam ilişkisi | Bağlaçlar |\n| --- | --- |\n| Ekleme, eşitlik | ve, ile, de, hem…hem, hatta |\n| Karşıtlık | ama, fakat, ancak, yalnız, oysa, hâlbuki |\n| Seçenek | ya…ya, ya da, veya, yahut, ister…ister |\n| Olumsuzluk | ne…ne |\n| Neden, gerekçe | çünkü, madem, zira |\n| Açıklama | yani, ki |\n\n> Dikkat: “Ne…ne” bağlacı cümleye olumsuz anlam katar; bu yüzden yüklem **olumlu** kalmalıdır: “Ne aradı ne sordu.” Yüklemi olumsuz yapmak anlatım bozukluğudur.\n\n**“De” bağlacı** her zaman ayrı yazılır ve “te, ta” biçimine girmez. Farklı anlamlar katabilir: ekleme (“Ben de geleceğim.”), karşıtlık (“Aradım da açmadı.”), sitem (“Söyledim de dinledin mi?”), pekiştirme (“Güzel de bir ev almışlar.”).\n\n**“Ki” bağlacı** da ayrı yazılır: “Duydum ki taşınıyormuşsun.” Yalnızca kalıplaşmış birkaç sözcükte bitişiktir: belki, çünkü, hâlbuki, mademki, meğerki, oysaki, sanki."
     },
     {
       h: "Edat mı, bağlaç mı? Üç kritik ayrım",
@@ -173,7 +173,7 @@ TYT.topic({
       type: "bullets",
       title: "Edatlar hangi hâli ister?",
       items: ["Yalın ya da ilgi: gibi, için, kadar, ile", "Yönelme: göre, doğru, karşı, rağmen", "Ayrılma: beri, dolayı, ötürü, itibaren"],
-      say: "Edatlar kendinden önceki sözcükle bir öbek kurar ve ondan belli bir hâl ister. Gibi, için, kadar ve ile yalın hâldeki sözcükle gelir. Göre, doğru ve karşı yönelme hâli ister. Beri, dolayı ve ötürü ise ayrılma hâlindeki sözcükle kullanılır."
+      say: "Edatlar kendinden önceki sözcükle bir öbek kurar ve ondan belli bir hâl ister. Gibi, için, kadar ve ile yalın ya da ilgi hâlindeki sözcükle gelir. Göre, doğru ve karşı yönelme hâli ister. Beri, dolayı ve ötürü ise ayrılma hâlindeki sözcükle kullanılır."
     },
     {
       type: "bullets",
@@ -190,7 +190,7 @@ TYT.topic({
     },
     {
       type: "example",
-      title: "Ancak'ın iki yüzü",
+      title: "“Ancak” sözcüğünün iki yüzü",
       q: "I. Bu kapıyı ancak bu anahtar açar.\nII. Bilet almak istedik, ancak gişe kapanmıştı.",
       a: "I. “sadece” anlamında → edat\nII. “ama” anlamında → bağlaç",
       say: "Birinci cümlede ancak, sadece anlamında kullanılmış ve bir ögeyi sınırlamış; bu yüzden edattır. İkinci cümlede ise ama anlamında iki cümleyi bağlamış; bu da onu bağlaç yapar. Yalnız sözcüğü için de aynı yolu izleyebilirsin."
@@ -231,7 +231,7 @@ TYT.topic({
     },
     {
       h: "Kip ve kişi: fiil nasıl çekimlenir?",
-      body: "Çekimli bir fiil, yargı bildiren parçalardan oluşur:\n\n`kök ya da gövde + kip eki + kişi eki` → gel-ecek-sin\n\n**Kip**, fiilin zamanını ya da dilek, gereklilik, istek gibi anlamını gösterir. Kipler iki gruptur: zaman bildiren **haber (bildirme) kipleri** ve tasarlanan bir durumu bildiren **dilek (tasarlama) kipleri**.\n\n| Kip | Ek | Örnek |\n| --- | --- | --- |\n| Görülen geçmiş (haber) | -dı | geldi |\n| Öğrenilen geçmiş (haber) | -mış | gelmiş |\n| Şimdiki zaman (haber) | -yor, -makta | geliyor |\n| Gelecek zaman (haber) | -acak | gelecek |\n| Geniş zaman (haber) | -r, -ar, -ır; olumsuzu -maz | gelir, gelmez |\n| Gereklilik (dilek) | -malı | gelmeli |\n| Dilek-şart (dilek) | -sa | gelse |\n| İstek (dilek) | -a | gele |\n| Emir (dilek) | eki yok | gel |\n\n**Kişi ekleri** işi kimin yaptığını gösterir. Görülen geçmiş zaman ve dilek-şart kipi iyelik kökenli kişi ekleri alır (geldim, geldik; gelsem, gelsek); diğer kiplerde zamir kökenli ekler kullanılır (geliyorum, geliriz). Emir kipinin birinci kişisi yoktur; ikinci tekil kişide ek kullanılmaz: gel, gelsin, gelin, gelsinler."
+      body: "Çekimli bir fiil, yargı bildiren parçalardan oluşur:\n\n`kök ya da gövde + kip eki + kişi eki` → gel-ecek-sin\n\n**Kip**, fiilin zamanını ya da dilek, gereklilik, istek gibi anlamını gösterir. Kipler iki gruptur: zaman bildiren **haber (bildirme) kipleri** ve tasarlanan bir durumu bildiren **dilek (tasarlama) kipleri**.\n\n| Kip | Ek | Örnek |\n| --- | --- | --- |\n| Görülen geçmiş (haber) | -dı | geldi |\n| Öğrenilen geçmiş (haber) | -mış | gelmiş |\n| Şimdiki zaman (haber) | -yor, -makta | geliyor |\n| Gelecek zaman (haber) | -acak | gelecek |\n| Geniş zaman (haber) | -r, -ar, -ır; olumsuzu -maz | gelir, gelmez |\n| Gereklilik (dilek) | -malı | gelmeli |\n| Dilek-şart (dilek) | -sa | gelse |\n| İstek (dilek) | -a | gele |\n| Emir (dilek) | eki yok | gel |\n\n**Kişi ekleri** işi kimin yaptığını gösterir. Görülen geçmiş zaman ve dilek-şart kipi iyelik kökenli kişi ekleri alır (geldim, geldik; gelsem, gelsek); diğer haber kiplerinde ve gereklilik kipinde zamir kökenli ekler kullanılır (geliyorum, geliriz, gelmeliyim). İstek ve emir kiplerinin kendine özgü kişi ekleri vardır (geleyim, gelelim; gelsin, gelin). Emir kipinin birinci kişisi yoktur; ikinci tekil kişide ek kullanılmaz: gel, gelsin, gelin, gelsinler."
     },
     {
       h: "Kiplerin anlam ayrıntıları",
@@ -259,7 +259,7 @@ TYT.topic({
   pitfalls: [
     "Ekin biçimine bakıp bağlamı atlamak: “Yarın geliyor.” cümlesinde anlam gelecek zamandır.",
     "Durum ile oluş fiillerini karıştırmak: uyumak durum, acıkmak oluş fiilidir.",
-    "Her “-mış”ı öğrenilen geçmiş kip eki sanmak: “pişmiş yemek” sıfat-fiil, “gelmişti” birleşik zamanlı fiildir.",
+    "Her “-mış”ı öğrenilen geçmiş kip eki sanmak: “pişmiş yemek” sözcüğünde sıfat-fiil eki, “hastaymış” sözcüğünde ek fiilin rivayet biçimidir.",
     "Geniş zamanı şimdiki zamanla karıştırmak: geniş zaman her zaman geçerli olanı ya da alışkanlığı anlatır."
   ],
   examples: [
@@ -412,7 +412,7 @@ TYT.topic({
     },
     {
       h: "Yapısına göre fiiller ve birleşik fiiller",
-      body: "Fiiller yapıca **basit** (gelmek, yazmak), **türemiş** (yaşlanmak, sulamak) ve **birleşik** olabilir. Birleşik fiiller üç yolla kurulur:\n\n1. **Yardımcı fiille kurulanlar:** İsim + etmek, olmak, eylemek, kılmak: yardım etmek, hasta olmak, namaz kılmak. Birleşirken ses düşmesi ya da ses türemesi olursa **bitişik**, olmazsa **ayrı** yazılır: affetmek, hissetmek, kaybolmak, sabretmek; ama yardım etmek, kabul etmek, terk etmek.\n2. **Kurallı birleşik fiiller:** Fiil + zarf-fiil eki (-a, -e, -ı, -i) + yardımcı fiil. Her zaman **bitişik** yazılır:\n\n| Tür | Yardımcı fiil | Örnek |\n| --- | --- | --- |\n| Yeterlilik | bilmek (olumsuzu -ama) | gelebilmek, gelememek |\n| Tezlik | vermek | gidivermek |\n| Süreklilik | durmak, kalmak, gelmek | yazadurmak, bakakalmak, süregelmek |\n| Yaklaşma | yazmak | düşeyazmak |\n\n3. **Anlamca kaynaşmış birleşik fiiller:** Deyim kökenlidir ve ayrı yazılır: göz atmak, kulak vermek, el koymak."
+      body: "Fiiller yapıca **basit** (gelmek, yazmak), **türemiş** (yaşlanmak, sulamak) ve **birleşik** olabilir. Birleşik fiiller üç yolla kurulur:\n\n1. **Yardımcı fiille kurulanlar:** İsim + etmek, olmak, eylemek, kılmak: yardım etmek, hasta olmak, namaz kılmak. Birleşirken ses düşmesi ya da ses türemesi olursa **bitişik**, olmazsa **ayrı** yazılır: affetmek, hissetmek, kaybolmak, sabretmek; ama yardım etmek, kabul etmek, terk etmek.\n2. **Kurallı birleşik fiiller:** Fiil + zarf-fiil eki (-a, -e, -ı, -i) + yardımcı fiil. Her zaman **bitişik** yazılır:\n\n| Tür | Yardımcı fiil | Örnek |\n| --- | --- | --- |\n| Yeterlilik | bilmek (olumsuzu -ama) | gelebilmek, gelememek |\n| Tezlik | vermek | gidivermek |\n| Süreklilik | durmak, kalmak, gelmek | yazadurmak, bakakalmak, süregelmek |\n| Yaklaşma | yazmak | düşeyazmak |\n\n3. **Anlamca kaynaşmış birleşik fiiller:** Deyim kökenlidir ve ayrı yazılır: göz atmak, kulak vermek, el koymak. Kalıplaşmış birkaç fiil ise bitişik yazılır: vazgeçmek, başvurmak."
     },
     {
       h: "Bağlamda birleşik zamanlar",
@@ -1088,7 +1088,7 @@ TYT.topic({
     },
     {
       h: "Anlamına göre cümleler",
-      body: "**Olumlu ve olumsuz cümleler:** Olumsuzluk -ma eki, “değil”, “yok” ve “ne…ne” bağlacıyla sağlanır. TYT, yapı ile anlamın ayrıştığı cümleleri sever:\n\n- Yapıca olumsuz, anlamca olumlu: “Bu filmi izlemeyen kalmadı.” (herkes izledi), “Seni özlemedim değil.”\n- Yapıca olumlu, anlamca olumsuz: “Ne aradı ne sordu.”, “Bu işi ben mi yapacağım?” (yapmam)\n\n**Soru cümleleri:** Soru eki “mı” ya da soru sözcükleriyle kurulur. Soru biçiminde olup soru anlamı taşımayan cümleler de vardır: “Kim sevmez baharı?” (herkes sever). Soru eki pekiştirme de yapabilir: “Güzel mi güzel bir ev.”\n\n**Emir, istek, şart ve ünlem cümleleri** ise yüklemin kipine ya da cümlenin duygusuna göre adlandırılır: “Kapıyı kapat.”, “Keşke gelse.”, “Ne güzel bir gün!”"
+      body: "**Olumlu ve olumsuz cümleler:** Yapıca olumsuzluk -ma eki, “değil” ve “yok” ile sağlanır; “ne…ne” bağlacı ise yüklemi olumlu bırakıp cümleye anlamca olumsuzluk katar. TYT, yapı ile anlamın ayrıştığı cümleleri sever:\n\n- Yapıca olumsuz, anlamca olumlu: “Bu filmi izlemeyen kalmadı.” (herkes izledi), “Seni özlemedim değil.”\n- Yapıca olumlu, anlamca olumsuz: “Ne aradı ne sordu.”, “Bu işi ben mi yapacağım?” (yapmam)\n\n**Soru cümleleri:** Soru eki “mı” ya da soru sözcükleriyle kurulur. Soru biçiminde olup soru anlamı taşımayan cümleler de vardır: “Kim sevmez baharı?” (herkes sever). Soru eki pekiştirme de yapabilir: “Güzel mi güzel bir ev.”\n\n**Emir, istek, şart ve ünlem cümleleri** ise yüklemin kipine ya da cümlenin duygusuna göre adlandırılır: “Kapıyı kapat.”, “Keşke gelse.”, “Ne güzel bir gün!”"
     },
     {
       h: "Yapısına göre: basit ve birleşik cümle",

@@ -36,7 +36,7 @@ TYT.topic({
     },
     {
       h: "Canlıların ortak özellikleri",
-      body: "- **Hücresel yapı:** Bütün canlılar bir ya da daha fazla hücreden oluşur. Hücre, yaşamın en küçük birimidir.\n- **Düzenli yapı (organizasyon):** Çok hücrelilerde hücre → doku → organ → sistem → organizma düzeni vardır.\n- **Kalıtsal madde:** Bütün hücrelerde DNA bulunur ve özellikler yeni bireylere aktarılır.\n- **Beslenme:** Ototroflar besinini kendisi üretir (fotosentez ya da kemosentez); heterotroflar hazır alır.\n- **Hücresel solunum ve ATP:** Her canlı besinlerdeki enerjiyi solunumla ATP'ye aktarır ve ATP'yi kullanır.\n- **Boşaltım:** Metabolizma sonucu oluşan atıklar uzaklaştırılır.\n- **Uyarılara tepki:** Küstüm otunun dokunulunca yapraklarını kapatması buna örnektir.\n- **Homeostazi:** İç ortam (vücut sıcaklığı, kan şekeri, su-tuz dengesi) belirli sınırlar içinde tutulur.\n- **Büyüme-gelişme, hareket, üreme ve adaptasyon:** Bitkiler yer değiştirmez ama organlarını ışığa yöneltir; hücrelerinde sitoplazma hareketi vardır.\n\n> Dikkat: Üreme, türün devamı için gereklidir ama bireyin yaşaması için zorunlu değildir. Kısır bir katır da canlıdır."
+      body: "- **Hücresel yapı:** Bütün canlılar bir ya da daha fazla hücreden oluşur. Hücre, yaşamın en küçük birimidir.\n- **Düzenli yapı (organizasyon):** Çok hücrelilerde hücre → doku → organ → sistem → organizma düzeni vardır.\n- **Kalıtsal madde:** Bütün canlılarda kalıtsal madde olarak DNA bulunur ve özellikler yeni bireylere aktarılır.\n- **Beslenme:** Ototroflar besinini kendisi üretir (fotosentez ya da kemosentez); heterotroflar hazır alır.\n- **Hücresel solunum ve ATP:** Her canlı besinlerdeki enerjiyi solunumla ATP'ye aktarır ve ATP'yi kullanır.\n- **Boşaltım:** Metabolizma sonucu oluşan atıklar uzaklaştırılır.\n- **Uyarılara tepki:** Küstüm otunun dokunulunca yapraklarını kapatması buna örnektir.\n- **Homeostazi:** İç ortam (vücut sıcaklığı, kan şekeri, su-tuz dengesi) belirli sınırlar içinde tutulur.\n- **Büyüme-gelişme, hareket, üreme ve adaptasyon:** Bitkiler yer değiştirmez ama organlarını ışığa yöneltir; hücrelerinde sitoplazma hareketi vardır.\n\n> Dikkat: Üreme, türün devamı için gereklidir ama bireyin yaşaması için zorunlu değildir. Kısır bir katır da canlıdır."
     },
     {
       h: "Metabolizma: özümleme ve yıkım",
@@ -193,7 +193,7 @@ TYT.topic({
     },
     {
       h: "Asitler, bazlar, tuzlar ve pH",
-      body: "Suda çözündüğünde ortama **H⁺ iyonu** veren maddelere asit, **OH⁻ iyonu** veren maddelere baz denir. Ortamın asitlik derecesi **pH** ile ölçülür: pH 7 nötr, 7'nin altı asidik, üstü baziktir. pH ölçeği logaritmiktir; pH'nin **1 birim azalması H⁺ derişiminin 10 kat artması** demektir.\n\nVücudumuzdaki bölmelerin pH'si farklıdır: Mide özsuyunun pH'si yaklaşık 2'dir (hidroklorik asit), kanın pH'si 7,35–7,45 arasındadır, ince bağırsaktaki ortam ise hafif baziktir. Her enzim belirli bir pH'de en iyi çalıştığı için pH'nin korunması hayati önemdedir. Kandaki **tampon sistemler** (ör. bikarbonat tamponu) pH'nin ani değişmesini önler.\n\nAsit ile baz tepkimeye girdiğinde **tuz ve su** oluşur (nötrleşme). Tuzlar suda iyonlarına ayrışır; hücre içi ve dışı arasındaki iyon farkı osmotik basıncı ve sinir iletimini belirler.\n\n> Bağlam: Hastanede damar yoluyla verilen serum fizyolojik, yaklaşık %0,9'luk sodyum klorür çözeltisidir. Kan plazmasıyla aynı yoğunlukta olduğu için alyuvarlar ne şişer ne de büzülür."
+      body: "Suda çözündüğünde ortama **H⁺ iyonu** veren maddelere asit, **OH⁻ iyonu** veren maddelere baz denir. Ortamın asitlik derecesi **pH** ile ölçülür: pH 7 nötr, 7'nin altı asidik, üstü baziktir. pH ölçeği logaritmiktir; pH'nin **1 birim azalması H⁺ derişiminin 10 kat artması** demektir.\n\nVücudumuzdaki bölmelerin pH'si farklıdır: Mide özsuyunun pH'si yaklaşık 2'dir (hidroklorik asit), kanın pH'si 7,35–7,45 arasındadır, ince bağırsaktaki ortam ise hafif baziktir. Her enzim belirli bir pH'de en iyi çalıştığı için pH'nin korunması hayati önemdedir. Kandaki **tampon sistemler** (ör. bikarbonat tamponu) pH'nin ani değişmesini önler.\n\nAsit ile baz tepkimeye girdiğinde **tuz ve su** oluşur (nötrleşme). Tuzlar suda iyonlarına ayrışır; hücre içi ve dışı arasındaki iyon farkı osmotik basıncı ve sinir iletimini belirler.\n\n> Bağlam: Hastanede damar yoluyla verilen serum fizyolojik, yaklaşık %0,9'luk sodyum klorür çözeltisidir. Kan plazmasıyla izotonik olduğu, yani aynı derişimde çözünmüş madde içerdiği için alyuvarlar ne şişer ne de büzülür."
     }
   ],
   keyPoints: [
@@ -744,11 +744,11 @@ TYT.topic({
   sections: [
     {
       h: "Hücre teorisi",
-      body: "Hücrenin keşfi mikroskobun gelişmesiyle mümkün oldu. **Robert Hooke** 1665'te şişe mantarı kesitinde gördüğü boşluklara \"hücre\" adını verdi; aslında gördüğü, ölü hücrelerin çeperleriydi. **Leeuwenhoek** geliştirdiği mercekle canlı mikroorganizmaları ilk gözlemleyenlerdendir. **Schleiden** bitkilerin, **Schwann** hayvanların hücrelerden oluştuğunu ileri sürdü; **Virchow** ise her hücrenin var olan bir hücreden oluştuğunu ekledi. Böylece hücre teorisi şekillendi:\n\n1. Bütün canlılar bir ya da daha fazla hücreden oluşur.\n2. Hücre, canlının yapısal ve işlevsel birimidir.\n3. Hücreler, var olan hücrelerin bölünmesiyle oluşur.\n\n> Hücre teorisinin gelişimi, teknolojinin bilimsel bilgiyi nasıl değiştirdiğine iyi bir örnektir."
+      body: "Hücrenin keşfi mikroskobun gelişmesiyle mümkün oldu. **Robert Hooke** 1665'te şişe mantarı kesitinde gördüğü boşluklara \"hücre\" adını verdi; aslında gördüğü, ölü hücrelerin çeperleriydi. **Leeuwenhoek** geliştirdiği mercekle canlı mikroorganizmaları ilk gözlemleyenlerdendir. **Schleiden** bitkilerin, **Schwann** hayvanların hücrelerden oluştuğunu ileri sürdü; **Virchow** ise her hücrenin var olan bir hücreden oluştuğunu ekledi. Böylece hücre teorisi şekillendi:\n\n1. Bütün canlılar bir ya da daha fazla hücreden oluşur.\n2. Hücre, canlının yapısal ve işlevsel birimidir; yaşamsal olaylar hücrelerde gerçekleşir.\n3. Hücreler, var olan hücrelerin bölünmesiyle oluşur.\n\n> Hücre teorisinin gelişimi, teknolojinin bilimsel bilgiyi nasıl değiştirdiğine iyi bir örnektir."
     },
     {
       h: "Prokaryot ve ökaryot hücreler",
-      body: "Bütün hücrelerde **hücre zarı, sitoplazma, ribozom, DNA ve RNA** bulunur. Farklar çekirdekte ve zarlı organellerdedir:\n\n| Özellik | Prokaryot | Ökaryot |\n| --- | --- | --- |\n| Çekirdek zarı | Yok, DNA sitoplazmada | Var |\n| Zarlı organel | Yok | Var (mitokondri, ER, Golgi …) |\n| DNA | Genellikle tek ve halkasal; plazmit olabilir | Doğrusal, çok sayıda kromozom |\n| Ribozom | Var (daha küçük) | Var |\n| Örnek | Bakteriler, arkeler | Protistler, mantarlar, bitkiler, hayvanlar |\n\nProkaryotlarda zarlı organel olmadığı hâlde oksijenli solunum ya da fotosentez yapan türler vardır; bu olaylar için gerekli enzimler hücre zarında ve sitoplazmada bulunur."
+      body: "Bütün hücrelerde **hücre zarı, sitoplazma, ribozom, DNA ve RNA** bulunur. Farklar çekirdekte ve zarlı organellerdedir:\n\n| Özellik | Prokaryot | Ökaryot |\n| --- | --- | --- |\n| Çekirdek zarı | Yok, DNA sitoplazmada | Var |\n| Zarlı organel | Yok | Var (mitokondri, ER, Golgi …) |\n| DNA | Genellikle tek ve halkasal; plazmit olabilir | Doğrusal, çok sayıda kromozom |\n| Ribozom | Var (daha küçük) | Var |\n| Örnek | Bakteriler, arkeler | Protistler, mantarlar, bitkiler, hayvanlar |\n\nProkaryotlarda zarlı organel olmadığı hâlde oksijenli solunum ya da fotosentez yapan türler vardır; bu olaylar için gerekli enzimler hücre zarında ve sitoplazmada bulunur.\n\n> Dikkat: Olgun memeli alyuvarı gibi gelişirken çekirdeğini ve organellerini kaybeden özelleşmiş hücreler, bu genellemenin istisnasıdır."
     },
     {
       h: "Hücre zarı: akıcı-mozaik model",
@@ -893,7 +893,7 @@ TYT.topic({
     },
     {
       h: "Zarsız organeller: ribozom ve sentrozom",
-      body: "- **Ribozom:** rRNA ve proteinden oluşan, büyük ve küçük iki alt birimli organeldir. **Bütün hücrelerde** bulunur ve **protein sentezi** yapar. Sitoplazmada serbest hâlde ya da granüllü ER'ye bağlı bulunur; mitokondri ve kloroplastın da kendi ribozomları vardır.\n- **Sentrozom:** Birbirine dik iki sentriolden oluşur ve hayvan hücrelerinde bulunur. Hücre bölünmesinde iğ ipliklerinin oluşumunu yönetir; sil ve kamçının temelindeki yapıları oluşturur. **Çiçekli bitki hücrelerinde sentrozom bulunmaz**; bu hücrelerde iğ iplikleri sentrozom olmadan oluşur."
+      body: "- **Ribozom:** rRNA ve proteinden oluşan, büyük ve küçük iki alt birimli organeldir. Prokaryot ve ökaryot **bütün hücrelerde** bulunur (olgun memeli alyuvarı gibi özelleşmiş hücreler hariç) ve **protein sentezi** yapar. Sitoplazmada serbest hâlde ya da granüllü ER'ye bağlı bulunur; mitokondri ve kloroplastın da kendi ribozomları vardır.\n- **Sentrozom:** Birbirine dik iki sentriolden oluşur ve hayvan hücrelerinde bulunur. Hücre bölünmesinde iğ ipliklerinin oluşumunu yönetir; sil ve kamçının temelindeki yapıları oluşturur. **Çiçekli bitki hücrelerinde sentrozom bulunmaz**; bu hücrelerde iğ iplikleri sentrozom olmadan oluşur."
     },
     {
       h: "Zarlı organeller: üretim ve paketleme hattı",
@@ -980,13 +980,13 @@ TYT.topic({
       type: "steps",
       title: "Salgı proteininin yolu",
       items: ["Ribozomda sentez", "Granüllü ER'de işlenme ve taşınma", "Golgi'de paketleme", "Salgı keseciği", "Ekzositozla hücre dışına"],
-      say: "Bir sindirim enzimi önce granüllü ER'ye bağlı ribozomlarda yapılır. ER kanallarıyla Golgi cisimciğine taşınır. Golgi onu paketler ve salgı keseciğine yerleştirir. Kesecik hücre zarıyla kaynaşır ve enzim ekzositozla dışarı verilir."
+      say: "Bir sindirim enzimi önce granüllü endoplazmik retikuluma bağlı ribozomlarda yapılır. Endoplazmik retikulum kanallarıyla Golgi cisimciğine taşınır. Golgi onu paketler ve salgı keseciğine yerleştirir. Kesecik hücre zarıyla kaynaşır ve enzim ekzositozla dışarı verilir."
     },
     {
       type: "bullets",
       title: "Diğer zarlı organeller",
       items: ["Granülsüz ER: lipit, steroid, zehir giderme", "Lizozom: hücre içi sindirim", "Merkezi koful: depolama ve turgor", "Kontraktil koful: fazla suyu atar"],
-      say: "Granülsüz ER lipit ve steroid hormon üretir, karaciğerde zararlı maddeleri etkisizleştirir. Lizozom sindirim enzimleri taşır ve yıpranmış organelleri parçalar. Bitkilerdeki büyük merkezi koful su ve pigment depolar, hücreye dolgunluk verir."
+      say: "Granülsüz endoplazmik retikulum lipit ve steroid hormon üretir, karaciğerde zararlı maddeleri etkisizleştirir. Lizozom sindirim enzimleri taşır ve yıpranmış organelleri parçalar. Bitkilerdeki büyük merkezi koful su ve pigment depolar, hücreye dolgunluk verir."
     },
     {
       type: "compare",
@@ -1005,7 +1005,7 @@ TYT.topic({
       type: "summary",
       title: "Akılda kalsın",
       items: ["Ribozom her hücrede", "Sentrozom çiçekli bitkide yok", "Ribozom → ER → Golgi → kesecik", "Mitokondri ve kloroplastın kendi DNA'sı var", "Yönetim çekirdekte"],
-      say: "Özetleyelim. Ribozom her hücrede bulunur, sentrozom çiçekli bitkilerde yoktur. Salgı proteinleri ribozom, ER, Golgi ve kesecik yolunu izler. Mitokondri ve kloroplast kendi DNA'larını taşır. Şimdi mini testle kendini dene!"
+      say: "Özetleyelim. Ribozom her hücrede bulunur, sentrozom çiçekli bitkilerde yoktur. Salgı proteinleri ribozom, endoplazmik retikulum, Golgi ve kesecik yolunu izler. Mitokondri ve kloroplast kendi DNA'larını taşır. Şimdi mini testle kendini dene!"
     }
   ]
 });
@@ -1070,7 +1070,7 @@ TYT.topic({
     "İkili adlandırmadaki ikinci sözcüğün tek başına türü belirttiğini düşünmek.",
     "Endosporu bir üreme yolu sanmak.",
     "Virüslerin hem DNA hem RNA taşıdığını düşünmek.",
-    "Arkeleri, prokaryot oldukları için bakterilerle aynı gruba koymak."
+    "Arkeleri, prokaryot oldukları için bakterilerle aynı âlemde sanmak; çeper ve zar yapıları farklıdır."
   ],
   examples: [
     {
