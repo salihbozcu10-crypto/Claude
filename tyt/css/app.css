@@ -417,3 +417,7 @@ details[open] > summary { margin-bottom: 4px; }
 .pn a svg { flex: none; width: 18px; height: 18px; }
 .pn .pn-r { justify-content: flex-end; text-align: right; grid-column: 2; }
 @media (max-width: 520px) { .pn { grid-template-columns: 1fr; } .pn .pn-r { grid-column: auto; } .pn > span:empty { display: none; } }
+
+/* Uzun Maarif program etiketi: telefonda satır atlasın */
+.chip { max-width: 100%; }
+.chip.maarif { white-space: normal; border-radius: 12px; line-height: 1.35; padding: 5px 10px; overflow-wrap: anywhere; }

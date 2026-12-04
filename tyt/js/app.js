@@ -398,7 +398,7 @@
           '<p class="summary">' + MD.inline(t.summary) + "</p>" +
           '<div class="row"><span class="chip s">' + esc(s.name) + '</span><span class="chip tnum">~' + t.minutes + " dk</span><span class=\"chip\">" + LEVEL[t.level] + '</span><span class="chip">TYT sıklığı ' + stars(t.freq) + "</span>" +
             (u.grade ? '<span class="chip">' + (u.grade >= 9 ? u.grade + ". sınıf" : "Ortaokul temeli") + "</span>" : "") +
-            (u.maarif ? '<span class="chip acc" title="Maarif Modeli öğretim programındaki yeri">Maarif: ' + esc(u.maarif) + "</span>" : "") +
+            (u.maarif ? '<span class="chip acc maarif" title="Maarif Modeli öğretim programındaki yeri">Maarif: ' + esc(u.maarif) + "</span>" : "") +
           "</div>" +
         "</header>" +
         '<div id="steps"></div>' +
