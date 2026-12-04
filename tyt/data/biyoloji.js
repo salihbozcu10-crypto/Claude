@@ -352,7 +352,7 @@ TYT.topic({
     "Glikojenin bitkilerde depolandığını düşünmek; bitkilerde depo polisakkarit nişastadır.",
     "Hidrolizde ATP harcandığını sanmak; hidroliz için enzim ve su yeterlidir.",
     "Sükrozun Benedict testinde renk verdiğini düşünmek.",
-    "Bitkisel her yağın doymamış olduğunu sanmak (hindistan cevizi yağı istisnadır)."
+    "Bitkisel her yağın doymamış olduğunu sanmak (Hindistan cevizi yağı istisnadır)."
   ],
   examples: [
     {
@@ -1616,7 +1616,7 @@ TYT.topic({
     },
     {
       h: "Soy ağacı analizi",
-      body: "Soy ağaçlarında kareler erkekleri, daireler kadınları gösterir; karakteri taşıyan bireylerin simgesi koyu boyanır. Yatay çizgi eşleri, eşlerden inen dikey çizgi çocukları birleştirir. Analiz için şu sırayla düşün:\n\n1. **Baskın mı, çekinik mi?** Fenotipi aynı iki ebeveynden farklı fenotipte bir çocuk doğmuşsa çocuktaki özellik **çekiniktir** ve iki ebeveyn de heterozigottur.\n2. **X'e bağlı çekinik olabilir mi?** Karakteri gösteren bir kızın babası ya da karakteri gösteren bir annenin oğlu normalse karakter X'e bağlı çekinik **olamaz**.\n3. **Y'ye bağlı olabilir mi?** Kadınlarda görülüyorsa ya da karakteri gösteren babanın normal bir oğlu varsa olamaz.\n\nÖrneğin normal bir anne ile babanın karakteri gösteren bir kızı varsa karakter çekiniktir; baba normal olduğu için X'e bağlı olamaz, demek ki **otozomal çekiniktir**.\n\n> TYT'de nasıl sorulur? Soy ağacı metinle ya da şekille verilir; karakterin kalıtım şekli, bir bireyin kesin genotipi ya da bir çocuğun karakteri gösterme olasılığı sorulur."
+      body: "Soy ağaçlarında kareler erkekleri, daireler kadınları gösterir; karakteri taşıyan bireylerin simgesi koyu boyanır. Yatay çizgi eşleri, eşlerden inen dikey çizgi çocukları birleştirir. Analiz için şu sırayla düşün:\n\n1. **Baskın mı, çekinik mi?** Fenotipi aynı iki ebeveynden farklı fenotipte bir çocuk doğmuşsa çocuktaki özellik **çekiniktir**; karakter otozomal ise iki ebeveyn de heterozigottur.\n2. **X'e bağlı çekinik olabilir mi?** Karakteri gösteren bir kızın babası ya da karakteri gösteren bir annenin oğlu normalse karakter X'e bağlı çekinik **olamaz**.\n3. **Y'ye bağlı olabilir mi?** Kadınlarda görülüyorsa ya da karakteri gösteren babanın normal bir oğlu varsa olamaz.\n\nÖrneğin normal bir anne ile babanın karakteri gösteren bir kızı varsa karakter çekiniktir; baba normal olduğu için X'e bağlı olamaz, demek ki **otozomal çekiniktir**.\n\n> TYT'de nasıl sorulur? Soy ağacı metinle ya da şekille verilir; karakterin kalıtım şekli, bir bireyin kesin genotipi ya da bir çocuğun karakteri gösterme olasılığı sorulur."
     }
   ],
   keyPoints: [
