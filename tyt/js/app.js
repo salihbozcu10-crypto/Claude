@@ -426,9 +426,9 @@
         "</section>" +
         '<section id="v-quiz" class="stack"><div class="card-head" style="margin:0"><h2>Mini test</h2><span class="muted small">Optik formdaki gibi işaretle; net = doğru − yanlış ÷ 4</span></div><div id="quiz"></div></section>' +
         '<section id="v-notes" class="card"><h3 style="margin-bottom:10px">Notlarım</h3><textarea id="note-' + id + '" data-act="note" data-id="' + id + '" placeholder="Bu konuda aklında tutmak istediklerin, formüller, kendi örneklerin…">' + esc(tp.notes || "") + '</textarea><p class="muted small" style="margin-top:6px">Notların otomatik kaydedilir.</p></section>' +
-        '<nav class="row" style="justify-content:space-between">' +
-          (prev ? '<a class="btn" href="#konu-' + prev.id + '">' + ICON.left + esc(prev.title) + "</a>" : "<span></span>") +
-          (next ? '<a class="btn" href="#konu-' + next.id + '">' + esc(next.title) + ICON.right + "</a>" : '<a class="btn" href="#ders-' + s.id + '">Ders sayfasına dön</a>') +
+        '<nav class="pn" aria-label="Konular arası geçiş">' +
+          (prev ? '<a class="pn-l" href="#konu-' + prev.id + '">' + ICON.left + '<span><small>Önceki konu</small>' + esc(prev.title) + "</span></a>" : "<span></span>") +
+          (next ? '<a class="pn-r" href="#konu-' + next.id + '"><span><small>Sonraki konu</small>' + esc(next.title) + "</span>" + ICON.right + "</a>" : '<a class="pn-r" href="#ders-' + s.id + '"><span><small>Ünite bitti</small>Ders sayfasına dön</span>' + ICON.right + "</a>") +
         "</nav>" +
       "</article>";
 

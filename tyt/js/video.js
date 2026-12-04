@@ -134,18 +134,16 @@
     var engine = "silent";
 
     var totalWords = scenes.reduce(function (a, s) { return a + words(s.say); }, 0);
-    var mins = Math.max(1, Math.round(totalWords / 2.5 / 60));
+    var mins = Math.max(1, Math.ceil(totalWords / 2.5 / 60));
 
     host.innerHTML =
       '<div class="player subj" style="--h:' + opts.hue + '">' +
         '<div class="stage" tabindex="-1">' +
-          '<div class="top"><span>AI Video Ders · ' + window.MD.esc(opts.subjectName) + '</span><span class="cnt tnum"></span></div>' +
+          '<div class="top"><span class="lbl"><span class="tutor" aria-hidden="true"><i></i></span>AI Video Ders · ' + window.MD.esc(opts.subjectName) + '</span><span class="cnt tnum"></span></div>' +
           '<div class="scene"></div>' +
-          '<div class="badge">Yapay zekâ anlatımı</div>' +
-          '<div class="tutor" aria-hidden="true"><i></i></div>' +
-          '<div class="caption" aria-live="polite"></div>' +
           '<button class="cover" type="button"><span>' + I.play + "Videoyu başlat · ~" + mins + " dk</span></button>" +
         "</div>" +
+        '<div class="caption" aria-live="polite"></div>' +
         '<div class="pctl">' +
           '<button type="button" data-a="toggle" aria-label="Oynat">' + I.play + "</button>" +
           '<button type="button" data-a="prev" aria-label="Önceki sahne">' + I.prev + "</button>" +
