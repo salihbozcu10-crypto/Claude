@@ -128,6 +128,17 @@ for (const t of registry.topics) {
   if (![1, 2, 3].includes(t.freq)) err(f, w, 'freq 1, 2 ya da 3 olmalı');
   if (!isStr(t.summary) || t.summary.length < 40 || t.summary.length > 320) err(f, w, 'summary 40–320 karakter olmalı');
   if (!Array.isArray(t.goals) || t.goals.length < 2 || t.goals.length > 5 || !t.goals.every(isStr)) err(f, w, 'goals 2–5 metin olmalı');
+  // Maarif bağlantısı: resmî öğrenme çıktıları (kod + metin) ve/veya dayanak açıklaması
+  const OUT_CODE = /^[A-ZÇĞİÖŞÜ]{2,5}(\.(9|10|11|12))?(\.?\d{1,2}){1,3}$/;
+  if (t.outcomes != null) {
+    if (!Array.isArray(t.outcomes) || t.outcomes.length > 10) err(f, w, 'outcomes en çok 10 ögelik dizi olmalı');
+    else t.outcomes.forEach((o, i) => {
+      if (!o || !isStr(o.code) || !OUT_CODE.test(o.code)) err(f, w, `outcomes[${i}].code resmî biçimde olmalı (örn. MAT.9.1.1, FİZ.10.2.3, TDE2.2)`);
+      if (!o || !isStr(o.text) || o.text.length < 10 || o.text.length > 320) err(f, w, `outcomes[${i}].text 10–320 karakter olmalı`);
+    });
+  }
+  if (t.basis != null && (!isStr(t.basis) || t.basis.length > 400)) err(f, w, 'basis en çok 400 karakterlik metin olmalı');
+  if (!(Array.isArray(t.outcomes) && t.outcomes.length) && !isStr(t.basis)) warn(f, w, 'Maarif bağlantısı yok: outcomes (resmî öğrenme çıktıları) ya da basis gerekli');
 
   if (!Array.isArray(t.sections) || t.sections.length < 3 || t.sections.length > 7) err(f, w, 'sections 3–7 bölüm olmalı');
   else {

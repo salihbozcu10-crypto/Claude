@@ -400,6 +400,11 @@
             (u.grade ? '<span class="chip">' + (u.grade >= 9 ? u.grade + ". sınıf" : "Ortaokul temeli") + "</span>" : "") +
             (u.maarif ? '<span class="chip acc maarif" title="Maarif Modeli öğretim programındaki yeri">Maarif: ' + esc(u.maarif) + "</span>" : "") +
           "</div>" +
+          ((t.outcomes && t.outcomes.length) || t.basis ?
+            '<details class="outcomes"><summary>Maarif öğrenme çıktıları' + (t.outcomes && t.outcomes.length ? " · " + t.outcomes.length : "") + "</summary>" +
+              (t.outcomes && t.outcomes.length ? "<ul>" + t.outcomes.map(function (o) { return '<li><code>' + esc(o.code) + "</code><span>" + esc(o.text) + "</span></li>"; }).join("") + "</ul>" : "") +
+              (t.basis ? '<p class="muted small">' + MD.inline(t.basis) + "</p>" : "") +
+            "</details>" : "") +
         "</header>" +
         '<div id="steps"></div>' +
         '<nav class="jump" aria-label="Konu bölümleri">' +
