@@ -676,7 +676,7 @@
   }
 
   /* ---------- Ayarlar ---------- */
-  var confirmReset = false;
+  var confirmReset = false, confirmDel = false;
   function viewSettings() {
     var st = S().settings;
     var prof = Store.profiles();
@@ -691,8 +691,10 @@
             '<div class="stack" style="gap:8px"><span class="field" style="font-weight:600;font-size:.9rem">Bu cihazdaki profiller</span><div class="row">' +
               prof.list.map(function (p) { return '<button class="btn sm' + (p.id === prof.current ? " primary" : "") + '" data-act="profile" data-id="' + p.id + '">' + esc(p.name || "Adsız profil") + "</button>"; }).join("") +
               '<button class="btn sm ghost" data-act="addprofile">+ Yeni profil</button>' +
-              (prof.list.length > 1 ? '<button class="btn sm ghost danger" data-act="delprofile">Bu profili sil</button>' : "") +
-            '</div><p class="muted small">Aynı cihazı kardeşinle ya da arkadaşınla kullanıyorsan herkes kendi profilinde kendi rutinini ve ilerlemesini tutar.</p></div>') +
+              (prof.list.length > 1 && !confirmDel ? '<button class="btn sm ghost danger" data-act="askdelprofile">Bu profili sil</button>' : "") +
+            "</div>" +
+            (prof.list.length > 1 && confirmDel ? '<div class="row"><span>"' + esc(S().name || "Adsız profil") + '" profilinin bütün ilerlemesi, planları ve notları silinecek.</span><button class="btn danger" data-act="delprofile">Evet, profili sil</button><button class="btn ghost" data-act="canceldelprofile">Vazgeç</button></div>' : "") +
+            '<p class="muted small">Aynı cihazı kardeşinle ya da arkadaşınla kullanıyorsan herkes kendi profilinde kendi rutinini ve ilerlemesini tutar.</p></div>') +
           "</div></section>" +
         '<section class="card"><div class="card-head"><h2>AI video sesi</h2></div><div class="stack">' +
           '<div class="seg" role="group" aria-label="Ses kaynağı">' + [["auto", "Otomatik"], ["claude", "Claude sesi"], ["browser", "Tarayıcı sesi"], ["silent", "Sessiz (alt yazı)"]].map(function (o) {
@@ -706,7 +708,7 @@
         }).join("") + "</div></section>" +
         '<section class="card"><div class="card-head"><h2>Yedekle ve taşı</h2></div><div class="stack">' +
           '<p class="muted small">İlerlemeni başka bir cihaza taşımak için yedeği kopyala, diğer cihazda aşağıya yapıştırıp yükle.</p>' +
-          '<div class="row"><button class="btn" data-act="copybackup">Yedeği kopyala</button><button class="btn" data-act="dlbackup">Dosya olarak indir</button><label class="btn">Dosyadan yükle<input type="file" accept="application/json,.json" data-act="filebackup" class="sr"></label></div>' +
+          '<div class="row"><button class="btn" data-act="copybackup">Yedeği kopyala</button>' + (Downloads.api || !Downloads.inArtifact ? '<button class="btn" data-act="dlbackup">Dosya olarak indir</button>' : "") + '<label class="btn">Dosyadan yükle<input type="file" accept="application/json,.json" data-act="filebackup" class="sr"></label></div>' +
           '<textarea id="backup" placeholder="Yedek metnini buraya yapıştır" style="min-height:80px"></textarea>' +
           '<div class="row"><button class="btn" data-act="loadbackup">Yapıştırılan yedeği yükle</button></div>' +
         "</div></section>" +
@@ -728,13 +730,28 @@
   }
 
   /* ---------- Olaylar ---------- */
-  var noteTimer;
+  var noteTimer, notePending = null;
+  function flushNote() {
+    clearTimeout(noteTimer);
+    if (!notePending) return;
+    var p = notePending; notePending = null;
+    Store.topic(p.id).notes = p.el.value;
+    Store.save({ silent: true });
+  }
+  /* Profil değişince bu oturuma ait geçici durumlar (yazılmamış not, test cevapları, odak sayacı) sıfırlanır */
+  function resetSession() {
+    flushNote();
+    Quiz.topicId = null; Quiz.answers = []; Quiz.graded = false;
+    if (Timer.iv) clearInterval(Timer.iv);
+    Timer.running = false; Timer.iv = null; Timer.left = Timer.len * 60;
+    confirmReset = false; confirmDel = false;
+  }
   function onInput(e) {
     var el = e.target, act = el.getAttribute("data-act");
     if (act === "note") {
-      var id = el.getAttribute("data-id");
+      notePending = { id: el.getAttribute("data-id"), el: el };
       clearTimeout(noteTimer);
-      noteTimer = setTimeout(function () { Store.topic(id).notes = el.value; Store.save({ silent: true }); }, 400);
+      noteTimer = setTimeout(flushNote, 400);
     }
     if (act === "name") { S().name = el.value.trim(); Store.save({ silent: true }); }
   }
@@ -771,7 +788,12 @@
     t.userUndone = !checked;
     if (t.type === "topic" && C.topicById[t.topicId]) {
       var tp = Store.topic(t.topicId);
-      if (checked && !tp.done) { Planner.completeTopic(t.topicId, date); t.setTopic = true; }
+      if (t.partial) {
+        // Kısmi görev: konuyu tamamlamaz, çalışılan süreyi konuya yazar; kalanı sonraki günlere planlanır.
+        if (checked && !t.setPart) { Planner.addPartial(t.topicId, t.minutes || 0); t.setPart = true; }
+        else if (!checked && t.setPart) { Planner.addPartial(t.topicId, -(t.minutes || 0)); t.setPart = false; }
+      }
+      else if (checked && !tp.done) { Planner.completeTopic(t.topicId, date); t.setTopic = true; }
       else if (!checked && t.setTopic) { Planner.uncompleteTopic(t.topicId); t.setTopic = false; }
     }
     if (t.type === "review" && C.topicById[t.topicId]) {
@@ -888,18 +910,27 @@
         rerender();
         break;
       case "profile":
+        if (b.getAttribute("data-id") === Store.profiles().current) break;
+        resetSession();
         Store.switchProfile(b.getAttribute("data-id"));
         applyTheme();
         toast("Profil değiştirildi.");
         break;
       case "addprofile":
+        resetSession();
         Store.addProfile("");
+        applyTheme();
         toast("Yeni profil oluşturuldu. Adını yazabilirsin.");
         rerender();
         break;
+      case "askdelprofile": confirmDel = true; rerender(); break;
+      case "canceldelprofile": confirmDel = false; rerender(); break;
       case "delprofile":
+        resetSession();
         Store.removeProfile(Store.profiles().current);
+        applyTheme();
         toast("Profil silindi.");
+        rerender();
         break;
       case "copybackup":
         var text = Store.exportJSON();
@@ -908,11 +939,22 @@
         try { navigator.clipboard.writeText(text).then(function () { toast("Yedek panoya kopyalandı."); }, fallback); } catch (err) { fallback(); }
         break;
       case "dlbackup":
+        var fname = "tyt-maarif-yedek-" + today() + ".json";
+        if (Downloads.api) {
+          // claude.ai görünümünde dosya, platformun indirme onayıyla verilir
+          Downloads.api.save({ filename: fname, data: Store.exportJSON() }).then(function () {
+            toast("Yedek dosyası kaydedildi.");
+          }, function (err) {
+            var code = err && err.code;
+            toast(code === "declined" ? "İndirme iptal edildi." : code === "rate_limited" ? "Bir indirme onayı zaten açık; biraz sonra yeniden dene." : "Bu görünümde dosya indirilemiyor; yedeği kopyala.");
+          });
+          break;
+        }
         try {
           var blob = new Blob([Store.exportJSON()], { type: "application/json" });
           var a = document.createElement("a");
           a.href = URL.createObjectURL(blob);
-          a.download = "tyt-maarif-yedek-" + today() + ".json";
+          a.download = fname;
           document.body.appendChild(a); a.click(); a.remove();
           setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
         } catch (err) { toast("İndirme desteklenmiyor; yedeği kopyala."); }
@@ -934,17 +976,41 @@
     else if (themeSet) { document.documentElement.removeAttribute("data-theme"); themeSet = false; }
   }
 
+  /* claude.ai görünümünde dosya indirme 'downloads' yeteneğiyle yapılır (sandbox içinde <a download> çalışmaz) */
+  var Downloads = { api: null, inArtifact: !!(window.claude && typeof window.claude.use === "function") };
+
+  /* Başka sekmeden ya da buluttan gelen değişiklik: yazı yazarken ya da video oynarken sayfayı baştan çizme */
+  var extPending = false;
+  function onExternal() {
+    var a = document.activeElement;
+    var typing = a && (a.tagName === "TEXTAREA" || (a.tagName === "INPUT" && /^(text|search|date|time|number)$/.test(a.type)));
+    if (typing) { extPending = true; return; }
+    applyTheme();
+    if (currentRoute.indexOf("konu-") === 0 && C.topicById[currentRoute.slice(5)]) { renderSteps(currentRoute.slice(5)); return; }
+    rerender();
+  }
+
   /* ---------- Başlat ---------- */
   function start() {
     buildShell();
     applyTheme();
     Store.onChange(function () { applyTheme(); rerender(); });
+    Store.onExternal(onExternal);
+    document.addEventListener("focusout", function () { if (extPending) { extPending = false; setTimeout(onExternal, 0); } });
+    window.addEventListener("pagehide", function () { flushNote(); Store.flush(); });
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") { flushNote(); Store.flush(); } });
+    if (Downloads.inArtifact) {
+      window.claude.use("downloads").then(function (d) {
+        Downloads.api = d || null;
+        if (d && currentRoute === "ayarlar") rerender();
+      }).catch(function () {});
+    }
     window.addEventListener("hashchange", route);
     route();
     // Gün değişirse (sayfa açık kalırsa) yeni günün planı oluşsun
     var lastDay = today();
     setInterval(function () { if (today() !== lastDay) { lastDay = today(); if (!currentRoute || currentRoute === "bugun") rerender(); } }, 60000);
-    Store.connectCloud(function () { applyTheme(); rerender(); toast("İlerlemen hesabından yüklendi."); });
+    Store.connectCloud(function () { toast("İlerlemen hesabından yüklendi."); });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
