@@ -10,10 +10,12 @@ Maarif Modeli'ne göre hazırlanmış TYT çalışma sitesi. Her konu için şun
 
 Rutinini girersin; site her gün o güne uygun görevler verir. Görevler şunları kapsar:
 
-- yeni konular
-- aralıklı tekrar (1, 3, 7, 14 ve 30 gün sonra)
-- paragraf ve problem antrenmanı
+- yeni konular (süre yetmezse konu günlere bölünür, yarım kalan konu ertesi gün önce bitirilir)
+- aralıklı tekrar (1, 3, 7, 14 ve 30 gün sonra; günün en fazla %40'ı)
+- paragraf ve problem antrenmanı (kısa günlerde soru sayısı küçülür)
 - haftalık deneme ve analizi
+
+Bitiş tahmini, planlayıcının gelecekteki günleri tek tek simüle etmesiyle hesaplanır.
 
 İlerlemen, çalışma serin ve ders bazında tamamlanma oranın kaydedilir.
 
@@ -35,7 +37,7 @@ Rutinini girersin; site her gün o güne uygun görevler verir. Görevler şunla
 - **GitHub Pages**: depoyu yayınla ve `/tyt/` klasörünü aç.
 - **claude.ai**: `node tools/build-artifact.mjs` komutu `artifact.html` sayfa parçasını ve dosya listesini (`artifact-files.json`) üretir. claude.ai'de ilerleme bulutta, kullanıcıya özel olarak saklanır. Sesli anlatım da Claude sesiyle yapılır.
 
-İlerleme tarayıcıda saklanır (`localStorage`). Birden fazla profil açılabilir. Ayarlar'daki yedekle / geri yükle ile başka cihaza taşınabilir.
+İlerleme tarayıcıda saklanır (`localStorage`). Birden fazla profil açılabilir. Ayarlar'daki yedekle / geri yükle ile başka cihaza taşınabilir. Aynı tarayıcıda birden fazla sekme açıksa değişiklikler birbirine aktarılır. claude.ai'de bulut kaydı ile yerel kayıt son ortak sürüme göre üç yönlü birleştirilir; bir cihazdaki eski kopya diğer cihazdaki ilerlemeyi silmez.
 
 ## Ses
 
@@ -66,9 +68,21 @@ Doğrulayıcı şunları denetler:
 
 ## Maarif Modeli notu
 
-MEB'e göre Türkiye Yüzyılı Maarif Modeli ile okuyan ilk öğrenciler YKS'ye 2028'de girecek. Sorular beceri ve bağlam temelli olacak; sınavın yapısı (TYT 120 soru, 165 dakika) değişmiyor. ÖSYM'nin resmî bir "Maarif TYT konu listesi" yok. Konular TYT kapsamına göre, üniteler ise Maarif öğretim programlarının tema adlarına göre düzenlendi.
+MEB'e göre Türkiye Yüzyılı Maarif Modeli ile okuyan ilk öğrenciler YKS'ye 2028'de girecek. Sorular beceri ve bağlam temelli olacak; sınavın yapısı (TYT 120 soru, 165 dakika) değişmiyor ([MEB duyurusu](https://www.meb.gov.tr/yks-ve-lgsde-yeni-mufredata-uyumlu-soru-modeli-2028de-hayata-gececek/haber/39265/tr)).
 
-tymm.meb.gov.tr içerik hazırlanırken erişilemedi. Bu yüzden bazı ünite eşleştirmeleri arama sonuçlarına dayanıyor; konu sayfalarında "Maarif:" etiketiyle gösteriliyor. Resmî programla bir öğretmenin karşılaştırması önerilir.
+ÖSYM'nin resmî bir "Maarif TYT konu listesi" yok. Konular, MEB'in resmî öğretim programlarından ([tymm.meb.gov.tr](https://tymm.meb.gov.tr/ogretim-programlari/ortaogretim)) alındı. TYT kapsamı için şu sınıflar esas alındı:
+
+| Ders | Esas alınan program |
+| --- | --- |
+| Matematik (geometri dahil) | 9. ve 10. sınıf |
+| Fizik, Kimya, Biyoloji | 9. ve 10. sınıf |
+| Coğrafya | 9. ve 10. sınıf |
+| Tarih | 9, 10 ve 11. sınıf; 12. sınıf T.C. İnkılap Tarihi ve Atatürkçülük'ün 1. ve 2. üniteleri |
+| Felsefe | 10. ve 11. sınıf |
+| Din Kültürü ve Ahlak Bilgisi | 9–12. sınıf |
+| Türkçe | Türk Dili ve Edebiyatı 9–12 programının dil, okuma ve yazma becerileri; TYT'nin dil bilgisi konuları |
+
+Hazırlık sınıfı programları ve 11–12. sınıfın AYT'ye kalan konuları dışarıda bırakıldı. Her konunun karşıladığı öğrenme çıktıları program kodlarıyla (ör. `MAT.9.1.1`, `FİZ.10.2.3`, `TDE2.2`) içerikte `outcomes` alanında tutulur ve konu sayfasında "Maarif öğrenme çıktıları" kutusunda gösterilir. Öğrenme çıktısı olarak değil de ön bilgi olarak geçen konuların (ör. oran-orantı) bağlantısı `basis` alanında açıklanır.
 
 ## Dosyalar
 
