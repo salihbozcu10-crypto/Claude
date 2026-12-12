@@ -138,7 +138,7 @@ for (const t of registry.topics) {
     });
   }
   if (t.basis != null && (!isStr(t.basis) || t.basis.length > 400)) err(f, w, 'basis en çok 400 karakterlik metin olmalı');
-  if (!(Array.isArray(t.outcomes) && t.outcomes.length) && !isStr(t.basis)) warn(f, w, 'Maarif bağlantısı yok: outcomes (resmî öğrenme çıktıları) ya da basis gerekli');
+  if (!(Array.isArray(t.outcomes) && t.outcomes.length) && !isStr(t.basis)) err(f, w, 'Maarif bağlantısı yok: outcomes (resmî öğrenme çıktıları) ya da basis gerekli');
 
   if (!Array.isArray(t.sections) || t.sections.length < 3 || t.sections.length > 7) err(f, w, 'sections 3–7 bölüm olmalı');
   else {
