@@ -1,1517 +1,2392 @@
-/*
- * Felsefe (TYT Sosyal Bilimler, 5 soru)
- * Üniteler, Maarif Modeli Felsefe 10. sınıf programının ünite sırasını izler.
- * Son ünite (felsefe tarihine genel bakış) programda ayrı bir ünite değildir; TYT hazırlığı için eklenmiştir.
- */
-
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u1",
-  order: 100,
-  title: "Felsefenin Doğası",
-  grade: 10,
-  maarif: "Felsefe 10. sınıf, 1. ünite: Felsefenin Doğası"
-});
+/* felsefe.js — Maarif öğretim programına göre düzenlendi (kaynak: tymm.meb.gov.tr). Ünite = resmî tema/ünite; outcomes = resmî öğrenme çıktıları. */
+TYT.unit({"subject":"felsefe","id":"fel-10-u1","order":100,"title":"Felsefenin Doğası","grade":10,"maarif":"Felsefe 10. sınıf · 1. Ünite: Felsefenin Doğası"});
+TYT.unit({"subject":"felsefe","id":"fel-10-u2","order":101,"title":"Felsefe, Mantık ve Argümantasyon","grade":10,"maarif":"Felsefe 10. sınıf · 2. Ünite: Felsefe, Mantık ve Argümantasyon"});
+TYT.unit({"subject":"felsefe","id":"fel-10-u3","order":102,"title":"Varlık Felsefesi","grade":10,"maarif":"Felsefe 10. sınıf · 3. Ünite: Varlık Felsefesi"});
+TYT.unit({"subject":"felsefe","id":"fel-10-u4","order":103,"title":"Bilgi Felsefesi","grade":10,"maarif":"Felsefe 10. sınıf · 4. Ünite: Bilgi Felsefesi"});
+TYT.unit({"subject":"felsefe","id":"fel-10-u5","order":104,"title":"Ahlak Felsefesi","grade":10,"maarif":"Felsefe 10. sınıf · 5. Ünite: Ahlak Felsefesi"});
+TYT.unit({"subject":"felsefe","id":"fel-10-u6","order":105,"title":"Estetik ve Sanat Felsefesi","grade":10,"maarif":"Felsefe 10. sınıf · 6. Ünite: Estetik ve Sanat Felsefesi"});
+TYT.unit({"subject":"felsefe","id":"fel-10-u7","order":106,"title":"Siyaset Felsefesi","grade":10,"maarif":"Felsefe 10. sınıf · 7. Ünite: Siyaset Felsefesi"});
+TYT.unit({"subject":"felsefe","id":"fel-10-u8","order":107,"title":"Din Felsefesi","grade":10,"maarif":"Felsefe 10. sınıf · 8. Ünite: Din Felsefesi"});
+TYT.unit({"subject":"felsefe","id":"fel-10-u9","order":108,"title":"Bilim Felsefesi","grade":10,"maarif":"Felsefe 10. sınıf · 9. Ünite: Bilim Felsefesi"});
 
 TYT.topic({
-  unit: "fel-u1",
-  id: "fel-felsefe-nedir",
-  title: "Felsefe Nedir? Felsefi Düşünce ve Bilgi Türleri",
-  minutes: 40,
-  level: 1,
-  freq: 3,
-  summary: "Felsefenin anlamını, felsefi düşüncenin niteliklerini, felsefeyi bilim, din, sanat ve gündelik bilgiden ayıran özellikleri ve felsefenin alanlarını öğreneceksin.",
-  goals: [
-    "Felsefe kavramının anlamını ve farklı filozofların felsefe tanımlarını açıklar.",
-    "Felsefi düşüncenin niteliklerini bir metin üzerinde tespit eder.",
-    "Felsefeyi bilim, din, sanat ve gündelik bilgiyle benzerlik ve farklılıkları yönünden karşılaştırır.",
-    "Bir soruyu ilgili olduğu felsefe alanıyla ilişkilendirir."
+  "unit": "fel-10-u1",
+  "id": "fel-felsefe-nedir",
+  "title": "Felsefe Nedir? Felsefi Düşünce, Felsefi Soru ve Felsefenin İşlevi",
+  "minutes": 45,
+  "level": 1,
+  "freq": 3,
+  "summary": "Felsefenin anlamını ve farklı tanımlarını, felsefi düşüncenin özelliklerini, felsefi soruyu diğer sorulardan ayırmayı, felsefenin bilim, din ve sanatla ilişkisini ve bireysel-toplumsal işlevlerini öğreneceksin.",
+  "goals": [
+    "Felsefenin terim anlamını ve farklı filozofların tanımlarını karşılaştırarak ortak bir tanımın imkânını sorgular.",
+    "Kısa bir metinde felsefi düşüncenin hangi özelliğinin öne çıktığını belirler.",
+    "Felsefi soruları özelliklerine göre diğer sorulardan ayırt eder ve felsefi soru üretir.",
+    "Felsefeyi bilim, din ve sanatla amaç, yöntem ve konu bakımından karşılaştırır.",
+    "Felsefenin bireysel ve toplumsal işlevlerini günlük hayattan örneklerle tartışır."
   ],
-  sections: [
+  "outcomes": [
     {
-      h: "Felsefe kelimesi ve tanımları",
-      body: "Felsefe, Yunanca **philo** (sevgi) ve **sophia** (bilgelik) sözcüklerinden gelir; \"bilgelik sevgisi\" demektir. Geleneksel anlatıma göre kendisine \"bilge\" yerine \"bilgeliği seven\" (filozof) diyen ilk kişi Pythagoras'tır. İslam düşüncesinde felsefe, \"hikmet\" kavramıyla da karşılanmıştır.\n\nFelsefenin herkesin kabul ettiği tek bir tanımı yoktur; her filozof felsefeyi kendi sistemine göre tanımlar:\n\n- **Aristoteles:** Varlığın ilk ilke ve nedenlerini araştıran bilimdir.\n- **Farabi:** Var olmak bakımından varlığın bilgisidir.\n- **Kant:** Felsefe öğrenilmez, ancak felsefe yapmak öğrenilir.\n- **Jaspers:** Felsefe yolda olmaktır; felsefede sorular cevaplardan daha önemlidir.\n\nTanımların bu kadar farklı olması, felsefenin **öznel** bir yönü olduğunu ve her tanımın filozofun dünya görüşünü yansıttığını gösterir."
-    },
-    {
-      h: "Felsefi düşüncenin nitelikleri",
-      body: "Felsefi düşünce **merak ve hayretle** başlar. Platon ve Aristoteles'e göre felsefe, insanın alışılmış olana şaşırmasıyla doğar. ÖSYM'nin sık sorduğu nitelikler şunlardır:\n\n- **Eleştirel ve sorgulayıcıdır:** Hiçbir bilgiyi sorgulamadan kabul etmez.\n- **Refleksiftir:** Düşüncenin kendisini konu edinir; \"Düşünmek nedir?\" diye sorar.\n- **Rasyoneldir:** Akla ve akıl yürütmeye dayanır; iddialarını gerekçelendirir.\n- **Tutarlı ve sistemlidir:** Görüşler birbiriyle çelişmez, bir bütün oluşturur.\n- **Bütüncüldür:** Varlığı parçalara ayırmadan bir bütün olarak ele alır.\n- **Birikimlidir:** Önceki düşüncelerden yararlanır, onları eleştirerek yeni görüşler üretir.\n- **Evrenseldir:** Sorduğu sorular bütün insanlığı ilgilendirir.\n- **Sorular cevaplardan önemlidir:** Her cevap yeni sorulara kaynak olur; kesin ve son bir cevap yoktur.\n\n> Dikkat: Felsefi düşünce deney ve gözleme dayanmaz, sonuçları deneyle sınanamaz. Filozofun kişiliğinden izler taşıdığı için **öznel** bir yönü de vardır."
-    },
-    {
-      h: "Felsefe ve diğer bilgi türleri",
-      body: "| Bilgi türü | Dayandığı temel | Belirgin özelliği |\n| --- | --- | --- |\n| Gündelik bilgi | Yaşantı, deneme yanılma | Sistemsiz, yöntemsiz, pratik amaçlı |\n| Bilimsel bilgi | Deney, gözlem, akıl | Olgusal, nesnel, sınanabilir, genel geçer |\n| Dinî bilgi | Vahiy ve inanç | Kutsala dayanır; temel ilkeleri tartışılmaz kabul edilir |\n| Sanat bilgisi | Duygu, sezgi, hayal gücü | Öznel, özgün, estetik haz verir |\n| Felsefi bilgi | Akıl ve akıl yürütme | Eleştirel, bütüncül, tutarlı, öznel yönü var |\n\nBenzerlikler de sorulur. Felsefe ile **bilim** akla dayanma, eleştirellik, sistemlilik ve birikimlilik bakımından benzer; ancak bilim belirli olguları deneyle sınar, felsefe ise varlığın bütününe yönelir. Felsefe ile **din** varlık, evren, insan ve ahlak gibi ortak konularla ilgilenir ve bir dünya görüşü sunar; fakat din inanca, felsefe sorgulamaya dayanır. Felsefe ile **sanat** öznellik ve özgünlük bakımından benzer; sanat duyguyla, felsefe akılla iş görür."
-    },
-    {
-      h: "Felsefenin alanları",
-      body: "Felsefe, sorduğu sorulara göre alanlara ayrılır:\n\n- **Bilgi felsefesi (epistemoloji):** Doğru bilgi mümkün müdür? Bilginin kaynağı nedir?\n- **Varlık felsefesi (ontoloji):** Varlık var mıdır? Varlığın ilk maddesi nedir?\n- **Ahlak felsefesi (etik):** İyi ve kötünün ölçütü nedir? İnsan özgür müdür?\n- **Sanat felsefesi (estetik):** Güzel nedir? Sanat eserini değerli kılan nedir?\n- **Din felsefesi:** Tanrı var mıdır? Tanrı ile evren arasındaki ilişki nedir?\n- **Siyaset felsefesi:** İdeal devlet nasıl olmalıdır? İktidar meşruiyetini nereden alır?\n- **Bilim felsefesi:** Bilimi bilim yapan nedir? Bilimsel bilginin değeri nedir?\n\nFelsefe ayrıca dil, zihin, hukuk, eğitim ve teknoloji gibi alanlara da yönelir."
-    },
-    {
-      h: "Felsefenin işlevi ve TYT",
-      body: "Felsefe bireye eleştirel düşünme, tutarlı akıl yürütme, farklı görüşlere saygı ve kendi dünya görüşünü oluşturma becerisi kazandırır. Toplum için ise sorunlara akılcı çözümler aramayı, hoşgörüyü ve tartışma kültürünü besler. Bugün felsefecilerin \"Yapay zekâ düşünebilir mi?\" diye sorması, felsefenin güncel sorunlara da yöneldiğini gösterir.\n\n> TYT'de nasıl sorulur? Genellikle kısa bir paragraf verilir ve metnin felsefi düşüncenin hangi niteliğini vurguladığı ya da hangi bilgi türüne örnek olduğu sorulur. Önce paragrafın anahtar ifadesini bul: \"kendi üzerine düşünme\" refleksifliği, \"deneyle sınama\" bilimi, \"tartışılmaz kabul\" dini çağrıştırır."
+      "code": "FEL.10.1.1",
+      "text": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme"
     }
   ],
-  keyPoints: [
-    "Felsefe: philo (sevgi) ve sophia (bilgelik), yani bilgelik sevgisi.",
-    "Felsefenin tek ve ortak bir tanımı yoktur; tanımlar filozofun bakış açısını yansıtır.",
-    "Felsefi düşünce merak ve hayretle başlar; eleştirel, refleksif, rasyonel, tutarlı, sistemli, bütüncül ve birikimlidir.",
-    "Felsefede sorular cevaplardan önemlidir; her cevap yeni sorular doğurur.",
-    "Felsefi bilgi deneyle sınanamaz ve öznel bir yön taşır; bilimsel bilgi deneyle sınanabilir ve nesneldir.",
-    "Din inanca ve vahye, sanat duygu ve sezgiye, gündelik bilgi yaşantıya ve deneme yanılmaya dayanır.",
-    "Temel alanlar: bilgi (epistemoloji), varlık (ontoloji), ahlak (etik), sanat (estetik), din, siyaset ve bilim felsefesi."
-  ],
-  pitfalls: [
-    "Birikimliliği yalnızca bilime özgü sanmak: felsefe de birikimlidir, ama felsefede yeni bir görüş eskisini geçersiz kılmaz.",
-    "Refleksifliği eleştirellikle karıştırmak: refleksiflik düşüncenin kendi üzerine dönmesi, eleştirellik ise her bilgiyi sorgulamaktır.",
-    "Akla dayanmayı yalnızca felsefeye ait sanmak: bilim de akla dayanır; bilimi ayıran deney ve gözlemdir.",
-    "Felsefi soruların kesin ve tek bir cevabı olduğunu düşünmek."
-  ],
-  examples: [
+  "sections": [
     {
-      q: "\"Bir filozof, 'Adalet nedir?' sorusuna cevap ararken önce 'Bir şeyi tanımlamak ne demektir?' diye soruyor ve kendi düşünme biçimini inceliyor.\" Bu durum felsefi düşüncenin hangi niteliğine örnektir?",
-      a: "Filozof dış dünyadaki bir konudan yola çıkıp **kendi düşünme etkinliğini** sorgulamaya yöneliyor. Düşüncenin kendi üzerine dönmesine **refleksiflik** denir.\n\nEleştirellik de olabilir mi diye düşünebilirsin; ancak eleştirellik bir bilgiyi sorgulamak, refleksiflik ise düşüncenin kendisini konu edinmektir. Burada vurgu ikincisindedir. Cevap: refleksif olması."
+      "h": "Felsefenin anlamı: Ortak bir tanım mümkün mü?",
+      "body": "Felsefe, Yunanca **philo** (sevgi) ve **sophia** (bilgelik) sözcüklerinden gelir ve \"bilgelik sevgisi\" demektir. Geleneksel anlatıma göre kendine \"bilge\" değil \"bilgeliği seven\" (filozof) diyen ilk kişi Pythagoras'tır. Terim; sevgi, arayış, hakikat, bilgi, erdem, bilinç ve düşünme kavramlarıyla ilişkilidir: Filozof hakikate sahip olduğunu değil, onu sevgiyle aradığını söyler.\n\nFilozofların tanımları birbirinden farklıdır:\n\n- **Platon:** Felsefe, var olanın bilgisine ulaşmaktır.\n- **Aristoteles:** Varlığın ilk ilke ve nedenlerini araştıran bilimdir.\n- **Farabi:** Var olanların, var olmaları bakımından bilgisidir.\n- **Kant:** Felsefe öğrenilmez, ancak felsefe yapmak öğrenilir.\n\nHer filozof felsefeyi kendi sorunlarına ve sistemine göre tanımladığı için felsefenin herkesin kabul ettiği **ortak bir tanımı yoktur**. Tanımları karşılaştırırken peşin hüküm vermemek ve şüpheyi bir araç olarak kullanmak gerekir.\n\nAnahtar kavramlar: **bilgelik**, **filozof** (bilgeliği seven ve arayan kişi), **sorgulama** ve **refleksiyon** (düşüncenin kendine dönüp kendini sorgulaması)."
     },
     {
-      q: "Aşağıdaki ifadeler hangi bilgi türüne aittir? (I) \"Dedem, kırlangıçlar alçaktan uçarsa yağmur yağacağını söyler.\" (II) \"Deniz seviyesinde saf su 100 °C'de kaynar.\" (III) \"Varlık değişmez midir, yoksa sürekli bir oluş mudur?\"",
-      a: "- I: Yaşantıya dayalı, sistemsiz ve yöntemsiz, yani **gündelik bilgi**.\n- II: Deney ve gözlemle sınanabilir ve nesnel, yani **bilimsel bilgi**.\n- III: Bütüncül, akıl yürütmeyle tartışılan ve kesin cevabı olmayan bir soru, yani **felsefi bilgi** (varlık felsefesi)."
+      "h": "Felsefi düşüncenin özellikleri",
+      "body": "Felsefi düşünce **hayret** ve **merakla** başlar: Alışılmış olana şaşırmak, onu sorgulamanın ilk adımıdır. Programın saydığı özellikler şunlardır:\n\n- **Hayret etme ve merak etme:** Sıradan görünen şeyleri sorun hâline getirmek.\n- **Şüphe duyma:** Bir bilgiyi gerekçesini görmeden kabul etmemek.\n- **Sorgulama:** \"Ne?\", \"Neden?\", \"Nasıl bilebilirim?\" diye sormak.\n- **Yığılımlı ilerleme:** Her filozof öncekilerin sorularını yeniden ele alır; onlardan yararlanarak ve onları eleştirerek yeni görüşler kurar.\n- **Rasyonel:** Akla dayanır, iddialarını gerekçelendirir.\n- **Tutarlı ve sistemli:** Görüşler birbiriyle çelişmez, bir bütün oluşturur.\n- **Refleksif:** Düşünce kendi üzerine döner; \"Düşünmek nedir?\" diye sorar.\n- **Eleştirel:** Hiçbir görüşü sorgulamadan kabul etmez.\n- **Evrensel:** Sorduğu sorular bütün insanlığı ilgilendirir.\n\n> Dikkat: Bilimde yeni bir kuram çoğu zaman eskisinin yerini alır. Felsefede ise eski sorular yeniden sorulur; Platon'un cevabı Kant'ın cevabıyla geçersiz olmaz, ikisi de okunmaya devam eder."
+    },
+    {
+      "h": "Felsefi sorunun özellikleri",
+      "body": "Her soru felsefi değildir. Felsefi bir soru:\n\n- Deney ve gözlemle **kesin olarak cevaplanamaz**.\n- **Tek ve kesin bir cevabı yoktur**; farklı gerekçeli cevaplara açıktır.\n- **Genel, evrensel ve kavramsaldır**; tek bir olaya değil, adalet, bilgi, değer gibi kavramlara yönelir.\n- Cevabı **yeni sorular doğurur**.\n\n\"Su deniz seviyesinde kaç derecede kaynar?\" sorusu ölçümle cevaplanır; bilimseldir. \"Doğanın kendi başına bir değeri var mıdır?\" sorusu ise kavramsaldır, ölçümle kapanmaz; felsefidir. Felsefi soru kurmak için somut bir durumdan yola çıkıp onu genel bir kavrama taşırsın: \"Arkadaşım sözünü tuttu mu?\" sorusundan \"Söz vermek neden bağlayıcıdır?\" sorusuna geçmek gibi."
+    },
+    {
+      "h": "Felsefe; bilim, din ve sanat",
+      "body": "| Ölçüt | Felsefe | Bilim | Din | Sanat |\n| --- | --- | --- | --- | --- |\n| Amaç | Varlık, bilgi ve değer hakkında gerekçeli bir bütünlük kurmak | Olguları açıklamak, öndeyide bulunmak | İnsanı inanç ve ibadetle kutsala bağlamak | Estetik haz uyandırmak, duygu ve düşünceyi ifade etmek |\n| Yöntem | Akıl yürütme, sorgulama, eleştiri | Gözlem, deney, hipotez | Vahye ve inanca dayalı kabul | Sezgi, hayal gücü, yaratıcılık |\n| Konu | Varlığın bütünü, kavramlar, değerler | Belirli bir olgu alanı | Tanrı, kutsal, insanın kurtuluşu | İnsan, doğa ve yaşantılar |\n\nBenzerlikler de sorulur: Felsefe ile bilim akla dayanma, eleştirellik ve sistemlilik bakımından; felsefe ile din varlık, insan ve ahlak gibi ortak konular bakımından; felsefe ile sanat özgünlük ve kişisel bakış açısı taşıma bakımından benzeşir."
+    },
+    {
+      "h": "Felsefenin işlevi ve alanları",
+      "body": "**Bireysel işlevleri:** Eleştirel ve özgür düşünmeyi geliştirir, ön yargılardan kurtulmaya ve peşin hükümden kaçınmaya yardım eder, kişinin kendini tanımasını ve tutarlı bir dünya görüşü kurmasını sağlar.\n\n**Toplumsal işlevleri:** Toplumun değerlerini sorgular, toplumsal sorunlara akılcı çözümler arar, farklı görüşlere saygıya ve tartışmaya dayanan demokratik kültürü besler, bilime yeni sorular ve yönler kazandırır. \"Yapay zekâ sorumlu tutulabilir mi?\" sorusu bugün önce felsefede tartışılmaktadır.\n\nSonraki ünitelerde göreceğin başlıca alanlar: **varlık, bilgi, ahlak, sanat (estetik), siyaset, din ve bilim felsefesi**.\n\n> TYT'de nasıl sorulur? Kısa bir metin verilir ve felsefi düşüncenin hangi özelliğinin vurgulandığı sorulur. Anahtar ifadeyi bul: \"kendi düşüncesini sorgulama\" refleksifliği, \"önceki filozofların sorularını yeniden ele alma\" yığılımlı ilerlemeyi, \"bütün insanları ilgilendirme\" evrenselliği gösterir."
     }
   ],
-  quiz: [
+  "keyPoints": [
+    "Felsefe: philo (sevgi) + sophia (bilgelik), yani bilgelik sevgisi; filozof bilgeliği seven ve arayan kişidir.",
+    "Felsefenin herkesin kabul ettiği ortak bir tanımı yoktur; her tanım filozofun sistemini yansıtır.",
+    "Refleksiyon: düşüncenin kendine dönüp kendini sorgulaması.",
+    "Felsefi düşünce: hayret, merak, şüphe, sorgulama, yığılımlı ilerleme; rasyonel, tutarlı, refleksif, eleştirel, sistemli ve evrensel.",
+    "Felsefede yığılımlı ilerleme eski cevapları geçersiz kılmaz; eski sorular yeniden sorulur.",
+    "Felsefi soru deneyle kesinleşmez, tek cevabı yoktur, kavramsal ve evrenseldir, yeni sorular doğurur.",
+    "Bilimi ayıran gözlem ve deney; dini ayıran vahiy ve inanç; sanatı ayıran sezgi, hayal gücü ve estetik amaçtır.",
+    "Felsefenin bireysel işlevi eleştirel ve özgür düşünme; toplumsal işlevi değerleri sorgulama, çözüm arama ve demokratik kültürü beslemektir."
+  ],
+  "pitfalls": [
+    "Yığılımlı ilerlemeyi yalnızca bilime özgü sanmak: felsefe de birikir, ama yeni görüş eskisini geçersiz kılmaz.",
+    "Refleksifliği eleştirellikle karıştırmak: refleksiflik düşüncenin kendini konu edinmesi, eleştirellik bir görüşü sorgulamaktır.",
+    "Akla dayanmayı yalnızca felsefeye ait sanmak: bilim de akla dayanır; onu ayıran gözlem ve deneydir.",
+    "Cevabı henüz bilinmeyen her soruyu felsefi saymak: ölçüm ve deneyle cevaplanabilecek bir soru bilimseldir."
+  ],
+  "examples": [
     {
-      q: "\"Filozof, bir soruya verdiği cevabın yeni soruları beraberinde getirdiğini bilir. 'Bilgi nedir?' sorusuna 'gerekçelendirilmiş doğru inanç' cevabını veren biri, hemen 'Gerekçelendirme nedir, doğruluk nedir?' sorularıyla karşılaşır.\" Bu paragrafta felsefi düşüncenin hangi özelliği vurgulanmaktadır?",
-      choices: ["Deney ve gözleme dayanması", "Bir dünya görüşü oluşturması", "Cevapların yeni sorulara kaynaklık etmesi", "Kutsal metinlere dayanması", "Pratik fayda amacı taşıması"],
-      answer: 2,
-      why: "Paragraf, her cevabın yeni bir soru doğurduğunu anlatıyor. Bu, felsefede soruların cevaplardan önemli olduğu ve kesin bir son cevabın bulunmadığı niteliğidir. Felsefe deneye ve kutsal metne dayanmaz; pratik fayda ise gündelik bilginin özelliğidir."
+      "q": "Bir öğrenci felsefe defterine şunu yazıyor: \"Başta 'Adalet herkese eşit davranmaktır.' diye düşünüyordum. Sonra bu tanımı neden doğru kabul ettiğimi kendime sordum ve aslında ailemden duyduğum bir sözü tekrarladığımı fark ettim.\" Bu metinde felsefi düşüncenin hangi özelliği öne çıkmaktadır?",
+      "a": "1. Öğrenci dış dünyadaki bir olaya değil, **kendi düşüncesine** yöneliyor.\n2. Kendi tanımının kaynağını ve gerekçesini sorguluyor.\n\nDüşüncenin kendi üzerine dönüp kendini sorgulamasına **refleksiyon** denir; öne çıkan özellik **refleksif olmaktır**. Eleştirellik de var gibi görünebilir, ama burada sorgulanan başkasının görüşü değil, öğrencinin kendi düşünme süreci olduğu için en uygun cevap refleksifliktir."
     },
     {
-      q: "Aşağıdakilerden hangisi bilimsel bilgiyi felsefi bilgiden ayıran bir özelliktir?",
-      choices: ["Deney ve gözlemle sınanabilir olması", "Akla dayanması", "Eleştirel olması", "Birikimli olması", "Tutarlı ve sistemli olması"],
-      answer: 0,
-      why: "Akla dayanma, eleştirellik, birikimlilik, tutarlılık ve sistemlilik hem bilimde hem felsefede bulunur. Bilimi felsefeden ayıran, sonuçlarının deney ve gözlemle sınanabilmesidir."
-    },
-    {
-      q: "Bir çiftçi, yıllardır tarlasında yaptığı denemeler sonucunda domates fidelerini mayıs ortasından önce dikerse soğuğun fideleri kuruttuğunu öğrenmiş ve bunu oğluna aktarmıştır. Çiftçi bu bilgiyi herhangi bir yöntemle sınamamış, nedenini de araştırmamıştır. Çiftçinin bilgisi hangi bilgi türüne örnektir?",
-      choices: ["Felsefi bilgi", "Bilimsel bilgi", "Dinî bilgi", "Sanat bilgisi", "Gündelik bilgi"],
-      answer: 4,
-      why: "Bilgi yaşantı ve deneme yanılmayla edinilmiş, yöntemle sınanmamış ve pratik bir amaca yöneliktir. Bunlar gündelik bilginin özellikleridir. Bilimsel bilgi olması için nedenin sistemli deney ve gözlemle araştırılması gerekirdi."
-    },
-    {
-      q: "Aşağıdaki sorulardan hangisi ilgili olduğu felsefe alanıyla yanlış eşleştirilmiştir?",
-      choices: ["Doğru bilginin ölçütü nedir? – Bilgi felsefesi", "Güzelin ölçütü nesnel midir? – Siyaset felsefesi", "İnsan eylemlerinde özgür müdür? – Ahlak felsefesi", "Varlığın ilk maddesi nedir? – Varlık felsefesi", "Bilimsel bir kuramı değerli kılan nedir? – Bilim felsefesi"],
-      answer: 1,
-      why: "Güzelin ölçütü sorusu estetiğin, yani sanat felsefesinin konusudur. Siyaset felsefesi devlet, iktidar ve meşruiyet gibi soruları ele alır."
-    },
-    {
-      q: "\"Biyolog hücreyi, astronom gezegenleri, tarihçi geçmiş toplumları inceler. Filozof ise bunların hiçbirini tek başına ele almaz; 'Varlığın tamamı nedir, her şey neden vardır?' diye sorar.\" Bu parçada felsefi düşüncenin hangi niteliği öne çıkmaktadır?",
-      choices: ["Refleksif olması", "Birikimli olması", "Evrensel olması", "Bütüncül olması", "Öznel olması"],
-      answer: 3,
-      why: "Parça, bilimlerin varlığın belirli parçalarını incelediğini, felsefenin ise varlığın tamamına yöneldiğini anlatıyor. Bu, felsefenin bütüncül niteliğidir. Evrensellik ise felsefi soruların bütün insanlığı ilgilendirmesidir."
+      "q": "\"Bu ilaç ateşi kaç saatte düşürür?\" ve \"Bir ilacın yan etkisini hastadan saklamak doğru olabilir mi?\" sorularından hangisi felsefidir? Gerekçelendir.",
+      "a": "- Birinci soru ölçüm ve deneyle cevaplanır, cevabı kesinleşebilir. Bu, **bilimsel** bir sorudur.\n- İkinci soru doğruluk, dürüstlük, hasta hakkı gibi **kavramlara** yönelir; deneyle kapanmaz, farklı gerekçeli cevaplara açıktır ve \"Yalan hiç meşru olabilir mi?\" gibi yeni sorular doğurur. Bu, **felsefi** (ahlak felsefesi) bir sorudur."
     }
   ],
-  video: [
+  "quiz": [
     {
-      type: "intro",
-      title: "Felsefe Nedir?",
-      subtitle: "Bilgelik sevgisinden felsefenin alanlarına",
-      say: "Merhaba! Bu derste felsefenin ne olduğunu, felsefi düşünceyi diğer düşünme biçimlerinden ayıran özellikleri ve felsefenin alanlarını konuşacağız. TYT'de felsefe soruları çoğunlukla kısa bir paragrafla gelir; bu yüzden kavramları paragrafta tanımayı öğreneceğiz."
+      "q": "Bir filozof şöyle yazıyor: \"Antik Çağ'da Platon 'Adalet nedir?' diye sordu. Bu soru Aristoteles'te, Farabi'de ve modern filozoflarda yeniden soruldu. Hiçbir cevap öncekini tümüyle silmedi; her biri tartışmaya yeni bir katman ekledi.\" Bu metinde felsefi düşüncenin hangi özelliği vurgulanmaktadır?",
+      "choices": [
+        "Deney ve gözleme dayanması",
+        "Refleksif olması",
+        "Yığılımlı ilerlemesi",
+        "Kutsal metinlere dayanması",
+        "Pratik fayda amacı taşıması"
+      ],
+      "answer": 2,
+      "why": "Metin, aynı sorunun farklı dönemlerde yeniden sorulduğunu ve her cevabın öncekini silmeden tartışmaya katkı yaptığını anlatıyor. Bu, felsefi düşüncenin yığılımlı ilerlemesidir. Refleksiflik düşüncenin kendini sorgulamasıdır; metinde bu vurgu yoktur."
     },
     {
-      type: "bullets",
-      title: "Kelime ve tanımlar",
-      items: ["Philo: sevgi, sophia: bilgelik", "Aristoteles: varlığın ilk ilke ve nedenleri", "Farabi: var olmak bakımından varlığın bilgisi", "Kant: felsefe yapmak öğrenilir"],
-      say: "Felsefe, bilgelik sevgisi anlamına gelir. Tek bir tanımı yoktur; Aristoteles onu varlığın ilk ilke ve nedenlerinin araştırılması, Farabi ise var olmak bakımından varlığın bilgisi olarak tanımlar. Kant da felsefenin ezberlenmeyeceğini, felsefe yapmanın öğrenileceğini söyler."
+      "q": "Sosyal medyada \"Bilim insanları kanıtladı: Kahvaltı yapmayanlar daha başarılı!\" başlıklı bir paylaşım gören Zeynep, paylaşmak yerine şu soruları soruyor: \"Hangi bilim insanları? Araştırma nerede yayımlandı? Başarı nasıl ölçüldü?\" Zeynep'in tutumu felsefi düşüncenin en çok hangi özelliğiyle ilişkilidir?",
+      "choices": [
+        "Bir iddiayı gerekçesini görmeden kabul etmeyip şüphe duyma",
+        "Kutsal olana bağlanma",
+        "Estetik haz uyandırma",
+        "Önceki filozofların sorularını yeniden sorma",
+        "Düşüncenin yalnızca kendi üzerine dönmesi"
+      ],
+      "answer": 0,
+      "why": "Zeynep iddiayı gerekçesini görmeden kabul etmiyor, kaynağını ve ölçütünü sorguluyor. Bu, şüphe duyma ve eleştirel olma özelliğidir. Metinde kendi düşünce sürecini sorgulama (refleksiflik) yoktur; sorgulanan, dışarıdan gelen bir iddiadır."
     },
     {
-      type: "bullets",
-      title: "Felsefi düşüncenin nitelikleri",
-      items: ["Merak ve hayretle başlar", "Eleştirel ve refleksiftir", "Akla dayanır, tutarlı ve sistemlidir", "Bütüncül ve birikimlidir", "Sorular cevaplardan önemlidir"],
-      say: "Felsefi düşünce hayretle başlar ve hiçbir bilgiyi sorgulamadan kabul etmez. Refleksiftir, yani düşüncenin kendisini de düşünür; akla dayanır, tutarlı ve sistemlidir. Varlığa bütün olarak bakar ve önceki düşüncelerden beslenir. En önemlisi, felsefede her cevap yeni bir soruya kapı açar."
+      "q": "Aşağıdaki sorulardan hangisi felsefi bir sorudur?",
+      "choices": [
+        "Türkiye'nin en uzun nehri hangisidir?",
+        "Bir bitki karanlıkta kaç gün yaşayabilir?",
+        "Okulumuzdaki öğrencilerin yüzde kaçı gözlük kullanıyor?",
+        "İstanbul'un fethi hangi yıl gerçekleşti?",
+        "Bir insanı yıllar geçse de aynı insan yapan değişmeyen bir öz var mıdır?"
+      ],
+      "answer": 4,
+      "why": "Son soru genel ve kavramsaldır (kimlik, öz); deney ve gözlemle kesin olarak cevaplanamaz ve yeni sorular doğurur. Diğer sorular ölçüm, gözlem ya da belgeyle kesin olarak cevaplanabilir."
     },
     {
-      type: "compare",
-      title: "Felsefe ve bilim",
-      left: { label: "Felsefe", items: ["Akıl yürütmeye dayanır", "Bütüncül sorular sorar", "Deneyle sınanamaz", "Öznel yönü vardır"] },
-      right: { label: "Bilim", items: ["Deney ve gözleme dayanır", "Belirli olguları inceler", "Sonuçları sınanabilir", "Nesnel ve genel geçerdir"] },
-      say: "İkisi de akla dayanır, eleştireldir ve birikimlidir; bu ortak noktalar soruda tuzak olarak karşına çıkabilir. Fark şurada: Bilim belirli olguları deney ve gözlemle inceler ve nesnel sonuçlar arar. Felsefe ise varlığın bütününe yönelir ve vardığı sonuçlar deneyle sınanamaz."
+      "q": "Bir okulda \"İnsan nedir?\" sorusu dört kulüpte ele alınıyor. Biyoloji kulübü insan hücresini laboratuvarda inceliyor; resim kulübü insanın yalnızlığını anlatan bir tablo yapıyor; değerler kulübü kutsal metinlerdeki insan anlayışını okuyor; felsefe kulübü ise \"İnsanı diğer canlılardan ayıran özellik akıl mıdır?\" sorusunu gerekçeli argümanlarla tartışıyor. Bu etkinliklerle ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "choices": [
+        "Dört kulüp de aynı yöntemi kullanmaktadır.",
+        "Konu ortak olsa da felsefe kulübünü diğerlerinden ayıran, akıl yürütme ve sorgulamaya dayanan yöntemidir.",
+        "Felsefe kulübü deney yaptığı için bilimsel bilgi üretmektedir.",
+        "Resim kulübünün etkinliği vahye ve inanca dayanır.",
+        "Biyoloji kulübünün asıl amacı estetik haz uyandırmaktır."
+      ],
+      "answer": 1,
+      "why": "Dört kulübün konusu ortaktır (insan) ama yöntemleri farklıdır: Bilim deney ve gözlem, sanat sezgi ve hayal gücü, din vahiy ve inanç, felsefe ise akıl yürütme ve sorgulama kullanır. Diğer seçenekler yöntem ve amaçları yanlış eşleştirir."
     },
     {
-      type: "bullets",
-      title: "Diğer bilgi türleri",
-      items: ["Gündelik bilgi: yaşantı, deneme yanılma", "Dinî bilgi: vahiy ve inanç", "Sanat: duygu, sezgi, hayal gücü", "Felsefi bilgi: akıl ve sorgulama"],
-      say: "Gündelik bilgi yaşantıyla ve deneme yanılmayla edinilir, sistemsizdir. Dinî bilgi vahye ve inanca dayanır; temel ilkeleri tartışılmaz kabul edilir. Sanat duygu, sezgi ve hayal gücüyle çalışır; felsefe ise her şeyi aklın süzgecinden geçirir."
+      "q": "Okul meclisinde \"Teneffüste telefon kullanımı yasaklanmalı mı?\" sorusu tartışılıyor. Öğrenciler önce özgürlük, sorumluluk ve ortak alan kavramlarının ne anlama geldiğini netleştiriyor, sonra her görüşün gerekçesini dinliyor. Meclis sonunda hem yasak isteyenlerin hem de karşı çıkanların kaygılarını dikkate alan bir kural öneriyor. Bu süreç felsefenin hangi işlevine örnektir?",
+      "choices": [
+        "Olguları deneyle açıklama",
+        "Kutsal değerleri koruma",
+        "Estetik beğeniyi geliştirme",
+        "Gerekçeye ve tartışmaya dayanan demokratik kültürü besleme",
+        "Kesin ve değişmez kurallar koyma"
+      ],
+      "answer": 3,
+      "why": "Öğrenciler kavramları açıklığa kavuşturuyor, farklı görüşlerin gerekçelerini dinliyor ve ortak bir çözüm arıyor. Bu, felsefenin toplumsal sorunlara akılcı çözüm arama ve demokratik tartışma kültürünü besleme işlevidir."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Felsefe Nedir?",
+      "subtitle": "Bilgelik sevgisinden felsefi soruya",
+      "say": "Merhaba! Bu derste felsefenin ne anlama geldiğini, felsefi düşünceyi diğer düşünme biçimlerinden ayıran özellikleri ve iyi bir felsefi sorunun nasıl kurulduğunu öğreneceğiz. Sonunda felsefenin bireye ve topluma neler kazandırdığını da tartışacağız."
     },
     {
-      type: "example",
-      title: "Paragraftan nitelik bulma",
-      q: "Filozof \"Düşünmek nedir?\" diye sorup zihnini kendi etkinliğine çeviriyor. Hangi nitelik?",
-      a: "Düşüncenin kendi üzerine dönmesi → refleksiflik",
-      say: "Paragrafta filozof dış dünyayı değil, kendi düşünme etkinliğini sorguluyor. Düşüncenin kendi üzerine dönmesine refleksiflik diyoruz. Eleştirellikle karıştırma; eleştirellik bir bilgiyi ya da iddiayı sorgulamak, refleksiflik ise düşüncenin kendisini konu edinmektir."
+      "type": "bullets",
+      "title": "Anlam ve tanımlar",
+      "items": [
+        "Philo: sevgi, sophia: bilgelik",
+        "Platon: var olanın bilgisi",
+        "Aristoteles: ilk ilke ve nedenler",
+        "Kant: felsefe yapmak öğrenilir",
+        "Ortak bir tanım yok"
+      ],
+      "say": "Felsefe bilgelik sevgisi demektir. Filozoflar onu farklı tanımlar: Aristoteles varlığın ilk ilke ve nedenlerinin araştırılması der, Kant ise felsefenin ezberlenmediğini, felsefe yapmanın öğrenildiğini söyler. Her tanım filozofun kendi sistemini yansıttığı için ortak bir tanım yapmak zordur."
     },
     {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["Felsefe: bilgelik sevgisi", "Sorular cevaplardan önemli", "Bilimi ayıran: deney ve gözlem", "Bilgi, varlık, ahlak, sanat, din, siyaset, bilim"],
-      say: "Özetleyelim: Felsefe bilgelik sevgisidir ve tek bir tanımı yoktur. Eleştirel, refleksif ve bütüncüldür; bilimden farkı deneyle sınanamamasıdır. Bilgi, varlık, ahlak, sanat, din, siyaset ve bilim felsefesi ana alanlardır; şimdi mini testle kendini dene!"
+      "type": "bullets",
+      "title": "Felsefi düşüncenin özellikleri",
+      "items": [
+        "Hayret, merak, şüphe, sorgulama",
+        "Rasyonel, tutarlı, sistemli",
+        "Refleksif ve eleştirel",
+        "Evrensel",
+        "Yığılımlı ilerleme"
+      ],
+      "say": "Felsefi düşünce hayretle ve merakla başlar, şüphe eder ve sorgular. Akla dayanır, tutarlı ve sistemlidir. Refleksiftir, yani düşünce kendine dönüp kendini sorgular. Sorduğu sorular bütün insanlığı ilgilendirir ve her filozof öncekilerin sorularını yeniden ele alarak ilerler."
+    },
+    {
+      "type": "compare",
+      "title": "Felsefe ve bilim",
+      "left": {
+        "label": "Felsefe",
+        "items": [
+          "Akıl yürütme ve sorgulama",
+          "Varlığın bütünü, kavramlar",
+          "Tek ve kesin cevap yok",
+          "Eski cevaplar okunmaya devam eder"
+        ]
+      },
+      "right": {
+        "label": "Bilim",
+        "items": [
+          "Gözlem ve deney",
+          "Belirli bir olgu alanı",
+          "Sonuçlar sınanabilir",
+          "Yeni kuram eskisinin yerini alabilir"
+        ]
+      },
+      "say": "İkisi de akla dayanır, eleştirel ve sistemlidir; bu benzerlik sorularda tuzak olabilir. Fark yöntemdedir: Bilim belirli bir alanı gözlem ve deneyle inceler. Felsefe ise kavramları ve varlığın bütününü akıl yürütmeyle sorgular ve eski cevaplar okunmaya devam eder."
+    },
+    {
+      "type": "steps",
+      "title": "Felsefi soru nasıl kurulur?",
+      "items": [
+        "Düşündürücü bir durum seç",
+        "İçindeki kavramı bul",
+        "Soruyu genelleştir",
+        "Deneyle kapanıp kapanmadığını sına",
+        "Doğurduğu yeni soruları yaz"
+      ],
+      "say": "Önce düşündürücü bir durumdan başla, örneğin sözünü tutmayan bir arkadaş. Sonra içindeki kavramı bul: söz vermek. Soruyu genelleştir: Söz vermek neden bağlayıcıdır? Bu soru deneyle kapanmıyor ve yeni sorular doğuruyorsa felsefi bir soru kurmuşsun demektir."
+    },
+    {
+      "type": "example",
+      "title": "Paragraftan özellik bulma",
+      "q": "\"Adalet herkese eşit davranmaktır diye düşünüyordum; sonra bu fikri neden kabul ettiğimi kendime sordum.\" Hangi özellik?",
+      "a": "Düşünce kendi üzerine dönüyor → refleksif olma",
+      "say": "Burada öğrenci başkasının görüşünü değil, kendi düşüncesinin kaynağını sorguluyor. Düşüncenin kendi üzerine dönmesine refleksiyon denir. Bunu eleştirellikle karıştırma; eleştirellikte genellikle başkasından ya da dışarıdan gelen bir görüş sorgulanır."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Felsefe: bilgelik sevgisi",
+        "Ortak tanım yok, sorgulama var",
+        "Felsefi soru deneyle kapanmaz",
+        "Bilimi ayıran: gözlem ve deney",
+        "İşlev: eleştirel düşünce, demokratik kültür"
+      ],
+      "say": "Özetleyelim: Felsefe bilgelik sevgisidir ve ortak bir tanımı yoktur. Felsefi soru kavramsaldır, deneyle kapanmaz ve yeni sorular doğurur. Felsefe bireye eleştirel düşünmeyi, topluma tartışma kültürünü kazandırır. Şimdi mini testle kendini dene!"
     }
   ]
 });
 
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u2",
-  order: 101,
-  title: "Felsefe, Mantık ve Argümantasyon",
-  grade: 10,
-  maarif: "Felsefe 10. sınıf, 2. ünite: Felsefe, Mantık ve Argümantasyon"
-});
-
 TYT.topic({
-  unit: "fel-u2",
-  id: "fel-felsefe-ile-dusunme",
-  title: "Felsefe ile Düşünme: Argüman ve Akıl Yürütme",
-  minutes: 45,
-  level: 2,
-  freq: 2,
-  summary: "Önerme, argüman, öncül ve sonuç kavramlarını; tümdengelim, tümevarım ve analoji arasındaki farkları ve TYT paragraflarında sık karşılaşılan mantık hatalarını öğreneceksin.",
-  goals: [
-    "Bir metindeki argümanın öncüllerini ve sonucunu ayırt eder.",
-    "Tümdengelim, tümevarım ve analojiyi örnekler üzerinden karşılaştırır.",
-    "Geçerlilik ile doğruluk arasındaki farkı açıklar.",
-    "Günlük tartışmalardaki mantık hatalarını tespit eder."
+  "unit": "fel-10-u1",
+  "id": "fel-felsefe-tarihi",
+  "title": "Felsefi Düşüncenin Doğuşu, Gelişimi ve Felsefe Gelenekleri",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Felsefenin Miletos'ta hangi koşullarda doğduğunu, İlk Çağ'dan 20. yüzyıla dönemlerin temel sorularını ve felsefenin tek bir kültüre indirgenemeyeceğini gösteren dünya felsefe geleneklerini öğreneceksin.",
+  "goals": [
+    "Felsefenin ortaya çıkışını kültürel, ekonomik, siyasal ve bilimsel koşullarla ilişkilendirir.",
+    "Felsefenin doğuşunun tek bir nedene bağlanamayacağını gerekçeleriyle tartışır.",
+    "Felsefe tarihinin dönemlerini temel soruları ve temsilcileriyle sıralar.",
+    "Dünya felsefe geleneklerini öne çıkan düşünürleri ve ilgi alanlarıyla eşleştirir."
   ],
-  sections: [
+  "outcomes": [
     {
-      h: "Kavram, önerme ve argüman",
-      body: "Felsefe iddialarını gerekçelerle savunur; bu yüzden felsefe ile düşünmenin temeli **argümandır**. Önce yapı taşlarını tanıyalım:\n\n- **Kavram:** Nesnelerin ortak özelliklerini kapsayan zihinsel tasarım (insan, adalet, üçgen).\n- **Önerme:** Doğru ya da yanlış olabilen, hüküm bildiren cümle. \"Kar beyazdır.\" bir önermedir. Soru, emir, dilek ve ünlem cümleleri doğru ya da yanlış olamayacağı için önerme değildir.\n- **Argüman:** Bir ya da daha fazla önermeden (öncül) başka bir önermeye (sonuç) ulaşılan akıl yürütme.\n\n**Öncül** gerekçedir; **sonuç** ise gerekçelerle desteklenen iddiadır. Metinde \"çünkü, zira, -dığı için\" gibi ifadeler genellikle öncülü; \"o hâlde, demek ki, bu yüzden, dolayısıyla\" gibi ifadeler sonucu haber verir.\n\n> İpucu: Sonuç her zaman paragrafın sonunda olmaz. Kendine \"Yazar beni neye ikna etmeye çalışıyor?\" diye sor; cevap sonuçtur."
-    },
-    {
-      h: "Geçerlilik ve doğruluk",
-      body: "**Doğruluk** önermelerin içeriğiyle, **geçerlilik** argümanın biçimiyle ilgilidir. Öncüller doğru kabul edildiğinde sonucun da zorunlu olarak doğru olduğu argüman **geçerlidir**.\n\n- \"Bütün kuşlar uçar. Penguen bir kuştur. O hâlde penguen uçar.\" Biçim geçerlidir ama ilk öncül yanlış olduğu için sonuç yanlıştır.\n- Hem geçerli hem de öncülleri gerçekten doğru olan argümana **sağlam argüman** denir.\n\nYani geçerli bir argümanın sonucu yanlış olabilir; bunun için öncüllerinden en az birinin yanlış olması gerekir."
-    },
-    {
-      h: "Tümdengelim, tümevarım ve analoji",
-      body: "| Akıl yürütme | Yön | Sonucun niteliği | Örnek |\n| --- | --- | --- | --- |\n| Tümdengelim (dedüksiyon) | Genelden özele | Zorunlu | Bütün metaller iletkendir; bakır metaldir; o hâlde bakır iletkendir. |\n| Tümevarım (endüksiyon) | Özelden genele | Olası | Gözlenen bütün kuğular beyazdı; o hâlde bütün kuğular beyazdır. |\n| Analoji (benzetme) | Özelden özele | Olası | Dünya'da su ve atmosfer var, canlı da var; Mars'ta da su izi var; o hâlde Mars'ta da canlı olabilir. |\n\nAyrıntılar ÖSYM'nin sevdiği yerdir:\n\n- Tümdengelimin sonucu öncüllerde zaten kapalı olarak bulunur; bu yüzden **yeni bilgi vermez** ama kesindir. Matematik ve mantıkta kullanılır.\n- Tümevarım **yeni bilgi verir** ama sonucu olasıdır; tek bir karşı örnek (bir siyah kuğu) genellemeyi çürütür. Deneysel bilimlerin temel yöntemidir.\n- Bütün örnekler tek tek incelenirse **tam tümevarım** yapılır ve sonuç kesindir: \"Sınıftaki 30 öğrencinin hepsinin boyunu ölçtüm; hepsi 150 cm'den uzun.\"\n- Analojide benzerlik ne kadar güçlüyse sonuç o kadar güvenilirdir; ama sonuç hiçbir zaman zorunlu değildir."
-    },
-    {
-      h: "Mantık hataları (safsatalar)",
-      body: "Mantık hatası, ikna edici görünen ama gerekçesi sonucu desteklemeyen akıl yürütmedir. En sık sorulanlar:\n\n- **Kişiye saldırı:** Görüşü değil, görüşü savunan kişiyi hedef almak. \"Sigaranın zararlı olduğunu söyleyen doktor kendisi de içiyor, ona inanma.\"\n- **Yetkiye (otoriteye) başvurma:** Alanında uzman olmayan bir ünlünün sözünü kanıt saymak.\n- **Çoğunluğa başvurma:** \"Herkes böyle düşünüyorsa doğrudur.\"\n- **Acındırma:** Gerekçe yerine merhamete seslenmek.\n- **Tehdit (kuvvete başvurma):** Korkutarak kabul ettirmek.\n- **Bilgisizliğe başvurma:** \"Yanlış olduğu kanıtlanmadı, o hâlde doğrudur.\"\n- **Aceleci genelleme:** Az sayıda örnekten genel sonuç çıkarmak.\n- **Yanlış nedensellik:** Art arda gelen iki olayı neden sonuç sanmak. \"Kırmızı kalemle yazdım, sınavım iyi geçti.\"\n- **Döngüsel akıl yürütme:** Kanıtlanacak sonucu öncül olarak kullanmak.\n- **Yanlış ikilem:** Başka seçenekler varken yalnızca iki seçenek sunmak."
-    },
-    {
-      h: "Bağlam: Günlük tartışmada argüman",
-      body: "Sosyal medyada \"Bu ürünü iki milyon kişi kullanıyor, demek ki en iyisi.\" diyen bir reklam **çoğunluğa başvurma** hatası yapar; kullanıcı sayısı ürünün kalitesini kanıtlamaz. Maarif Modeli'nin önemsediği argümantasyon becerisi tam olarak budur: bir iddiayı gerekçeleriyle birlikte değerlendirmek ve gerekçe ile sonuç arasındaki bağın sağlam olup olmadığını sorgulamak.\n\n> TYT'de nasıl sorulur? Bir diyalog ya da reklam metni verilir; hangi akıl yürütme türünün kullanıldığı veya hangi mantık hatasının yapıldığı sorulur. Önce sonucu bul, sonra gerekçenin sonucu gerçekten destekleyip desteklemediğine bak."
+      "code": "FEL.10.1.1",
+      "text": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme"
     }
   ],
-  keyPoints: [
-    "Önerme, doğru ya da yanlış olabilen hüküm cümlesidir; soru, emir ve ünlem cümleleri önerme değildir.",
-    "Argüman, öncüllerden (gerekçeler) ve sonuçtan (iddia) oluşur.",
-    "\"Çünkü, zira\" öncülü; \"o hâlde, demek ki, bu yüzden\" sonucu haber verir.",
-    "Geçerlilik biçimle, doğruluk içerikle ilgilidir; geçerli ve öncülleri doğru argüman sağlamdır.",
-    "Tümdengelim: genelden özele, sonuç zorunlu, yeni bilgi vermez.",
-    "Tümevarım: özelden genele, sonuç olası, yeni bilgi verir; tam tümevarımda sonuç kesindir.",
-    "Analoji: özelden özele, benzerliğe dayanır, sonuç olasıdır.",
-    "Mantık hatası, gerekçenin sonucu desteklemediği ama ikna edici görünen akıl yürütmedir."
-  ],
-  pitfalls: [
-    "Geçerli bir argümanın sonucunun her zaman doğru olduğunu sanmak; öncüller yanlışsa sonuç yanlış olabilir.",
-    "Tümevarımın sonucunu kesin sanmak; tek bir karşı örnek genellemeyi çürütür.",
-    "Analojiyi tümevarımla karıştırmak: analojide genel bir yargıya değil, başka bir tekil duruma ulaşılır.",
-    "Uzman görüşüne başvurmayı her durumda hata saymak; hata, alanı dışındaki birinin sözünü kanıt saymaktır."
-  ],
-  examples: [
+  "basis": "FEL.10.1.1 b) alt maddesi ve 'Felsefi Düşüncenin Gelişimi' içerik çerçevesi: felsefenin ortaya çıkışı, tarihsel gelişimi ve dünya felsefe gelenekleri (Hint, Çin, Türk-İslam, Antik Yunan, Fransız, Alman, Anglosakson, Amerikan). Eski 11. sınıf felsefe tarihi bilgisi bu çerçevede özetlenir.",
+  "sections": [
     {
-      q: "\"Komşumuzun köpeği yabancı birini görünce havlar. Bizim köpek de komşunun köpeğiyle aynı cinstendir ve aynı yaştadır. O hâlde bizim köpek de yabancıları görünce havlayacaktır.\" Bu akıl yürütmenin türünü ve sonucunun niteliğini belirleyiniz.",
-      a: "1. Öncül tekil bir durumdan (komşunun köpeği) söz ediyor.\n2. Sonuç da tekil bir duruma (bizim köpek) ulaşıyor; ortada genel bir yargı yok.\n3. Geçiş, iki köpek arasındaki **benzerliğe** (cins, yaş) dayanıyor.\n\nÖzelden özele giden ve benzerliğe dayanan bu akıl yürütme **analojidir**. Sonuç **olasıdır**; bizim köpek farklı eğitilmiş olabilir."
+      "h": "Felsefe Miletos'ta nasıl doğdu?",
+      "body": "Felsefe, MÖ 6. yüzyılda Batı Anadolu kıyısındaki İyonya bölgesinin **Miletos** kentinde ortaya çıktı. Bu doğuşta birçok koşul birlikte etkiliydi:\n\n- **Ekonomik:** Liman kenti Miletos ticaretle zenginleşti; refah, bazı insanlara düşünmeye ayırabilecekleri boş zaman sağladı.\n- **Kültürel:** Ticaret yolları farklı halkları, inançları ve anlatıları bir araya getirdi; farklı açıklamalarla karşılaşmak sorgulamayı kolaylaştırdı.\n- **Siyasal:** Kent devletlerinde bilgiyi tekelinde tutan güçlü bir rahip sınıfı yoktu; görece özgür bir tartışma ortamı vardı.\n- **Bilimsel:** Mısır'ın geometri ve Mezopotamya'nın astronomi birikimi bu bölgeye ulaştı.\n\nİlk filozoflar evreni mitlerle değil akılla açıklamaya çalıştı ve \"Her şeyin ana maddesi (**arkhe**) nedir?\" diye sordu: **Thales** su, **Anaksimandros** sınırsız ve belirsiz olan (apeiron), **Anaksimenes** hava dedi. Ardından **Herakleitos** her şeyin değiştiğini, **Parmenides** ise varlığın değişmediğini savundu.\n\n> Dikkat: Felsefenin doğuşu tek bir nedene bağlanamaz; bu koşullar birlikte etkili olmuştur."
     },
     {
-      q: "\"Bu kitabın verdiği bilgiler doğrudur, çünkü kitapta yazan her şey doğrudur.\" Bu cümledeki mantık hatası nedir?",
-      a: "Kanıtlanmak istenen sonuç (kitabın bilgileri doğrudur) ile gerekçe (kitapta yazan her şey doğrudur) aynı şeyi söylüyor. Gerekçe, sonucu baştan varsayıyor.\n\nBu, **döngüsel akıl yürütme** hatasıdır."
+      "h": "Dünya felsefe gelenekleri",
+      "body": "Felsefi düşünce yalnızca Antik Yunan'a ait değildir. Farklı tarihsel ve kültürel bağlamlarda farklı sorular, kavramlar ve bakış açıları doğmuştur:\n\n| Gelenek | Öne çıkan isim ya da kaynak | Temel ilgi |\n| --- | --- | --- |\n| Hint | Upanişadlar, Buda | Benlik, acı ve kurtuluş |\n| Çin | Konfüçyüs, Lao Tzu | Erdem, toplumsal uyum, Tao (yol) |\n| Türk-İslam | Farabi, İbn Sina, Yusuf Has Hacib, Gazali | Varlık, akıl ve vahiy, erdemli toplum, adalet |\n| Antik Yunan | Sokrates, Platon, Aristoteles | Arkhe, erdem, idea, mantık |\n| Fransız | Descartes, Bergson, Sartre | Yöntemsel şüphe, sezgi, özgürlük |\n| Alman | Kant, Hegel, Heidegger | Aklın sınırları, tarih ve tin, varlık |\n| Anglosakson | Locke, Hume, Mill | Deney, özgürlük, fayda |\n| Amerikan | Peirce, James, Dewey | Pragmatizm: düşüncenin pratik sonuçları |\n\n> Dikkat: Felsefe tek bir kültüre, coğrafyaya ya da düşünme biçimine indirgenemez."
+    },
+    {
+      "h": "Dönemler ve temel sorular",
+      "body": "| Dönem | Temel soru | Temsilciler |\n| --- | --- | --- |\n| İlk Çağ (MÖ 6. yüzyıl – MS 2. yüzyıl) | Arkhe nedir? İnsan ve erdem nedir? | Thales, Sokrates, Platon, Aristoteles |\n| Orta Çağ (MS 2. – 15. yüzyıl) | İnanç ile akıl nasıl ilişkilidir? | Augustinus, Farabi, İbn Sina, Aquinas |\n| 15.–17. yüzyıl | Doğru bilgiye hangi yöntemle ulaşılır? | Bacon, Descartes, Spinoza |\n| 18.–19. yüzyıl | Aklın sınırları, özgürlük ve tarih | Kant, Hegel, Mill |\n| 20. yüzyıl | Dil, varoluş ve bilim | Husserl, Wittgenstein, Sartre, Popper |\n\nİlk Çağ'da Sofistler ve Sokrates felsefenin ilgisini doğadan insana çevirdi. Orta Çağ'da akıl ile inanç ilişkisi hem İslam hem Hristiyan dünyasında tartışıldı (ayrıntısı 11. sınıfın Akıl ve İnanç ünitesinde). Rönesans ve bilim devrimiyle yöntem öne çıktı. Aydınlanma'da **Kant**, insanları başkasının yönlendirmesi olmadan düşünmeye çağırdı: **\"Aklını kullanma cesaretini göster!\"** Toplum sözleşmesi kuramları siyaset felsefesinde, varoluşçuluk ise Hayatın Anlamı ünitesinde ayrıntılı işlenir."
+    },
+    {
+      "h": "Dönemin koşulları ve filozofun sözü",
+      "body": "Bir düşünceyi anlamak için onu doğuran koşullara bakmak gerekir. Bilim devriminin yaşandığı 17. yüzyılda **Descartes**'ın kesin bir yöntem araması, Aydınlanma'da **Kant**'ın akla güvenmesi, iki dünya savaşının ardından **Sartre**'ın özgürlüğü ve sorumluluğu öne çıkarması rastlantı değildir.\n\n> TYT'de nasıl sorulur? Bir düşünürün sözü verilir; hangi döneme ait olduğu ya da hangi koşullarla ilişkili olduğu sorulur. Dönemin temel sorusunu hatırla: İlk Çağ'da arkhe ve insan, Orta Çağ'da inanç ve akıl, 15.–17. yüzyılda yöntem, Aydınlanma'da akıl ve özgürlük, 20. yüzyılda dil, varoluş ve bilim."
     }
   ],
-  quiz: [
+  "keyPoints": [
+    "Felsefe MÖ 6. yüzyılda Miletos'ta (İyonya) doğdu; ilk soru arkhe idi.",
+    "Thales su, Anaksimandros apeiron, Anaksimenes hava dedi; Herakleitos değişimi, Parmenides değişmezliği savundu.",
+    "Doğuşa ekonomik (ticaret, refah, boş zaman), kültürel, siyasal (görece özgür ortam) ve bilimsel (Mısır ve Mezopotamya birikimi) koşullar birlikte etki etti.",
+    "Felsefenin doğuşu tek bir nedene bağlanamaz; felsefe tek bir kültüre indirgenemez.",
+    "Felsefe gelenekleri: Hint, Çin, Türk-İslam, Antik Yunan, Fransız, Alman, Anglosakson, Amerikan.",
+    "Amerikan geleneği pragmatizmle (Peirce, James, Dewey) öne çıkar.",
+    "Dönem soruları: İlk Çağ arkhe ve insan; Orta Çağ inanç ve akıl; 15.–17. yüzyıl yöntem; Aydınlanma akıl ve özgürlük; 20. yüzyıl dil, varoluş ve bilim.",
+    "Kant: \"Aklını kullanma cesaretini göster!\" (Aydınlanma)."
+  ],
+  "pitfalls": [
+    "Felsefenin doğuşunu tek bir nedene (yalnızca ticarete ya da yalnızca boş zamana) bağlamak.",
+    "Felsefeyi yalnızca Antik Yunan'a özgü sanmak: Hint, Çin ve Türk-İslam düşüncesinde de felsefi sorular sistemli biçimde ele alınmıştır.",
+    "Gelenek-düşünür eşleştirmesinde ülkeleri karıştırmak: Descartes ve Bergson Fransız, Kant ve Hegel Alman, Locke ve Hume Anglosakson geleneğindedir.",
+    "Mitlerle açıklamayı felsefe saymak: felsefe, doğayı akıl ve gerekçeyle açıklama çabasıyla başlar."
+  ],
+  "examples": [
     {
-      q: "Aşağıdakilerden hangisi bir önerme değildir?",
-      choices: ["Ankara, Türkiye'nin başkentidir.", "Lütfen kapıyı kapatır mısın?", "Bütün insanlar ölümlüdür.", "Bazı kuşlar uçamaz.", "Hiçbir üçgenin dört kenarı yoktur."],
-      answer: 1,
-      why: "Önerme, doğru ya da yanlış olabilen hüküm cümlesidir. Rica ya da soru bildiren bir cümle doğru veya yanlış olamaz. Diğer cümlelerin hepsi bir hüküm bildirir."
-    },
-    {
-      q: "Ece: \"Yeni park projesine karşıyım, çünkü projeyi hazırlayan mimarın geçen yıl trafik cezası aldığını duydum.\" Ece'nin akıl yürütmesindeki hata aşağıdakilerden hangisidir?",
-      choices: ["Çoğunluğa başvurma", "Aceleci genelleme", "Yanlış ikilem", "Kişiye saldırı", "Döngüsel akıl yürütme"],
-      answer: 3,
-      why: "Ece projenin kendisini değil, projeyi hazırlayan kişiyi hedef alıyor. Mimarın trafik cezası, projenin iyi ya da kötü olduğuyla ilgili bir gerekçe değildir. Bu, kişiye saldırı hatasıdır."
-    },
-    {
-      q: "Bir öğrenci, üç ayrı deneyde ısıtılan demir, bakır ve alüminyum çubukların uzadığını gözlemliyor ve \"Isıtılan bütün metaller genleşir.\" sonucuna varıyor. Öğrencinin akıl yürütmesiyle ilgili aşağıdakilerden hangisi doğrudur?",
-      choices: ["Özelden genele giden bir tümevarımdır; sonucu olasıdır.", "Genelden özele giden bir tümdengelimdir; sonucu zorunludur.", "Özelden özele giden bir analojidir; sonucu kesindir.", "Tam tümevarımdır; çünkü bütün metaller incelenmiştir.", "Döngüsel akıl yürütmedir; sonuç öncüllerde varsayılmıştır."],
-      answer: 0,
-      why: "Üç tekil gözlemden bütün metaller hakkında genel bir yargıya ulaşılıyor; bu tümevarımdır. Bütün metaller tek tek incelenmediği için tam değil eksik tümevarımdır ve sonuç olasıdır."
-    },
-    {
-      q: "\"Bütün memeliler akciğerle solunum yapar. Yunus bir memelidir. O hâlde yunus akciğerle solunum yapar.\" Bu argümanla ilgili aşağıdakilerden hangisi söylenemez?",
-      choices: ["Genelden özele giden bir akıl yürütmedir.", "Öncüller doğruysa sonuç zorunlu olarak doğrudur.", "Sonuç, öncüllerde kapalı olarak bulunmaktadır.", "\"O hâlde\" ifadesi sonucu haber vermektedir.", "Sonucu olasılık taşıyan bir tümevarımdır."],
-      answer: 4,
-      why: "Argüman tümdengelimdir: Genelden özele gider, sonucu zorunludur ve sonuç öncüllerde zaten vardır. Sonucunun olası olması tümevarımın özelliğidir; bu argüman için söylenemez."
-    },
-    {
-      q: "Bir enerji içeceği reklamında ünlü bir futbolcu şöyle diyor: \"Bu içecek bağışıklığı güçlendirir; ben söylüyorsam doğrudur.\" Reklamdaki akıl yürütmede hangi mantık hatası yapılmıştır?",
-      choices: ["Acındırma", "Bilgisizliğe başvurma", "Yetkiye (otoriteye) başvurma", "Yanlış nedensellik", "Yanlış ikilem"],
-      answer: 2,
-      why: "Futbolcu tıp ya da beslenme alanında uzman değildir; onun sözü bağışıklıkla ilgili bir kanıt olamaz. Alanı dışındaki bir ünlünün sözünü kanıt saymak, yetkiye başvurma hatasıdır."
+      "q": "\"Miletos'un limanına Mısır'dan, Fenike'den, Mezopotamya'dan gemiler gelirdi. Tüccarlar mallarla birlikte tanrılarını, takvimlerini ve geometri bilgilerini de taşırdı. Bir halkın anlatısında evren bir biçimde, başka bir halkınkinde bambaşka bir biçimde yaratılıyordu.\" Bu metin felsefenin doğuşuna etki eden hangi koşulları gösterir?",
+      "a": "1. \"Liman\" ve \"tüccarlar\" ifadeleri **ekonomik** koşulu (ticaret ve refah) gösterir.\n2. Farklı halkların evren anlatılarının karşılaşması **kültürel** koşuldur; anlatılar çatışınca \"Hangisi doğru?\" sorusu doğar.\n3. \"Takvim ve geometri bilgileri\" Mısır ve Mezopotamya kaynaklı **bilimsel** birikimdir.\n\nDemek ki metin, felsefenin doğuşunun tek bir nedene değil, birden çok koşulun birlikte etkisine bağlı olduğunu gösteriyor."
     }
   ],
-  video: [
+  "quiz": [
     {
-      type: "intro",
-      title: "Felsefe ile Düşünme",
-      subtitle: "Argüman, akıl yürütme ve mantık hataları",
-      say: "Merhaba! Felsefe iddialarını gerekçelerle savunur, yani argüman kurar. Bu derste öncül ile sonucu ayırmayı, tümdengelim, tümevarım ve analojiyi tanımayı ve en sık yapılan mantık hatalarını yakalamayı öğreneceğiz."
+      "q": "\"İyonya kentlerinde yasalar ve kamusal sorunlar meydanda tartışılabiliyordu. Bir yurttaş, yöneticinin ya da rahibin sözünü gerekçe istemeden kabul etmek zorunda değildi.\" Bu parçada felsefenin doğuşuna etki eden hangi koşul öne çıkmaktadır?",
+      "choices": [
+        "Ticaretle gelen refah ve boş zaman",
+        "Görece özgür siyasal ortam",
+        "Mısır'dan gelen geometri bilgisi",
+        "Mezopotamya'nın astronomi birikimi",
+        "Kutsal metinlere dayalı tek bir öğreti"
+      ],
+      "answer": 1,
+      "why": "Parça, kamusal tartışmanın ve otoriteyi sorgulamanın mümkün olduğu bir ortamı anlatıyor; bu, siyasal koşuldur. Refah ve boş zaman ekonomik, geometri ve astronomi bilgisi bilimsel koşullardır."
     },
     {
-      type: "formula",
-      title: "Argümanın yapısı",
-      formula: "Öncüller (gerekçeler) ⇒ Sonuç (iddia)",
-      note: "çünkü, zira → öncül · o hâlde, demek ki → sonuç",
-      say: "Her argümanda en az bir gerekçe ve bu gerekçelerden çıkan bir iddia vardır. Gerekçelere öncül, iddiaya sonuç diyoruz. Çünkü ve zira gibi ifadeler genellikle öncülü, o hâlde ve demek ki gibi ifadeler ise sonucu haber verir."
+      "q": "Bir tartışma programında konuklardan biri \"Felsefe yalnızca Antik Yunan'a özgü bir düşünme biçimidir; başka hiçbir kültürde felsefi düşünce yoktur.\" diyor. Diğer konuk bu yargıyı çürütmek istiyor. Konuğun aşağıdaki bilgilerden hangisini kullanması en uygundur?",
+      "choices": [
+        "Thales'in arkheyi su olarak görmesi",
+        "Platon'un Atina'da Akademia'yı kurması",
+        "Aristoteles'in mantığın kurucusu sayılması",
+        "Konfüçyüs'ün erdem ve toplumsal uyum üzerine, Upanişadların benlik üzerine sistemli düşünceler içermesi",
+        "Felsefe sözcüğünün Yunanca kökenli olması"
+      ],
+      "answer": 3,
+      "why": "Çin ve Hint geleneklerinde de felsefi sorular sistemli biçimde ele alınmıştır; bu bilgi felsefenin tek bir kültüre indirgenemeyeceğini gösterir. Diğer seçeneklerin hepsi Antik Yunan'la ilgili olduğu için yargıyı çürütmez."
     },
     {
-      type: "compare",
-      title: "Geçerlilik ve doğruluk",
-      left: { label: "Geçerlilik", items: ["Biçimle ilgilidir", "Öncüller doğruysa sonuç zorunlu"] },
-      right: { label: "Doğruluk", items: ["İçerikle ilgilidir", "Önermenin gerçeğe uygunluğu"] },
-      say: "Geçerlilik argümanın biçimiyle, doğruluk ise önermelerin içeriğiyle ilgilidir. Bütün kuşlar uçar, penguen kuştur, o hâlde penguen uçar argümanı geçerlidir ama ilk öncül yanlış olduğu için sonuç da yanlıştır. Geçerli ve öncülleri doğru olan argümana sağlam argüman denir."
+      "q": "Aşağıdaki dönem–temel soru eşleştirmelerinden hangisi doğrudur?",
+      "choices": [
+        "Orta Çağ – İnanç ile akıl nasıl ilişkilidir?",
+        "İlk Çağ – Bilimsel paradigmalar nasıl değişir?",
+        "15.–17. yüzyıl – Evrenin ana maddesi su mudur, hava mıdır?",
+        "Aydınlanma – İnsan aklını kullanmaktan neden vazgeçmelidir?",
+        "20. yüzyıl – Her şeyin ilk maddesi ateş midir?"
+      ],
+      "answer": 0,
+      "why": "Orta Çağ'ın temel sorunu inanç ile akıl ilişkisidir. Arkhe sorusu İlk Çağ'ın, paradigma tartışması 20. yüzyılın konusudur; Aydınlanma ise insanı aklını kullanmaya çağırır."
     },
     {
-      type: "bullets",
-      title: "Üç akıl yürütme",
-      items: ["Tümdengelim: genelden özele, sonuç zorunlu", "Tümevarım: özelden genele, sonuç olası", "Analoji: özelden özele, benzerliğe dayanır", "Tam tümevarımda sonuç kesindir"],
-      say: "Tümdengelim genelden özele gider; sonucu kesindir ama yeni bilgi vermez. Tümevarım tek tek gözlemlerden genel bir yargıya ulaşır; yeni bilgi verir ama sonucu olasıdır. Analoji ise iki tekil durum arasındaki benzerlikten yola çıkar ve sonucu yine olasıdır."
+      "q": "Okul kütüphanesinde \"Dünya Felsefe Gelenekleri\" adlı bir köşe hazırlanıyor ve her rafa bir gelenek yazılıyor. Kitapları yerleştiren öğrenci, aşağıdaki raf–düşünür eşleştirmelerinden hangisinde doğru karar vermiştir?",
+      "choices": [
+        "Çin rafı – Descartes",
+        "Alman rafı – Locke",
+        "Fransız rafı – Hegel",
+        "Anglosakson rafı – Konfüçyüs",
+        "Amerikan rafı – John Dewey"
+      ],
+      "answer": 4,
+      "why": "John Dewey, Peirce ve James ile birlikte Amerikan pragmatizminin temsilcisidir. Descartes Fransız, Locke Anglosakson, Hegel Alman, Konfüçyüs Çin geleneğindedir."
     },
     {
-      type: "bullets",
-      title: "Sık sorulan mantık hataları",
-      items: ["Kişiye saldırı", "Yetkiye ve çoğunluğa başvurma", "Aceleci genelleme", "Yanlış nedensellik", "Döngüsel akıl yürütme", "Yanlış ikilem"],
-      say: "Mantık hatası, ikna edici görünen ama gerekçesi sonucu desteklemeyen akıl yürütmedir. Görüş yerine kişiyi hedef almak, alanı dışındaki bir ünlünün sözünü kanıt saymak ya da herkes böyle düşünüyor demek en sık karşılaşılanlardır. Az örnekten genelleme yapmak ve art arda gelen olayları neden sonuç sanmak da sık sorulur."
+      "q": "Kant 1784'te yazdığı bir makalede insanları, başkalarının yönlendirmesine bağlı kalmadan düşünmeye çağırır ve \"Aklını kullanma cesaretini göster!\" der. Bu söz en çok hangi dönemin düşünsel koşullarıyla ilişkilidir?",
+      "choices": [
+        "Arkhe arayışının yapıldığı İlk Çağ",
+        "İnanç ile aklın uzlaştırılmaya çalışıldığı Orta Çağ",
+        "Akla, bilime ve özgürlüğe güvenin yükseldiği Aydınlanma",
+        "Dil çözümlemesinin öne çıktığı 20. yüzyıl",
+        "Mitlerle açıklamanın egemen olduğu felsefe öncesi dönem"
+      ],
+      "answer": 2,
+      "why": "Söz, 18. yüzyıl Aydınlanma düşüncesinin özüdür: Aydınlanma, insanın kendi aklını kullanma cesaretidir. Bu dönemde akla, bilime ve bireysel özgürlüğe güven yükselmiştir."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Felsefenin Doğuşu ve Gelişimi",
+      "subtitle": "Miletos'tan dünya geleneklerine",
+      "say": "Merhaba! Bu derste felsefenin nerede ve hangi koşullarda doğduğunu, yüzyıllar içinde hangi sorularla geliştiğini ve dünyanın farklı yerlerinde ortaya çıkan felsefe geleneklerini öğreneceğiz. Felsefenin tek bir kültüre ait olmadığını da birlikte göreceğiz."
     },
     {
-      type: "example",
-      title: "Reklamdaki hata",
-      q: "\"Bu ürünü iki milyon kişi kullanıyor, demek ki en iyisi.\" Hangi hata?",
-      a: "Kullanıcı sayısı kaliteyi kanıtlamaz → çoğunluğa başvurma",
-      say: "Reklam, ürünün iyi olduğunu kullanıcı sayısına dayandırıyor. Oysa bir şeyi çok kişinin tercih etmesi onun doğru ya da iyi olduğunu kanıtlamaz. Bu, çoğunluğa başvurma hatasıdır."
+      "type": "bullets",
+      "title": "Doğuşun koşulları",
+      "items": [
+        "Ekonomik: ticaret, refah, boş zaman",
+        "Kültürel: farklı halklarla karşılaşma",
+        "Siyasal: görece özgür kent ortamı",
+        "Bilimsel: Mısır ve Mezopotamya birikimi"
+      ],
+      "say": "Felsefe milattan önce altıncı yüzyılda Miletos'ta doğdu. Ticaret refah ve boş zaman getirdi, farklı kültürlerle karşılaşmak sorgulamayı kolaylaştırdı. Görece özgür kent ortamı ve Mısır ile Mezopotamya'dan gelen bilgiler de etkiliydi. Unutma, bu koşullar birlikte etki etti; doğuş tek bir nedene bağlanamaz."
     },
     {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["Argüman: öncüller ve sonuç", "Geçerlilik biçim, doğruluk içerik", "Tümdengelim kesin, diğerleri olası", "Önce sonucu bul, sonra gerekçeyi sına"],
-      say: "Özetleyelim: Argüman öncüllerden ve sonuçtan oluşur. Geçerlilik biçimle, doğruluk içerikle ilgilidir. Tümdengelimin sonucu kesin, tümevarım ve analojinin sonucu olasıdır; şimdi mini testte mantık hatalarını yakalamayı dene!"
+      "type": "bullets",
+      "title": "İlk filozoflar ve arkhe",
+      "items": [
+        "Thales: su",
+        "Anaksimandros: apeiron",
+        "Anaksimenes: hava",
+        "Herakleitos: değişim",
+        "Parmenides: değişmeyen varlık"
+      ],
+      "say": "İlk filozoflar evreni mitlerle değil akılla açıklamak istedi ve her şeyin ana maddesini sordu. Thales su, Anaksimandros sınırsız ve belirsiz olan apeiron, Anaksimenes hava dedi. Herakleitos her şeyin değiştiğini, Parmenides ise varlığın değişmediğini savundu."
+    },
+    {
+      "type": "timeline",
+      "title": "Dönemler ve temel sorular",
+      "items": [
+        {
+          "t": "MÖ 6. yüzyıl – MS 2. yüzyıl",
+          "d": "İlk Çağ: arkhe, insan ve erdem"
+        },
+        {
+          "t": "MS 2. – 15. yüzyıl",
+          "d": "Orta Çağ: inanç ve akıl"
+        },
+        {
+          "t": "15. – 17. yüzyıl",
+          "d": "Yöntem ve bilim devrimi"
+        },
+        {
+          "t": "18. – 19. yüzyıl",
+          "d": "Aydınlanma: akıl, özgürlük, tarih"
+        },
+        {
+          "t": "20. yüzyıl",
+          "d": "Dil, varoluş ve bilim"
+        }
+      ],
+      "say": "İlk Çağ'da önce evrenin ana maddesi, sonra insan ve erdem soruldu. Orta Çağ'da inanç ile akıl ilişkisi tartışıldı. On beşinci yüzyıldan sonra yöntem öne çıktı, Aydınlanma aklı ve özgürlüğü yüceltti. Yirminci yüzyılda ise dil, varoluş ve bilim felsefenin merkezine yerleşti."
+    },
+    {
+      "type": "bullets",
+      "title": "Dünya felsefe gelenekleri",
+      "items": [
+        "Hint: Upanişadlar, Buda",
+        "Çin: Konfüçyüs, Lao Tzu",
+        "Türk-İslam: Farabi, İbn Sina, Gazali",
+        "Antik Yunan: Sokrates, Platon, Aristoteles",
+        "Fransız ve Alman: Descartes, Kant",
+        "Anglosakson ve Amerikan: Locke, Dewey"
+      ],
+      "say": "Felsefe yalnızca Yunan'da doğup orada kalmadı. Hint geleneğinde benlik ve kurtuluş, Çin'de erdem ve toplumsal uyum, Türk-İslam düşüncesinde varlık, akıl ve erdemli toplum tartışıldı. Fransız, Alman, Anglosakson ve Amerikan gelenekleri de kendi sorularını geliştirdi."
+    },
+    {
+      "type": "example",
+      "title": "Söz ve dönem",
+      "q": "\"Aklını kullanma cesaretini göster!\" Kim, hangi dönem?",
+      "a": "Kant → Aydınlanma: akla ve özgürlüğe güven",
+      "say": "Bu çağrı Kant'a aittir ve Aydınlanma düşüncesini özetler. Aydınlanma, insanın başkasının yönlendirmesine bağlı kalmadan kendi aklını kullanmasıdır. Sözü dönemin koşullarıyla, yani akla, bilime ve özgürlüğe duyulan güvenle ilişkilendirmelisin."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Doğuş: Miletos, MÖ 6. yüzyıl",
+        "Tek bir nedene bağlanamaz",
+        "Felsefe tek bir kültüre ait değil",
+        "Her dönemin temel sorusu farklı"
+      ],
+      "say": "Özetleyelim: Felsefe Miletos'ta birçok koşulun birlikte etkisiyle doğdu. Hint'ten Amerikan pragmatizmine kadar farklı gelenekler felsefeyi zenginleştirdi. Her dönemin temel sorusunu hatırlarsan filozofu ve dönemi eşleştirmek kolaylaşır. Şimdi mini testle kendini dene!"
     }
   ]
 });
 
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u3",
-  order: 102,
-  title: "Varlık Felsefesi",
-  grade: 10,
-  maarif: "Felsefe 10. sınıf, 3. ünite: Varlık Felsefesi"
-});
-
 TYT.topic({
-  unit: "fel-u3",
-  id: "fel-varlik-felsefesi",
-  title: "Varlık Felsefesi (Ontoloji)",
-  minutes: 45,
-  level: 2,
-  freq: 3,
-  summary: "Varlığın var olup olmadığı ve varlığın ne olduğu sorularına verilen cevapları; materyalizm, idealizm, düalizm, oluş felsefesi, fenomenoloji ve varoluşçuluğu filozoflarıyla birlikte öğreneceksin.",
-  goals: [
-    "Varlık felsefesinin temel sorularını açıklar.",
-    "Varlığın var olup olmadığına ilişkin nihilist, realist ve idealist yaklaşımları karşılaştırır.",
-    "Varlığın ne olduğuna ilişkin görüşleri temsilcileriyle eşleştirir.",
-    "Bir metindeki ontolojik görüşü gerekçeleriyle tespit eder."
+  "unit": "fel-10-u2",
+  "id": "fel-felsefe-ile-dusunme",
+  "title": "Düşünme ve Dil, Mantık ve Argümantasyon",
+  "minutes": 55,
+  "level": 2,
+  "freq": 2,
+  "summary": "Düşünme ile dil arasındaki ilişkiyi, mantığın akıl ilkelerini, önerme ve argüman kavramlarını, bir ifadeyi öncül ve sonuçlarına ayırmayı ve altı temel safsatayı tanımayı öğreneceksin.",
+  "goals": [
+    "Düşünme ile dil arasındaki karşılıklı ilişkiyi örneklerle yapılandırır.",
+    "Dört akıl ilkesini tanır ve bir örnekte hangi ilkenin çiğnendiğini belirler.",
+    "Önerme olan ve olmayan ifadeleri ayırt eder; tümdengelim, tümevarım ve analojiyi karşılaştırır.",
+    "Günlük dildeki bir argümanı bağlamından koparmadan öncül (P) ve sonuç (C) olarak gösterir.",
+    "Sosyal medya, haber ve tartışma örneklerinde safsata türlerini ve toplumsal etkilerini yorumlar."
   ],
-  sections: [
+  "outcomes": [
     {
-      h: "Ontoloji neyi sorar?",
-      body: "Varlık felsefesi (ontoloji), var olanı **var olması bakımından** inceler. Bilimler varlığın belirli bir parçasıyla (canlılar, maddeler, toplum) uğraşır; ontoloji ise varlığın bütününe yönelir. Temel sorular şunlardır:\n\n- Varlık var mıdır, yoksa bir yanılsama mıdır?\n- Varlık nedir; madde mi, düşünce mi, ikisi birden mi?\n- Varlık değişmez mi, yoksa sürekli bir oluş mu?\n- Varlık tek bir ilkeden mi, birden fazla ilkeden mi oluşur?\n\nİlk filozoflar her şeyin kendisinden türediği ilk ilkeyi, yani **arkheyi** aradı. Bu arayış felsefenin başlangıcı sayılır."
+      "code": "FEL.10.2.1",
+      "text": "Düşünme ve dil ilişkisini yapılandırabilme"
     },
     {
-      h: "Varlık var mıdır?",
-      body: "**Nihilizm (hiççilik):** Varlığın gerçekliğini reddeder. Sofist **Gorgias**'ın üç önermesi ünlüdür: \"Hiçbir şey yoktur; olsaydı bile bilinemezdi; bilinseydi bile başkasına aktarılamazdı.\"\n\n**Realizm (gerçekçilik):** Varlık, onu algılayan zihinden bağımsız olarak gerçekten vardır. Filozofların büyük çoğunluğu bu görüştedir. 20. yüzyılda **Nicolai Hartmann** varlığın bilinçten bağımsız olduğunu savunmuş ve onu katmanlar hâlinde (inorganik, organik, ruhsal ve tinsel katman) ele almıştır.\n\n**Öznel idealizm:** **Berkeley**'e göre \"var olmak algılanmaktır\". Nesneler ancak bir zihin tarafından algılandıkları sürece vardır. Yani Berkeley varlığı reddetmez; yalnızca zihinden bağımsız olduğunu kabul etmez."
-    },
-    {
-      h: "Varlık nedir? Temel görüşler",
-      body: "| Görüş | Varlığın özü | Temsilciler |\n| --- | --- | --- |\n| Materyalizm | Madde | Thales (su), Anaksimenes (hava), Empedokles (dört öge), Demokritos (atom), Marx |\n| İdealizm | İdea, düşünce, ruh | Platon (idealar), Berkeley, Hegel (mutlak tin) |\n| Düalizm | Madde ve ruh | Descartes |\n| Oluş felsefesi | Sürekli değişim | Herakleitos, Whitehead |\n| Fenomenoloji | Bilince görünen fenomen | Husserl |\n| Varoluşçuluk | İnsanın varoluşu | Kierkegaard, Heidegger, Sartre |\n\nTabloya sığmayan ama sık sorulan ayrıntılar:\n\n- **Pythagoras** varlığın özünü maddede değil **sayıda** görür; evrendeki düzeni sayısal oranlarla açıklar.\n- **Descartes**'ın düalizminde iki ayrı töz vardır: özü düşünmek olan **ruh** ve özü yer kaplamak olan **madde**.\n- **Farabi**, varlığın Tanrı'dan (İlk Varlık) taşma yoluyla, yani **sudur** ile meydana geldiğini savunur.\n- **İbn Sina** varlığı ikiye ayırır: varlığı kendinden olan **zorunlu varlık** (Tanrı) ve varlığı başkasına bağlı olan **mümkün varlık**."
-    },
-    {
-      h: "Değişen varlık, değişmeyen varlık",
-      body: "TYT'nin en sevdiği karşıtlıklardan biri:\n\n- **Herakleitos:** \"Her şey akar.\" \"Aynı ırmakta iki kez yıkanılmaz.\" Varlık sürekli değişir; değişimin ardında evrensel bir düzen ilkesi olan **logos** vardır. Arkhe olarak ateşi görür.\n- **Parmenides:** \"Varlık vardır, yokluk yoktur.\" Varlık bir, değişmez ve bölünmezdir; değişim duyuların yanılsamasıdır. Gerçeğe duyularla değil, akılla ulaşılır.\n\n**Platon** bu iki görüşü uzlaştırır: Duyularla algıladığımız dünya değişir ve gölge gibidir; gerçek varlık, değişmeyen ve akılla kavranan **idealar dünyasıdır**. Öğrencisi **Aristoteles** ise ayrı bir idealar dünyasını reddeder; her somut varlığı **madde ile formun (biçimin)** birliği olarak açıklar."
-    },
-    {
-      h: "Fenomenoloji ve varoluşçuluk",
-      body: "**Husserl**'in kurduğu fenomenoloji \"Şeylerin kendisine dönelim!\" der. Varlığın ne olduğu sorusuna, ön yargıları **paranteze alarak** ve varlığa bilince göründüğü hâliyle (fenomen olarak) bakarak cevap arar.\n\nVaroluşçuluk insanı merkeze alır. **Sartre**'ın ünlü sözü: **\"Varoluş özden önce gelir.\"** Bir kâğıt bıçağı, yapılmadan önce ustasının zihninde belirlenmiş bir öze sahiptir; insan ise önce var olur, sonra seçimleriyle kendi özünü yaratır. Bu yüzden Sartre'a göre insan \"özgürlüğe mahkûmdur\". Kierkegaard varoluşçuluğun öncüsü, Heidegger ise önemli bir temsilcisidir.\n\n> TYT'de nasıl sorulur? Bir filozofun sözü verilir; görüşün adı ya da başka bir filozofla ortak noktası sorulur. Anahtar kelimeleri eşleştir: \"akış\" Herakleitos, \"atom\" Demokritos, \"algılanmak\" Berkeley, \"öz ve seçim\" Sartre."
+      "code": "FEL.10.2.2",
+      "text": "Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme"
     }
   ],
-  keyPoints: [
-    "Ontoloji, var olanı var olması bakımından inceler ve varlığın bütününe yönelir.",
-    "Nihilizm: Gorgias, \"Hiçbir şey yoktur; olsa da bilinemez; bilinse de aktarılamaz.\"",
-    "Realizm varlığın zihinden bağımsız olduğunu savunur; Berkeley'e göre var olmak algılanmaktır.",
-    "Materyalizm: Thales su, Anaksimenes hava, Empedokles dört öge, Demokritos atom; Pythagoras'a göre varlığın özü sayıdır.",
-    "İdealizm: Platon (idealar), Hegel (mutlak tin); düalizm: Descartes (ruh ve madde).",
-    "Herakleitos: her şey akar; Parmenides: varlık değişmez, değişim yanılsamadır.",
-    "Farabi: varlık Tanrı'dan sudur yoluyla meydana gelir; İbn Sina: zorunlu ve mümkün varlık.",
-    "Sartre: varoluş özden önce gelir; Husserl: şeylerin kendisine dönmek."
-  ],
-  pitfalls: [
-    "Pythagoras'ı materyalist saymak: varlığın özünü maddede değil, sayıda görür.",
-    "Platon'u materyalistlerle karıştırmak: ona göre gerçek varlık değişmeyen idealardır.",
-    "Berkeley'i nihilist sanmak: varlığı reddetmez, zihne bağlı olduğunu söyler.",
-    "Sartre'ın sözünü ters kurmak: öz varoluştan önce değil, varoluş özden önce gelir."
-  ],
-  examples: [
+  "sections": [
     {
-      q: "\"Bir nehre girdiğinde ayaklarına değen su, bir an önceki su değildir. Nehir aynı görünse de her an yenilenir; dünyada kalıcı olan tek şey değişimin kendisidir.\" Bu görüş hangi filozofa aittir ve hangi filozofun görüşüyle karşıtlık oluşturur?",
-      a: "Parçadaki anahtar ifadeler: \"her an yenilenir\", \"kalıcı olan tek şey değişim\".\n\n1. Varlığı sürekli bir akış olarak gören filozof **Herakleitos**'tur (\"Aynı ırmakta iki kez yıkanılmaz.\").\n2. Bu görüşün karşıtı, varlığın bir ve değişmez olduğunu, değişimin duyuların yanılsaması olduğunu savunan **Parmenides**'tir."
+      "h": "Düşünme ve dil",
+      "body": "**Düşünme**, zihnin kavramlar, yargılar ve akıl yürütmelerle yaptığı etkinliktir. **Dil** ise düşünceyi ifade etmeyi ve başkalarıyla paylaşmayı sağlayan işaret ve semboller sistemidir.\n\nİkisi arasındaki ilişki iki yönlüdür:\n\n- **Düşünce dille ifade edilir ve paylaşılır:** Aklındaki bir fikri ancak dile döktüğünde başkası tartışabilir, eleştirebilir.\n- **Dil düşünceyi biçimlendirir ve sınırlar:** Bildiğin kavramlar, neyi fark edip neyi ayırt edebileceğini etkiler. Sözcük dağarcığı zenginleştikçe düşünce de incelir.\n\n**Dil olmadan düşünmek mümkün müdür?** Bir satranç oyuncusu hamleleri zihninde sözcük kullanmadan canlandırabilir; bu, imgelerle düşünmenin mümkün olduğunu gösterir. Ama \"adalet\", \"özgürlük\" gibi soyut kavramlar üzerine düşünmek dil olmadan son derece zordur. Bu yüzden felsefede düşünme ile dilin iç içe olduğu kabul edilir."
     },
     {
-      q: "Aşağıdaki iki görüşün varlık sorununa yaklaşımını karşılaştırınız. (I) \"Var olmak algılanmaktır.\" (II) \"Hiçbir şey yoktur.\"",
-      a: "- I. görüş **Berkeley**'e aittir: Varlık **vardır** ama zihin tarafından algılandığı sürece vardır (öznel idealizm).\n- II. görüş **Gorgias**'a aittir: Varlığın gerçekliği **reddedilir** (nihilizm).\n\nFark: Berkeley varlığı kabul eder ama zihne bağlar; Gorgias ise varlığı tümüyle reddeder."
+      "h": "Mantık ve akıl ilkeleri",
+      "body": "**Mantık**, doğru düşünmenin kurallarını inceleyen disiplindir; kurucusu **Aristoteles** sayılır. Doğru düşünmenin dayandığı dört **akıl ilkesi** vardır:\n\n- **Özdeşlik:** Her şey kendisiyle aynıdır. Bir tartışma boyunca \"özgürlük\" sözcüğünü hep aynı anlamda kullanmalısın.\n- **Çelişmezlik:** Bir şey aynı anda ve aynı bakımdan hem kendisi hem kendisinin karşıtı olamaz. Kapı aynı anda hem açık hem kapalı olamaz.\n- **Üçüncü hâlin imkânsızlığı:** Bir şey ya öyledir ya öyle değildir, üçüncü bir ihtimal yoktur. Bir sayı ya çifttir ya çift değildir.\n- **Yeter-sebep:** Her şeyin bir sebebi vardır. Araban çalışmıyorsa bunun bir nedeni vardır."
+    },
+    {
+      "h": "Kavram, önerme, argüman ve tutarlılık",
+      "body": "**Kavram**, bir nesnenin zihindeki genel düşüncesidir. **Önerme**, doğru ya da yanlış olabilen, yargı bildiren cümledir. \"Bütün kuşlar uçar.\" yanlıştır ama önermedir. Soru (\"Saat kaç?\"), emir (\"Kapıyı kapat!\"), dilek ve istek (\"Keşke yağmur yağsa!\") doğru ya da yanlış olamayacağı için önerme değildir.\n\n**Akıl yürütme**, bilinen önermelerden yeni bir önermeye ulaşmaktır. **Argüman**, öncüller ve bu öncüllerden çıkarılan sonuçtan oluşur. **Tutarlılık**, önermelerin birbiriyle çelişmemesidir; tutarsız bir argüman ikna gücünü kaybeder.\n\n| Tür | Yön | Sonuç |\n| --- | --- | --- |\n| Tümdengelim | Genelden özele | Öncüller doğruysa zorunlu |\n| Tümevarım | Tek tek örneklerden genele | Olası |\n| Analoji | Benzerlikten benzerliğe | Olası |\n\n> Dikkat: Bir argüman biçimce doğru kurulmuş olsa da öncülleri yanlışsa sonucu yanlış olabilir; hem biçime hem içeriğe bak."
+    },
+    {
+      "h": "Argümanı P ve C olarak gösterme",
+      "body": "Günlük dildeki bir argümanı incelerken önce ifadeyi bağlamından koparmadan okursun. Sonra öncülleri **P1, P2**, sonucu **C** ile gösterir ve hepsini anlamı değiştirmeden kendi cümlelerinle nesnel biçimde yeniden yazarsın. \"Çünkü\", \"zira\" gibi sözcükler gerekçeyi; \"demek ki\", \"o hâlde\", \"bu yüzden\" sonucu haber verir.\n\n\"Kütüphane 18.00'de kapanıyor, saat de 18.15 oldu. Demek ki kütüphane şu an kapalı.\"\n\n- P1: Kütüphane saat 18.00'de kapanır.\n- P2: Şu an saat 18.15'tir.\n- C: Kütüphane şu an kapalıdır."
+    },
+    {
+      "h": "Safsatalar ve toplumsal etkileri",
+      "body": "**Safsata**, ikna edici görünen ama hatalı akıl yürütmedir. Programdaki altı tür:\n\n- **Otoriteye başvurma:** Uzmanlık alanı dışındaki ünlü birinin sözünü kanıt saymak: \"Ünlü futbolcu bu vitamin hafızayı güçlendirir dedi.\"\n- **Adam karalama:** Görüşü değil, görüşü savunan kişiyi hedef almak. Tartışma programında: \"Siz zaten hiç işçi çalıştırmadınız, ekonomi hakkında konuşamazsınız.\"\n- **Cımbızlama:** Bir sözü bağlamından koparıp anlamını değiştirmek. Haber başlığı: \"Bakan: Fiyatlar artacak\" (sözün devamı: \"önlem alınmazsa\").\n- **Popülerliğe başvurma:** \"Bir milyon kişi beğendiyse doğrudur.\"\n- **Nedensellik (yanlış neden):** Art arda gelen iki olayı neden-sonuç sanmak: \"Yeni formayı giydiğimizden beri kaybediyoruz, forma uğursuz.\"\n- **Yanlış analoji:** Önemli yönlerden benzemeyen şeyleri benzetip sonuç çıkarmak: \"Sınavda kitaba bakmak da serbest olmalı; cerrahlar da ameliyatta röntgene bakıyor.\"\n\nSafsatalar yanlış bilginin yayılmasına, kutuplaşmaya ve kararların yanlış gerekçelere dayanmasına yol açar. Bir paylaşımı yaymadan önce gerekçesine bakmak, akıl yürütmenin toplumsal sorumluluğudur."
     }
   ],
-  quiz: [
+  "keyPoints": [
+    "Düşünce dille ifade edilir ve paylaşılır; dil de düşünceyi biçimlendirir ve sınırlar.",
+    "Mantık doğru düşünmenin kurallarını inceler; kurucusu Aristoteles'tir.",
+    "Akıl ilkeleri: özdeşlik, çelişmezlik, üçüncü hâlin imkânsızlığı, yeter-sebep.",
+    "Önerme doğru ya da yanlış olabilen yargıdır; soru, emir, dilek ve istek cümleleri önerme değildir.",
+    "Argüman = öncüller + sonuç; tutarlılık önermelerin birbiriyle çelişmemesidir.",
+    "Tümdengelimde sonuç zorunlu, tümevarım ve analojide olasıdır.",
+    "Argüman gösterimi: öncüller P1, P2; sonuç C. \"Demek ki, o hâlde, bu yüzden\" sonucu haber verir.",
+    "Altı safsata: otoriteye başvurma, adam karalama, cımbızlama, popülerliğe başvurma, nedensellik (yanlış neden), yanlış analoji."
+  ],
+  "pitfalls": [
+    "Yanlış bir yargıyı önerme saymamak: \"Bütün kuşlar uçar.\" yanlıştır ama önermedir; önerme olmayan, doğruluk değeri taşımayan cümledir.",
+    "Her uzman görüşünü otoriteye başvurma safsatası sanmak: safsata, alanı dışındaki birine dayanmak ya da otoriteyi tek kanıt saymaktır.",
+    "Art arda gelen iki olayı neden-sonuç ilişkisi sanmak (yanlış neden).",
+    "Analoji ile yanlış analojiyi karıştırmak: analoji meşru bir akıl yürütmedir, önemli yönlerden benzemeyen şeyleri benzetmek safsatadır.",
+    "Argümanı P/C'ye ayırırken sonucu ilk cümle sanmak: sonuç metnin başında, ortasında ya da sonunda olabilir."
+  ],
+  "examples": [
     {
-      q: "\"Evrendeki her şey, bölünemeyen ve gözle görülemeyen sayısız küçük parçacığın boşlukta birleşip ayrılmasıyla oluşur.\" Bu görüşü savunan filozof aşağıdakilerden hangisidir?",
-      choices: ["Platon", "Parmenides", "Berkeley", "Pythagoras", "Demokritos"],
-      answer: 4,
-      why: "Bölünemeyen parçacıklar atomdur. Varlığı atomlar ve boşlukla açıklayan materyalist filozof Demokritos'tur."
+      "q": "Okul yönetiminin duyurusu: \"Ders sırasında telefonlar sınıftaki dolapta durmalıdır. Çünkü bildirimler dikkati dağıtıyor ve dikkati dağılan öğrenci dersi takip edemiyor.\" Bu argümanı öncül ve sonuç olarak göster.",
+      "a": "1. Sonucu bul: \"Çünkü\" sözcüğü gerekçeyi başlatıyor; ondan önceki cümle savunulan görüştür.\n2. Gerekçeleri ayır: iki ayrı gerekçe var.\n3. Anlamı değiştirmeden yeniden yaz:\n\n- P1: Bildirimler öğrencinin dikkatini dağıtır.\n- P2: Dikkati dağılan öğrenci dersi takip edemez.\n- C: Telefonlar ders sırasında sınıftaki dolapta durmalıdır.\n\nSonucun metnin başında yer aldığına dikkat et."
     },
     {
-      q: "Bir öğrenci, odasından çıktığında masasının hâlâ orada olup olmadığını merak ediyor. Arkadaşı ona şöyle diyor: \"Masa ancak sen ya da başka bir zihin onu algıladığı için vardır; hiçbir zihnin algılamadığı bir masadan söz etmek anlamsızdır.\" Arkadaşın görüşü aşağıdaki filozoflardan hangisininkine en yakındır?",
-      choices: ["Gorgias", "Demokritos", "Berkeley", "Nicolai Hartmann", "Herakleitos"],
-      answer: 2,
-      why: "\"Var olmak algılanmaktır\" diyen Berkeley'e göre nesneler bir zihin tarafından algılandıkları sürece vardır. Hartmann varlığın bilinçten bağımsız olduğunu savunur; Gorgias ise varlığı tümden reddeder."
-    },
-    {
-      q: "Aşağıdaki filozof–görüş eşleştirmelerinden hangisi yanlıştır?",
-      choices: ["Thales – Her şeyin ana maddesi sudur.", "Pythagoras – Her şeyin ana maddesi ateştir.", "Anaksimenes – Her şeyin ana maddesi havadır.", "Empedokles – Varlık dört ögeden oluşur.", "Descartes – Varlık, düşünen ve yer kaplayan iki tözden oluşur."],
-      answer: 1,
-      why: "Pythagoras'a göre varlığın özü sayıdır. Arkheyi ateş olarak gören filozof Herakleitos'tur."
-    },
-    {
-      q: "\"Bir saat, yapılmadan önce ustasının zihninde tasarlanmıştır; ne işe yarayacağı, yani özü baştan bellidir. İnsan için durum farklıdır: İnsan önce dünyaya gelir, kendisiyle karşılaşır, sonra yaptığı seçimlerle ne olacağını kendisi belirler.\" Bu parçada savunulan görüş aşağıdakilerden hangisidir?",
-      choices: ["Materyalizm", "Nihilizm", "Düalizm", "Varoluşçuluk", "Fenomenoloji"],
-      answer: 3,
-      why: "Parça, insanın önce var olduğunu ve özünü sonradan seçimleriyle belirlediğini söylüyor. Bu, Sartre'ın \"Varoluş özden önce gelir.\" sözüyle özetlenen varoluşçuluktur."
-    },
-    {
-      q: "Parmenides ile Platon'un varlık anlayışlarındaki ortak nokta aşağıdakilerden hangisidir?",
-      choices: ["Gerçek varlığın değişmez olduğu ve akılla kavrandığı", "Varlığın özünün madde olduğu", "Her şeyin sürekli bir akış içinde olduğu", "Var olmanın algılanmaktan ibaret olduğu", "İnsanın önce var olup sonra özünü belirlediği"],
-      answer: 0,
-      why: "Parmenides varlığın değişmez olduğunu ve değişimin duyu yanılsaması olduğunu söyler. Platon da gerçek varlığı değişmeyen ve akılla bilinen idealar dünyasında görür. İkisi de duyulara güvenmez."
+      "q": "Belediye meclisinde bisiklet yolu önerisi tartışılıyor. Bir üye şöyle diyor: \"Bu öneriyi getiren arkadaşımız araba bile kullanmıyor. Böyle birinin trafik hakkındaki önerisi ciddiye alınmaz.\" Bu konuşmadaki akıl yürütme hatası nedir?",
+      "a": "- Üye önerinin gerekçelerine (güvenlik, maliyet, trafik yoğunluğu) hiç değinmiyor.\n- Onun yerine öneriyi getiren kişinin özelliğini hedef alıyor.\n\nBu, **adam karalama** safsatasıdır. Doğru tartışma, önerinin içeriğini ve gerekçelerini değerlendirmektir."
     }
   ],
-  video: [
+  "quiz": [
     {
-      type: "intro",
-      title: "Varlık Felsefesi",
-      subtitle: "Varlık var mı, varsa nedir?",
-      say: "Merhaba! Bu derste felsefenin en eski sorusuna, varlık sorusuna bakacağız. Önce varlığın var olup olmadığını, sonra varlığın ne olduğunu tartışan görüşleri filozoflarıyla eşleştireceğiz; TYT'de en çok sorulan da bu eşleştirmelerdir."
+      "q": "Bir sosyal medya yazışması:\n\n@diyetisyen_selin: \"Şeker, ölçülü tüketildiğinde günlük enerji ihtiyacının bir parçası olabilir; ancak fazlası diş ve damar sağlığına zararlıdır.\"\n\n@mert_17: \"Diyetisyen Selin Hanım açıkça yazmış: 'Şeker günlük enerji ihtiyacının bir parçası olabilir.' Demek ki istediğimiz kadar şeker yiyebiliriz!\"\n\nMert'in paylaşımında hangi safsata yapılmıştır?",
+      "choices": [
+        "Adam karalama",
+        "Popülerliğe başvurma",
+        "Yanlış analoji",
+        "Nedensellik (yanlış neden)",
+        "Cımbızlama"
+      ],
+      "answer": 4,
+      "why": "Mert, diyetisyenin sözünün \"ölçülü tüketildiğinde\" ve \"fazlası zararlıdır\" kısımlarını atıp kalan parçayla sözün anlamını değiştirmiştir. Sözü bağlamından koparmak cımbızlamadır. Kişiye saldırı, beğeni sayısı, benzetme ya da art arda gelen olaylar söz konusu değildir."
     },
     {
-      type: "bullets",
-      title: "Varlık var mıdır?",
-      items: ["Gorgias: hiçbir şey yoktur", "Realizm: varlık zihinden bağımsızdır", "Hartmann: varlık katmanlıdır", "Berkeley: var olmak algılanmaktır"],
-      say: "Gorgias varlığı tümüyle reddeder; ona göre hiçbir şey yoktur, olsa da bilinemez, bilinse de aktarılamaz. Realistler varlığın zihinden bağımsız olduğunu savunur; Nicolai Hartmann bunu katmanlı bir yapı olarak açıklar. Berkeley ise varlığı kabul eder ama onu algılanmaya bağlar."
+      "q": "Sınıf başkanı şöyle diyor: \"Müze gezisini cuma yerine cumartesiye almalıyız. Çünkü cuma günü müze okul gruplarıyla çok kalabalık oluyor, cumartesi günü ise rehberli tur ücretsiz.\" Bu argüman P1, P2 ve C olarak gösterildiğinde C aşağıdakilerden hangisi olur?",
+      "choices": [
+        "Cuma günü müze okul gruplarıyla çok kalabalık olur.",
+        "Cumartesi günü rehberli tur ücretsizdir.",
+        "Müze gezisi cuma yerine cumartesi yapılmalıdır.",
+        "Müzeler okul gruplarına kapatılmalıdır.",
+        "Rehberli turlar her gün ücretsiz olmalıdır."
+      ],
+      "answer": 2,
+      "why": "\"Çünkü\" sözcüğünden sonra gelen iki cümle gerekçedir (P1 ve P2); savunulan görüş, gezinin cumartesiye alınmasıdır (C). D ve E seçenekleri metinde savunulmayan, argümanın dışına taşan yargılardır."
     },
     {
-      type: "compare",
-      title: "Madde mi, düşünce mi?",
-      left: { label: "Materyalizm", items: ["Thales: su", "Anaksimenes: hava", "Demokritos: atom", "Marx"] },
-      right: { label: "İdealizm", items: ["Platon: idealar", "Berkeley", "Hegel: mutlak tin"] },
-      say: "Materyalistlere göre varlığın özü maddedir; Thales suyu, Anaksimenes havayı, Demokritos atomları ilk ilke sayar. İdealistlere göre ise varlığın özü düşünce ya da ruhtur. Platon gerçek varlığı idealar dünyasında, Hegel ise mutlak tinde görür."
+      "q": "Bir öğrencinin gün içinde arkadaşlarına gönderdiği mesajlar:\n\nI. Su deniz seviyesinde 100 °C'de kaynar.\nII. Akşam bize gelir misin?\nIII. Ankara, Türkiye'nin başkentidir.\nIV. Bütün kediler kanatlıdır.\nV. Keşke yarın tatil olsa!\n\nBu ifadelerden hangileri önerme değildir?",
+      "choices": [
+        "I ve III",
+        "II ve V",
+        "III ve IV",
+        "Yalnız IV",
+        "II, IV ve V"
+      ],
+      "answer": 1,
+      "why": "II soru, V dilek cümlesidir; doğru ya da yanlış olamadıkları için önerme değildir. IV yanlış bir yargıdır ama doğruluk değeri taşıdığı için önermedir; E seçeneği bu yüzden yanlıştır."
     },
     {
-      type: "compare",
-      title: "Değişim tartışması",
-      left: { label: "Herakleitos", items: ["Her şey akar", "Aynı ırmakta iki kez yıkanılmaz", "Logos ve ateş"] },
-      right: { label: "Parmenides", items: ["Varlık vardır, yokluk yoktur", "Varlık bir ve değişmezdir", "Değişim yanılsamadır"] },
-      say: "Herakleitos'a göre her şey akar; aynı ırmakta iki kez yıkanamayız. Parmenides ise tam tersini söyler: Varlık bir ve değişmezdir, değişim duyuların yanılsamasıdır. Bu iki filozof TYT'de çoğu zaman birbirinin karşıtı olarak sorulur."
+      "q": "Satranç kulübü tüzüğünden iki madde:\n\nMadde 2: Kulübün bütün üyeleri her ay en az bir turnuvaya katılmak zorundadır.\nMadde 5: Kulübe yeni katılan üyeler ilk ay hiçbir turnuvaya katılamaz.\n\nBu iki madde birlikte uygulandığında hangi akıl ilkesi çiğnenmiş olur?",
+      "choices": [
+        "Çelişmezlik ilkesi",
+        "Özdeşlik ilkesi",
+        "Yeter-sebep ilkesi",
+        "Üçüncü hâlin imkânsızlığı ilkesi",
+        "Hiçbir ilke çiğnenmemiştir."
+      ],
+      "answer": 0,
+      "why": "Yeni üye de kulübün bir üyesidir. İlk ayında hem turnuvaya katılmak zorunda (Madde 2) hem de katılamaz (Madde 5) duruma düşer. Aynı kişi için aynı anda ve aynı bakımdan hem bir şeyi hem karşıtını öngörmek çelişmezlik ilkesini çiğner."
     },
     {
-      type: "bullets",
-      title: "Başka önemli görüşler",
-      items: ["Pythagoras: varlığın özü sayı", "Descartes: ruh ve madde, düalizm", "Farabi: sudur; İbn Sina: zorunlu varlık", "Husserl: şeylerin kendisine dönmek"],
-      say: "Pythagoras varlığın özünü sayıda bulur, bu yüzden onu materyalistlerle karıştırma. Descartes düşünen ruh ile yer kaplayan maddeyi iki ayrı töz sayar. Farabi varlığın Tanrı'dan taşarak meydana geldiğini, İbn Sina ise zorunlu ve mümkün varlık ayrımını savunur."
+      "q": "Bir öğretmen veli toplantısında şöyle diyor: \"İyi bir bahçıvan her bitkiye aynı miktarda su vermez; kimine bol, kimine az su verir ve hepsi böyle gelişir. Öğrenciler de böyledir: Her biri farklı bir ilgi ve destekle gelişir.\" Öğretmenin kullandığı akıl yürütme türü aşağıdakilerden hangisidir?",
+      "choices": [
+        "Tümdengelim",
+        "Tümevarım",
+        "Özdeşlik ilkesi",
+        "Analoji",
+        "Adam karalama"
+      ],
+      "answer": 3,
+      "why": "Öğretmen bitkiler ile öğrenciler arasındaki benzerlikten yola çıkarak bir sonuca ulaşıyor; bu, analojidir. Genel bir ilkeden özel sonuca (tümdengelim) ya da tek tek örneklerden genel bir yargıya (tümevarım) gitmiyor."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Düşünme, Dil ve Mantık",
+      "subtitle": "Doğru akıl yürütmenin araçları",
+      "say": "Merhaba! Bu derste düşünme ile dilin nasıl iç içe olduğunu, mantığın akıl ilkelerini ve bir argümanı öncül ve sonuçlarına ayırmayı öğreneceğiz. Son olarak sosyal medyada sık karşılaştığımız altı safsatayı tanıyacağız."
     },
     {
-      type: "example",
-      title: "Paragraftan görüş bul",
-      q: "\"İnsan önce var olur, sonra seçimleriyle ne olacağını belirler.\" Hangi görüş?",
-      a: "Varoluş özden önce gelir → Sartre, varoluşçuluk",
-      say: "Parçada insanın özünün önceden belirlenmediği, seçimlerle sonradan oluştuğu söyleniyor. Bu, Sartre'ın varoluş özden önce gelir sözüdür. Demek ki görüş varoluşçuluktur; bu tür sorularda öz ve seçim kelimelerine dikkat et."
+      "type": "compare",
+      "title": "Düşünme ve dil",
+      "left": {
+        "label": "Düşünce dile",
+        "items": [
+          "Dille ifade edilir",
+          "Dille paylaşılır ve tartışılır"
+        ]
+      },
+      "right": {
+        "label": "Dil düşünceye",
+        "items": [
+          "Düşünceyi biçimlendirir",
+          "Düşünceyi sınırlar",
+          "Kavramlar ayrımı kolaylaştırır"
+        ]
+      },
+      "say": "İlişki iki yönlüdür. Düşünce dille ifade edilir ve ancak dile dökülünce paylaşılıp tartışılır. Dil de düşünceyi biçimlendirir; bildiğin kavramlar neyi fark edeceğini etkiler. Peki dil olmadan düşünmek mümkün mü; satranç oyuncusu hamleleri sözcüksüz canlandırabilir, ama adalet gibi soyut kavramları dil olmadan düşünmek çok zordur."
     },
     {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["Gorgias: nihilizm", "Berkeley: var olmak algılanmaktır", "Herakleitos oluş, Parmenides değişmezlik", "Sartre: varoluş özden önce gelir"],
-      say: "Özetleyelim: Gorgias varlığı reddeder, Berkeley onu algıya bağlar. Herakleitos değişimi, Parmenides değişmezliği savunur; Platon gerçek varlığı idealarda görür. Sartre'a göre ise varoluş özden önce gelir; şimdi mini testte eşleştirmeleri dene!"
+      "type": "bullets",
+      "title": "Dört akıl ilkesi",
+      "items": [
+        "Özdeşlik: her şey kendisiyle aynıdır",
+        "Çelişmezlik: hem öyle hem değil olamaz",
+        "Üçüncü hâlin imkânsızlığı: ya öyle ya değil",
+        "Yeter-sebep: her şeyin bir sebebi var"
+      ],
+      "say": "Mantık, Aristoteles'in kurduğu, doğru düşünmenin kurallarını inceleyen disiplindir. Özdeşlik ilkesine göre her şey kendisiyle aynıdır. Çelişmezlik ilkesine göre bir şey aynı anda hem öyle hem öyle değil olamaz. Üçüncü hâlin imkânsızlığı ya öyle ya değil der; yeter-sebep ise her şeyin bir sebebi olduğunu söyler."
+    },
+    {
+      "type": "steps",
+      "title": "Argümanı P ve C'ye ayırma",
+      "items": [
+        "Metni bağlamıyla oku",
+        "Sonuç sözcüklerini bul: demek ki, o hâlde",
+        "Gerekçeleri ayır: çünkü, zira",
+        "Öncülleri P1, P2; sonucu C yaz",
+        "Anlamı değiştirmeden yeniden ifade et"
+      ],
+      "say": "Önce metni bağlamından koparmadan oku. Demek ki, o hâlde gibi sözcükler sonucu; çünkü ve zira ise gerekçeyi haber verir. Gerekçeleri birinci ve ikinci öncül, savunulan görüşü sonuç olarak yaz. Son adımda her birini anlamı değiştirmeden kendi cümlenle nesnel biçimde ifade et."
+    },
+    {
+      "type": "bullets",
+      "title": "Altı safsata",
+      "items": [
+        "Otoriteye başvurma",
+        "Adam karalama",
+        "Cımbızlama",
+        "Popülerliğe başvurma",
+        "Nedensellik: yanlış neden",
+        "Yanlış analoji"
+      ],
+      "say": "Safsata, ikna edici görünen ama hatalı akıl yürütmedir. Alanı dışındaki ünlüye dayanmak otoriteye başvurma, kişiye saldırmak adam karalama, sözü bağlamından koparmak cımbızlamadır. Beğeni sayısını kanıt saymak popülerliğe başvurma, art arda gelen olayları neden sonuç sanmak yanlış neden, benzemeyen şeyleri benzetmek de yanlış analojidir."
+    },
+    {
+      "type": "example",
+      "title": "Hangi safsata?",
+      "q": "\"Yeni formayı giydiğimizden beri üç maç kaybettik. Bu forma uğursuz, hemen değiştirilmeli!\"",
+      "a": "Art arda gelme, neden olma demek değildir → nedensellik (yanlış neden)",
+      "say": "Burada iki olay art arda gelmiş: yeni forma ve yenilgiler. Konuşan kişi bunu hemen neden sonuç ilişkisi sanıyor. Oysa yenilgilerin rakiplerin gücü ya da sakatlıklar gibi başka nedenleri olabilir. Bu, nedensellik ya da yanlış neden safsatasıdır."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Dil düşünceyi ifade eder ve biçimlendirir",
+        "Dört akıl ilkesi",
+        "Önerme: doğru ya da yanlış olabilen yargı",
+        "Argüman: P1, P2 ve C",
+        "Altı safsatayı tanı"
+      ],
+      "say": "Özetleyelim: Düşünme ile dil iç içedir ve mantık dört akıl ilkesine dayanır. Önerme doğru ya da yanlış olabilen yargıdır; soru ve dilek cümleleri önerme değildir. Argümanı öncül ve sonuçlarına ayırmayı ve altı safsatayı tanımayı unutma. Şimdi mini testle kendini dene!"
     }
   ]
 });
 
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u4",
-  order: 103,
-  title: "Bilgi Felsefesi",
-  grade: 10,
-  maarif: "Felsefe 10. sınıf, 4. ünite: Bilgi Felsefesi"
+TYT.topic({
+  "unit": "fel-10-u3",
+  "id": "fel-varlik-felsefesi",
+  "title": "Varlık Felsefesi: Kavramlar, Problemler ve Görüşler",
+  "minutes": 60,
+  "level": 2,
+  "freq": 3,
+  "summary": "Varlık felsefesinin konusunu ve temel kavramlarını, varlığın var olup olmadığı ve ne olduğu problemlerini, nihilizm ile realizmi ve idealizmden varoluşçuluğa kadar başlıca görüşleri öğreneceksin.",
+  "goals": [
+    "Ontoloji ile metafiziğin benzer ve farklı yanlarını açıklar.",
+    "Fenomen, idea, madde, oluş, öz, töz, varlık ve varoluş kavramlarını tanımlar ve ayırt eder.",
+    "Varlığın var olup olmadığı problemini nihilizm ve realizm açısından karşılaştırır.",
+    "Bir paragrafta varlığın ne olduğuna dair görüşün hangi akıma ait olduğunu belirler.",
+    "Kısa bir felsefi metinde kavram, problem ve argümanı ayırt eder."
+  ],
+  "outcomes": [
+    {
+      "code": "FEL.10.3.1",
+      "text": "Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Varlık felsefesinin konusu",
+      "body": "Varlık felsefesi \"Varlık var mıdır?\" ve \"Varlık nedir?\" sorularını sorar. Bu alana **ontoloji** (Yunanca on: varlık, logos: bilgi) denir. **Metafizik** adı ise Aristoteles'in eserlerini düzenleyen Andronikos'tan gelir: Fizikle ilgili kitaplardan sonra yerleştirilen kitaplara \"fizikten sonra gelenler\" anlamında bu ad verilmiştir.\n\nİkisi de varlığı bir bütün olarak ele alır ve akıl yürütmeye dayanır. Fark şudur: Ontoloji var olanı var olmak bakımından inceler; metafizik ise duyular ötesini (ilk neden, Tanrı, ruh) de kapsar.\n\nBilim varlığın belirli bir alanını (canlılar, maddeler, gök cisimleri) deney ve gözlemle inceler; felsefe ise varlığı bütün olarak sorgular."
+    },
+    {
+      "h": "Temel kavramlar",
+      "body": "| Kavram | Kısa tanım |\n| --- | --- |\n| Varlık | Var olan her şey; somut ya da soyut |\n| Varoluş | Var olma durumu; özellikle insanın var olma biçimi |\n| Öz | Bir şeyi o şey yapan, onsuz olamayacağı temel nitelik |\n| Töz | Var olmak için başka bir şeye ihtiyaç duymayan, değişimin altında kalıcı olan |\n| Madde | Yer kaplayan, duyularla algılanabilen şey |\n| İdea | Platon'da değişmeyen, akılla kavranan asıl gerçeklik |\n| Fenomen | Duyulara ve bilince görünen şey (görüngü) |\n| Oluş | Değişim; bir hâlden başka bir hâle geçiş |"
+    },
+    {
+      "h": "Varlık var mıdır? Nihilizm ve realizm",
+      "body": "**Nihilizm** varlığı genel olarak kabul etmez. Sofist **Gorgias**'a göre hiçbir şey yoktur; olsa bile bilinemez; bilinse bile başkasına aktarılamaz.\n\n**Realizm** ise varlığın insan zihninden bağımsız olarak var olduğunu kabul eder. Varlığın ne olduğunu tartışan bütün akımlar önce onun var olduğunu kabul eder; bu yüzden **diğer akımlar realizmin bir yansımasıdır**.\n\n> Düşünce deneyi: Rüyada da her şey gerçek görünür. Peki şu an bir rüyada ya da bilgisayar simülasyonunda olmadığını nasıl bilebilirsin? Descartes, Metafizik Üzerine Düşünceler'de duyuların bizi yanıltabileceğini ve uyanıklığı rüyadan kesin olarak ayıracak bir işaret bulamadığını belirterek şüpheye başlar. Ama şüphe eden bir düşüncenin var olduğundan şüphe edemeyeceği sonucuna ulaşır."
+    },
+    {
+      "h": "Varlık nedir? Başlıca görüşler",
+      "body": "İlk filozoflar varlığın ana maddesini (**arkhe**) aradı: Thales su, Anaksimandros apeiron, Anaksimenes hava dedi. Sonraki görüşler şöyle özetlenebilir:\n\n| Akım | Varlık nedir? | Temsilci |\n| --- | --- | --- |\n| İdealizm | Asıl gerçeklik düşünce ya da ideadır | Platon, Hegel |\n| Materyalizm | Her şey maddedir | Demokritos (atomlar ve boşluk) |\n| Düalizm | Düşünen töz (ruh) ve yer kaplayan töz (madde) | Descartes |\n| Oluş felsefesi | Varlık sürekli değişim içindedir | Herakleitos, Whitehead, Bergson |\n| Fenomenoloji | Varlığı bilince göründüğü biçimiyle betimlemek | Husserl |\n| Varoluşçuluk | İnsanda varoluş özden önce gelir | Sartre |\n\n**Herakleitos**'a göre her şey değişir: \"Aynı ırmağa iki kez girilmez.\" **Parmenides** ise gerçek varlığın değişmediğini, değişimin duyuların yanılgısı olduğunu savunur. **Sartre**'a göre insan önce var olur, sonra seçimleriyle kendini yapar. **İbn Sina** varlığı **zorunlu varlık** (varlığı kendinden olan) ve **mümkün varlık** (varlığını başkasından alan) olarak ayırır. Hilmi Ziya Ülken'in Varlık ve Oluş adlı eseri de bu tartışmayı Türkçe felsefe literatüründe ele alır."
+    },
+    {
+      "h": "Metin inceleme: kavram, problem, argüman",
+      "body": "Descartes'ın Metafizik Üzerine Düşünceler'deki görüşünü kendi cümlelerimizle özetleyelim: Bu görüşe göre ben, yer kaplamasam da düşünebilen bir şeyim; beden ise yer kaplar ama düşünmez. O hâlde ruh ile beden birbirinden ayrı iki tözdür.\n\n- **Kavram:** töz, düşünce, madde\n- **Problem:** Varlık nedir?\n- **Akım:** düalizm\n- P1: Ruhun özü düşünmektir ve ruh yer kaplamaz.\n- P2: Bedenin özü yer kaplamaktır ve beden düşünmez.\n- C: Ruh ile beden iki ayrı tözdür."
+    }
+  ],
+  "keyPoints": [
+    "Varlık felsefesinin iki temel problemi: varlık var mıdır, varlık nedir?",
+    "Ontoloji var olanı var olmak bakımından inceler; metafizik duyular ötesini de kapsar (adı \"fizikten sonra\" anlamından gelir).",
+    "Sekiz kavram: fenomen, idea, madde, oluş, öz, töz, varlık, varoluş.",
+    "Töz, var olmak için başka bir şeye ihtiyaç duymayandır; fenomen, bilince görünendir.",
+    "Nihilizm (Gorgias) varlığı kabul etmez; realizm kabul eder ve diğer akımlar realizmin yansımasıdır.",
+    "İdealizm: idea ya da düşünce (Platon, Hegel); materyalizm: madde (Demokritos); düalizm: iki töz (Descartes).",
+    "Oluş: Herakleitos her şey değişir; Parmenides varlık değişmez.",
+    "Fenomenoloji: Husserl; varoluşçuluk: Sartre, varoluş özden önce gelir.",
+    "İbn Sina: zorunlu varlık ve mümkün varlık ayrımı."
+  ],
+  "pitfalls": [
+    "Descartes'ı rüya ve şüphe örneği yüzünden nihilist saymak: Descartes varlığı reddetmez, şüpheyi kesinliğe ulaşmak için kullanır.",
+    "\"Varoluş özden önce gelir\" ilkesini ters çevirmek: Sartre'a göre insanın önceden belirlenmiş bir özü yoktur.",
+    "Töz ile özü karıştırmak: öz bir şeyi o şey yapan niteliktir; töz kendi başına var olabilen dayanaktır.",
+    "Fenomenolojiyi \"yalnızca görünüş vardır\" diye anlamak: fenomenoloji varlığı reddetmez, onu bilince göründüğü biçimiyle betimler.",
+    "Herakleitos ile Parmenides'i karıştırmak: değişimi savunan Herakleitos, değişmezliği savunan Parmenides'tir."
+  ],
+  "examples": [
+    {
+      "q": "Bir bilim kurgu öyküsünde robot şöyle düşünür: \"İnsanlar duygularının ve düşüncelerinin maddeden bağımsız olduğunu sanıyor. Oysa sevinç de korku da beyindeki parçacıkların hareketinden başka bir şey değil. Evrende maddeden başka hiçbir şey yok.\" Robotun görüşü hangi akıma örnektir?",
+      "a": "1. Robot varlığın var olduğunu kabul ediyor; yani nihilist değil.\n2. Duyguları ve düşünceleri bile maddeye indiriyor: \"Evrende maddeden başka hiçbir şey yok.\"\n3. Ruh ile madde gibi iki ayrı töz kabul etmiyor; bu yüzden düalist de değil.\n\nGörüş **materyalizmdir**. Antik Çağ'da Demokritos, her şeyin bölünemez atomlardan ve boşluktan oluştuğunu söyleyerek bu görüşü savunmuştur."
+    },
+    {
+      "q": "Bir öğrenci kompozisyonuna şunu yazıyor: \"Kimse doğuştan cesur ya da korkak değildir. İnsan önce dünyaya gelir, sonra yaptığı seçimlerle kendini ne ise o yapar.\" Bu görüşü hangi filozof ve akımla ilişkilendirirsin?",
+      "a": "- Öğrenci insanın önceden belirlenmiş bir özü olmadığını söylüyor.\n- İnsanın önce var olduğunu, özünü sonra seçimleriyle oluşturduğunu vurguluyor.\n\nBu, **Sartre**'ın \"varoluş özden önce gelir\" ilkesidir; akım **varoluşçuluktur**."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "\"Gördüğümüz güzel çiçekler solar, güzel yüzler yaşlanır. Yine de bütün bunlara 'güzel' diyebilmemiz, değişmeyen ve kusursuz bir güzelliğin var olmasındandır. Duyularla değil yalnızca akılla kavranan bu güzellik asıl gerçekliktir; çiçekler onun gölgeleridir.\" Bu paragraftaki görüş aşağıdaki akımlardan hangisine aittir?",
+      "choices": [
+        "İdealizm",
+        "Materyalizm",
+        "Nihilizm",
+        "Varoluşçuluk",
+        "Oluş felsefesi"
+      ],
+      "answer": 0,
+      "why": "Değişmeyen, akılla kavranan bir güzelliğin asıl gerçeklik, duyusal şeylerin ise onun gölgesi olduğu görüşü Platon'un idealar kuramıdır; yani idealizmdir. Görüş değişimi değil değişmeyeni öne çıkardığı için oluş felsefesi değildir."
+    },
+    {
+      "q": "Bir fotoğrafçı eski bir çeşmeyi fotoğraflamadan önce onun tarihi hakkında okuduklarını, broşürlerdeki yorumları ve kendi ön yargılarını bir kenara bırakıyor. Çeşmenin kendi bilincine nasıl göründüğünü olduğu gibi betimlemeye çalışıyor. Fotoğrafçının tutumu hangi felsefi yaklaşımla en çok benzeşir?",
+      "choices": [
+        "Materyalizm",
+        "Nihilizm",
+        "Düalizm",
+        "Oluş felsefesi",
+        "Fenomenoloji"
+      ],
+      "answer": 4,
+      "why": "Ön yargıları ve hazır bilgileri bir kenara bırakıp şeyi bilince göründüğü biçimiyle betimlemek, Husserl'in fenomenolojik yöntemidir. Fotoğrafçı varlığın maddeden ibaret olduğunu ya da iki tözden oluştuğunu söylemiyor."
+    },
+    {
+      "q": "Aşağıdaki kavram–tanım eşleştirmelerinden hangisi yanlıştır?",
+      "choices": [
+        "Fenomen – Duyulara ve bilince görünen şey",
+        "Oluş – Bir hâlden başka bir hâle geçiş, değişim",
+        "Varoluş – Var olma durumu, özellikle insanın var olma biçimi",
+        "Töz – Var olmak için başka bir şeye bağlı olan geçici nitelik",
+        "İdea – Platon'da değişmeyen, akılla kavranan asıl gerçeklik"
+      ],
+      "answer": 3,
+      "why": "Töz, var olmak için başka bir şeye ihtiyaç duymayan, değişimin altında kalıcı olandır. D seçeneği tözün tam tersini tanımlıyor; başka bir şeye bağlı geçici nitelikler tözün değil, ilinek denen niteliklerin özelliğidir."
+    },
+    {
+      "q": "Bir sınıf tartışmasında Ece şöyle diyor: \"Hiçbir şey yoktur; olsaydı bile bilinemezdi; bilinseydi bile başkasına anlatılamazdı.\" Kerem ise şöyle karşılık veriyor: \"Benim düşüncemden bağımsız bir dünya var. Asıl tartışmamız gereken, bu dünyanın neden oluştuğu.\" Bu konuşmayla ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "choices": [
+        "İkisi de realist bir tutum sergilemektedir.",
+        "Ece realist, Kerem nihilist bir tutum sergilemektedir.",
+        "Ece Gorgias'ın nihilizmine, Kerem realizme yakın bir tutum sergilemektedir.",
+        "İkisi de nihilist bir tutum sergilemektedir.",
+        "Ece idealist, Kerem düalist bir tutum sergilemektedir."
+      ],
+      "answer": 2,
+      "why": "Ece'nin üç basamaklı sözü Gorgias'ın nihilizmidir; varlığı genel olarak kabul etmez. Kerem varlığın zihinden bağımsız olarak var olduğunu kabul edip ne olduğunu soruyor; bu realist bir tutumdur."
+    },
+    {
+      "q": "Bir video oyununda karakter şöyle düşünür: \"Belki gördüğüm her şey bir programcının bana gösterdiği yanılsamadır; bu dünya bir simülasyon olabilir. Ama her şeyden şüphe etsem bile, şüphe eden biri olarak düşündüğümden şüphe edemem. Düşünüyorsam varım.\" Karakterin akıl yürütmesi en çok hangi filozofun görüşüne benzer?",
+      "choices": [
+        "Herakleitos",
+        "Descartes",
+        "Demokritos",
+        "Sartre",
+        "Gorgias"
+      ],
+      "answer": 1,
+      "why": "Duyuların yanıltabileceğinden yola çıkıp her şeyden şüphe etmek ve şüphe eden düşüncenin varlığına kesin olarak ulaşmak, Descartes'ın Metafizik Üzerine Düşünceler'deki akıl yürütmesidir. Gorgias varlığı reddeder; karakter ise kendi varlığına ulaşıyor."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Varlık Felsefesi",
+      "subtitle": "Varlık var mı, varlık ne?",
+      "say": "Merhaba! Bu derste felsefenin en eski sorularından ikisini ele alacağız: Varlık var mıdır ve varlık nedir? Önce temel kavramları öğrenecek, sonra Gorgias'tan Sartre'a kadar filozofların bu sorulara verdiği cevapları karşılaştıracağız."
+    },
+    {
+      "type": "bullets",
+      "title": "Temel kavramlar",
+      "items": [
+        "Varlık ve varoluş",
+        "Öz: bir şeyi o şey yapan",
+        "Töz: kendi başına var olan",
+        "Madde ve idea",
+        "Fenomen: bilince görünen",
+        "Oluş: değişim"
+      ],
+      "say": "Varlık var olan her şeydir; varoluş ise var olma durumudur. Öz bir şeyi o şey yapan temel niteliktir, töz ise var olmak için başka bir şeye ihtiyaç duymayandır. Fenomen bilince görünen şeydir, oluş ise değişimdir. Bu kavramları akımları ayırırken sık sık kullanacağız."
+    },
+    {
+      "type": "compare",
+      "title": "Varlık var mıdır?",
+      "left": {
+        "label": "Nihilizm",
+        "items": [
+          "Varlığı genel olarak kabul etmez",
+          "Gorgias: hiçbir şey yoktur",
+          "Olsa bilinemez, bilinse aktarılamaz"
+        ]
+      },
+      "right": {
+        "label": "Realizm",
+        "items": [
+          "Varlık zihinden bağımsız vardır",
+          "Diğer akımlar realizmin yansıması",
+          "Asıl soru: varlık nedir?"
+        ]
+      },
+      "say": "Nihilizm varlığı genel olarak kabul etmez. Gorgias'a göre hiçbir şey yoktur, olsa bile bilinemez, bilinse bile başkasına aktarılamaz. Realizm ise varlığın zihinden bağımsız olarak var olduğunu kabul eder. Varlığın ne olduğunu tartışan bütün akımlar bu kabule dayandığı için realizmin bir yansımasıdır."
+    },
+    {
+      "type": "bullets",
+      "title": "Varlık nedir?",
+      "items": [
+        "İdealizm: idea ya da düşünce",
+        "Materyalizm: madde",
+        "Düalizm: ruh ve madde",
+        "Oluş: sürekli değişim",
+        "Fenomenoloji: bilince görünen",
+        "Varoluşçuluk: varoluş özden önce"
+      ],
+      "say": "Platon ve Hegel için asıl gerçeklik idea ya da düşüncedir; Demokritos için her şey atomlardan oluşan maddedir. Descartes ruh ve madde olmak üzere iki töz kabul eder. Husserl varlığı bilince göründüğü biçimiyle betimler, Sartre ise insanın önce var olup sonra kendini yaptığını söyler."
+    },
+    {
+      "type": "compare",
+      "title": "Değişen mi, değişmeyen mi?",
+      "left": {
+        "label": "Herakleitos",
+        "items": [
+          "Her şey değişir",
+          "Aynı ırmağa iki kez girilmez",
+          "Oluş felsefesinin öncüsü"
+        ]
+      },
+      "right": {
+        "label": "Parmenides",
+        "items": [
+          "Gerçek varlık değişmez",
+          "Değişim duyuların yanılgısı",
+          "Akıl değişmeyeni kavrar"
+        ]
+      },
+      "say": "Herakleitos'a göre her şey değişir; aynı ırmağa iki kez giremezsin, çünkü hem ırmak hem sen değişmişsindir. Parmenides ise gerçek varlığın değişmediğini, değişimi görmemizin duyuların yanılgısı olduğunu savunur. Sorularda değişimi kimin, değişmezliği kimin savunduğunu karıştırma."
+    },
+    {
+      "type": "example",
+      "title": "Metin inceleme",
+      "q": "\"Ben yer kaplamasam da düşünebilirim; beden ise yer kaplar ama düşünmez.\" Hangi sonuç, hangi akım?",
+      "a": "Ruh ile beden iki ayrı tözdür → Descartes, düalizm",
+      "say": "Metinde iki öncül var: Ruhun özü düşünmektir, bedenin özü yer kaplamaktır. Bu iki öncülden çıkan sonuç, ruh ile bedenin iki ayrı töz olduğudur. Kavram töz, problem varlığın ne olduğu, akım ise Descartes'ın düalizmidir."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "İki problem: var mı, ne?",
+        "Nihilizm ve realizm",
+        "İdealizm, materyalizm, düalizm",
+        "Oluş, fenomenoloji, varoluşçuluk",
+        "İbn Sina: zorunlu ve mümkün varlık"
+      ],
+      "say": "Özetleyelim: Varlık felsefesi varlığın var olup olmadığını ve ne olduğunu sorar. Nihilizm varlığı reddeder, realizm kabul eder. Varlığın ne olduğuna idealizm, materyalizm, düalizm, oluş felsefesi, fenomenoloji ve varoluşçuluk farklı cevaplar verir. Şimdi mini testle kendini dene!"
+    }
+  ]
 });
 
 TYT.topic({
-  unit: "fel-u4",
-  id: "fel-bilgi-felsefesi",
-  title: "Bilgi Felsefesi (Epistemoloji)",
-  minutes: 55,
-  level: 3,
-  freq: 3,
-  summary: "Bilginin tanımını, doğru bilginin mümkün olup olmadığını ve bilginin kaynağına ilişkin şüphecilik, rasyonalizm, empirizm, kritisizm, pozitivizm, pragmatizm, fenomenoloji ve sezgiciliği öğreneceksin.",
-  goals: [
-    "Bilgiyi süje ile obje arasındaki ilişki üzerinden açıklar.",
-    "Doğru bilginin imkânına ilişkin şüpheci ve diğer görüşleri karşılaştırır.",
-    "Bilginin kaynağına ilişkin görüşleri temsilcileri ve anahtar kavramlarıyla eşleştirir.",
-    "Bir metinde savunulan epistemolojik görüşü gerekçeleriyle tespit eder."
+  "unit": "fel-10-u4",
+  "id": "fel-bilgi-felsefesi",
+  "title": "Bilgi Felsefesi: Kavramlar, Bilginin İmkânı ve Doğruluk Ölçütleri",
+  "minutes": 45,
+  "level": 2,
+  "freq": 3,
+  "summary": "Bilgi felsefesinin temel kavramlarını, Platon'un mağara benzetmesini, bilginin imkânı konusunda kuşkuculuk ile dogmatizmi ve bir bilginin doğruluğunu sınamak için kullanılan beş ölçütü öğreneceksin.",
+  "goals": [
+    "Bilgi, doğruluk, gerçeklik, süje, obje ve sanı kavramlarını ayırt eder.",
+    "Mağara benzetmesinden bilgi ile sanı arasındaki farka ilişkin çıkarımlar yapar.",
+    "Bilginin imkânı problemine ilişkin görüşleri kuşkuculuk ve dogmatizm olarak sınıflandırır.",
+    "Descartes'ın şüphesini Pyrrhon'un şüphesiyle karşılaştırır.",
+    "Bir haber ya da iddianın doğruluğunu sınamak için uygun doğruluk ölçütünü seçer."
   ],
-  sections: [
+  "outcomes": [
     {
-      h: "Bilgi ve temel kavramlar",
-      body: "Bilgi, **bilen (süje, özne)** ile **bilinen (obje, nesne)** arasındaki ilişkiden doğan üründür. Bilgi felsefesi (epistemoloji) bilginin kaynağını, imkânını (doğru bilgi mümkün mü?), sınırlarını ve doğruluk ölçütünü sorgular.\n\n- **Doğruluk:** Düşüncenin nesnesine uygunluğu.\n- **A priori bilgi:** Deneyden önce gelen, yalnızca akılla bilinen bilgi (\"Her üçgenin üç kenarı vardır.\").\n- **A posteriori bilgi:** Deneyden sonra gelen, deneyimle edinilen bilgi (\"Bu çay soğumuş.\")."
-    },
-    {
-      h: "Doğru bilgi mümkün müdür?",
-      body: "**Şüphecilik (septisizm):** Kesin ve doğru bilginin mümkün olmadığını savunur.\n\n- **Pyrrhon:** Her görüşün karşıtı da aynı güçle savunulabilir; bu yüzden yargıda bulunmaktan kaçınmak gerekir. Yargıdan kaçınan insan ruh dinginliğine (ataraksia) ulaşır.\n- **Sofistler:** Protagoras'a göre \"İnsan her şeyin ölçüsüdür\"; bilgi kişiden kişiye değişir (görecelik). Gorgias'a göre ise bir şey var olsa bile bilinemez.\n- **Descartes'ın yöntemsel şüphesi** farklıdır: Şüphe bir amaç değil, kesin bilgiye ulaşmanın **aracıdır**. Descartes her şeyden şüphe edebilir ama şüphe ettiğinden şüphe edemez: **\"Düşünüyorum, o hâlde varım.\"**\n\nDoğru bilginin mümkün olduğunu savunan görüşler ise bilginin kaynağını farklı yerlerde arar."
-    },
-    {
-      h: "Akıl mı, deney mi?",
-      body: "**Rasyonalizm (akılcılık):** Doğru bilginin kaynağı **akıldır**; akılda doğuştan ilkeler vardır. Matematik ideal bilgi modelidir.\n\n- **Platon:** Bilgi, ruhun idealar dünyasında gördüklerini **hatırlamasıdır**. Duyular yalnızca sanı verir.\n- **Descartes:** Açık ve seçik olan bilgi doğrudur; Tanrı ve kendilik gibi **doğuştan idealar** vardır.\n- **Farabi, Spinoza, Leibniz ve Hegel** de akla öncelik verir.\n\n**Empirizm (deneycilik):** Bilginin kaynağı **deneydir**. Temel ilkesi: \"Önce duyularda bulunmayan hiçbir şey akılda bulunmaz.\"\n\n- **John Locke:** İnsan zihni doğuştan **boş bir levhadır (tabula rasa)**; deney bu levhayı doldurur.\n- **David Hume:** Bütün bilgiler izlenimlerden gelir. Neden sonuç bağı bile gözlenmez; art arda gelen olayların tekrarından doğan bir **alışkanlıktır**.\n- **Berkeley** de deneyci bir filozoftur."
-    },
-    {
-      h: "Kant ve sonrası: kritisizm, pozitivizm, pragmatizm",
-      body: "**Kritisizm (eleştiricilik):** **Kant**, rasyonalizm ile empirizmi uzlaştırır. Bilginin malzemesini deney, biçimini akıl verir: **\"Kavramsız görüler kör, görüsüz kavramlar boştur.\"** Zaman ve mekân, zihnin deneyden önce gelen (a priori) formlarıdır. Bu yüzden şeyleri yalnızca bize göründükleri gibi (**fenomen**) bilebiliriz; kendinde şeyi (**numen**) bilemeyiz. Bilginin sınırını çizen bu yaklaşım TYT'de sık sorulur.\n\n**Pozitivizm (olguculuk):** **Auguste Comte**'a göre tek güvenilir bilgi, gözlenebilir olgulara dayanan bilimsel bilgidir; metafizik boş bir uğraştır. Comte'un **üç hâl yasasına** göre insan düşüncesi teolojik, metafizik ve pozitif aşamalardan geçer.\n\n**Pragmatizm:** **Peirce, William James ve John Dewey**'e göre bir bilgi **işe yaradığı, pratik sonuç verdiği** ölçüde doğrudur. Dewey bilgiyi sorun çözmenin bir aracı olarak görür; bu yüzden onun görüşüne araççılık da denir."
-    },
-    {
-      h: "Fenomenoloji ve sezgicilik",
-      body: "**Fenomenoloji:** **Husserl**, bilincin her zaman bir şeye yöneldiğini söyler. Doğru bilgiye ulaşmak için ön yargılar ve hazır kuramlar **paranteze alınır**; böylece bilince görünen fenomenin **özü** kavranır.\n\n**Sezgicilik (entüisyonizm):** Doğru bilgiye **sezgiyle** ulaşılır.\n\n- **Bergson:** Akıl maddeyi ve ölçülebilir olanı kavrar ama yaşamı ve akıp giden süreyi kavrayamaz; yaşamın özü olan **hayat atılımı** ancak sezgiyle kavranır.\n- **Gazali:** Duyuların ve aklın verilerinden şüphe ettikten sonra kesin bilgiye, Tanrı'nın kalbe attığı bir nur olarak gördüğü **kalbî sezgi** ile ulaşır.\n\n> TYT'de nasıl sorulur? Paragrafta \"boş levha\" geçiyorsa Locke ve empirizm, \"fenomen ve numen\" geçiyorsa Kant, \"işe yarayan doğrudur\" geçiyorsa pragmatizm aklına gelmeli."
+      "code": "FEL.10.4.1",
+      "text": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
     }
   ],
-  keyPoints: [
+  "sections": [
+    {
+      "h": "Konusu ve temel kavramlar",
+      "body": "Bilgi felsefesi (epistemoloji) bilginin ne olduğunu, mümkün olup olmadığını, kaynağını ve doğruluk ölçütlerini sorgular.\n\n- **Bilgi:** Bilen (**süje**, özne) ile bilinen (**obje**, nesne) arasındaki ilişkinin ürünüdür.\n- **Gerçeklik:** Var olan durumdur; nesneye aittir.\n- **Doğruluk:** Bilginin gerçeklikle uyuşmasıdır; önermeye aittir. Yağmurun yağması gerçekliktir, \"Yağmur yağıyor.\" önermesinin bu duruma uyması doğruluktur.\n- **Sanı:** Yeterince temellendirilmemiş, kesinlik taşımayan inançtır. \"Bence yarın hava güzel olacak.\" bir sanıdır; meteoroloji verilerine dayanan bir tahmin ise gerekçeli bir bilgi iddiasıdır."
+    },
+    {
+      "h": "Mağara benzetmesi",
+      "body": "Platon Devlet'te şu benzetmeyi anlatır: Mağarada doğduklarından beri zincirli olan insanlar yalnızca duvara düşen gölgeleri görür ve onları gerçek sanır. İçlerinden biri kurtulup dışarı çıkınca önce gözleri kamaşır, sonra güneşi ve gerçek nesneleri görür; gölgelerin yalnızca yansıma olduğunu anlar.\n\nBenzetmede gölgeler duyuların verdiği **sanıyı**, dışarıdaki nesneler akılla kavranan **gerçek bilgiyi**, güneş ise her şeyi aydınlatan iyi ideasını temsil eder. Mağaraya dönüp gördüklerini anlatan kişiye eski arkadaşları inanmaz; çünkü alıştıkları görüntüyü gerçeklik sanmaktadırlar. Demek ki bir şeyin doğru görünmesi, doğru olması için yetmez: Bir önermenin doğruluğu, gerçekliğe uyup uymadığına bağlıdır."
+    },
+    {
+      "h": "Bilgi mümkün müdür? Kuşkuculuk ve dogmatizm",
+      "body": "**Kuşkuculuk** (septisizm) kesin bilgiye ulaşılamayacağını savunur; **dogmatizm** ise doğru bilginin mümkün olduğunu kabul eder.\n\n- **Protagoras:** \"İnsan her şeyin ölçüsüdür.\" Bilgi kişiden kişiye değişir; herkes için geçerli bilgi yoktur (görecelik).\n- **Gorgias:** Hiçbir şey yoktur; olsa bile bilinemez; bilinse bile başkasına aktarılamaz.\n- **Pyrrhon:** Her görüşün karşıtı da savunulabilir; kesin yargıdan kaçınmak ruh dinginliği getirir.\n- **Sokrates:** Doğru bilgi mümkündür; kavramların tanımına ulaşarak elde edilir.\n- **Descartes:** Her şeyden yöntemli biçimde şüphe eder ve şüphe edilemeyecek ilk kesinliğe ulaşır: \"Düşünüyorum, öyleyse varım.\"\n\n> Dikkat: Pyrrhon'da şüphe **amaçtır**, yargıdan kaçınmayla sonuçlanır. Descartes'ta şüphe kesin bilgiye ulaşmak için bir **araçtır**; bu yüzden Descartes kuşkucu değildir."
+    },
+    {
+      "h": "Doğruluk ölçütleri",
+      "body": "| Ölçüt | Bir bilgi ne zaman doğrudur? | Yaygın kullanıldığı alan |\n| --- | --- | --- |\n| Uygunluk | Gerçeklikle, nesnesiyle uyuşuyorsa (Aristoteles) | Doğa bilimleri, gözlem |\n| Tutarlılık | Kabul edilmiş diğer önermelerle çelişmiyorsa | Matematik, mantık |\n| Tümel uzlaşım | Alanın uzmanları üzerinde uzlaşıyorsa | Bilim toplulukları |\n| Apaçıklık | Açık ve seçik olarak kavranıyorsa (Descartes) | Felsefe, aksiyomlar |\n| Yarar | İşe yarıyor, pratik sonuç veriyorsa (W. James) | Günlük hayat, uygulama |\n\nÖrneğin \"Su deniz seviyesinde 100 °C'de kaynar.\" önermesi ölçümle (uygunluk), \"Üçgenin iç açılarının toplamı 180°'dir.\" önermesi Öklid geometrisinin aksiyomlarıyla çelişmemesiyle (tutarlılık), \"Bütün, parçasından büyüktür.\" önermesi ise kendiliğinden açık olmasıyla (apaçıklık) doğrulanır. Ölçütler birbirinin rakibi değildir; güçlü bir bilgi iddiası çoğu zaman birden fazla ölçütü birlikte karşılar."
+    },
+    {
+      "h": "Bağlam: Yanlış haberi hangi ölçütle sınarız?",
+      "body": "Sosyal medyada \"Barajda çatlak oluştu, şehir sular altında kalacak!\" mesajı yayılıyor. Bu iddiayı farklı ölçütlerle sınayabilirsin:\n\n- **Uygunluk:** Barajı yerinde gören muhabirlerin görüntüleri ve resmî ölçümler iddiayı destekliyor mu?\n- **Tutarlılık:** Mesaj, aynı gün açıklanan düşük doluluk oranıyla çelişiyor mu?\n- **Tümel uzlaşım:** Konunun uzmanları ortak bir açıklama yaptı mı?\n\nDezenformasyon çoğu zaman tek bir kaynağa ve duygulara dayanır. Doğruluk ölçütlerini bilmek, paylaşmadan önce sorgulamayı kolaylaştırır."
+    }
+  ],
+  "keyPoints": [
     "Bilgi, süje (bilen) ile obje (bilinen) arasındaki ilişkinin ürünüdür.",
-    "Şüphecilik: Pyrrhon yargıdan kaçınmayı, Protagoras göreceliği savunur; Descartes'ın şüphesi ise yöntemseldir.",
-    "Rasyonalizm: kaynak akıl; Platon (hatırlama), Descartes (doğuştan idealar), Spinoza, Leibniz.",
-    "Empirizm: kaynak deney; Locke (boş levha), Hume (nedensellik alışkanlıktır), Berkeley.",
-    "Kritisizm: Kant; bilgi akıl ile deneyin ortak ürünüdür; fenomen bilinir, numen bilinemez.",
-    "Pozitivizm: Comte; olgulara dayanmayan bilgi reddedilir; üç hâl yasası.",
-    "Pragmatizm: Peirce, James, Dewey; işe yarayan bilgi doğrudur.",
-    "Fenomenoloji: Husserl, paranteze alma ve öz bilgisi; sezgicilik: Bergson ve Gazali."
+    "Gerçeklik nesneye, doğruluk önermeye aittir; sanı temellendirilmemiş inançtır.",
+    "Mağara benzetmesi: gölgeler sanı, dışarısı akılla kavranan gerçek bilgi.",
+    "Kuşkuculuk kesin bilgiyi imkânsız sayar (Protagoras, Gorgias, Pyrrhon); dogmatizm kesin bilgiyi mümkün görür (Sokrates, Descartes).",
+    "Protagoras: insan her şeyin ölçüsüdür; görecelik.",
+    "Pyrrhon'da şüphe amaç, Descartes'ta araçtır.",
+    "Doğruluk ölçütleri: uygunluk, tutarlılık, tümel uzlaşım, apaçıklık, yarar.",
+    "Uygunluk doğa bilimlerinde, tutarlılık matematik ve mantıkta yaygındır."
   ],
-  pitfalls: [
-    "Descartes'ı şüpheci saymak: şüpheyi kesin bilgiye ulaşmak için araç olarak kullanır; aslında rasyonalisttir.",
-    "Kant'ı empirist sanmak: deneyi kabul eder ama bilginin biçimini aklın verdiğini söyler; o bir uzlaştırıcıdır.",
-    "Pozitivizmi pragmatizmle karıştırmak: pozitivizm olgulara, pragmatizm pratik faydaya bakar.",
-    "Pyrrhon'un yargıdan kaçınması ile Husserl'in paranteze almasını aynı saymak: Husserl'in amacı fenomenin özünü kavramaktır."
+  "pitfalls": [
+    "Descartes'ı kuşkucu saymak: Descartes şüpheyi kesin bilgiye ulaşmak için kullanır; dogmatik bir sonuca varır.",
+    "Gerçeklik ile doğruluğu karıştırmak: gerçeklik var olan durumdur, doğruluk önermenin bu duruma uymasıdır.",
+    "Tutarlılığı uygunlukla karıştırmak: tutarlılık önermeler arası çelişmezliğe bakar, gerçeklikle karşılaştırma yapmaz.",
+    "Yarar ölçütünü \"herkesin işine gelen doğrudur\" diye anlamak: pragmatizm, düşüncenin pratikte işe yarayan sonuçlarına bakar."
   ],
-  examples: [
+  "examples": [
     {
-      q: "\"Doğduğumuzda zihnimiz, üzerine hiçbir şey yazılmamış bir sayfa gibidir. Renkleri görerek, sesleri işiterek, sıcağı ve soğuğu hissederek bu sayfayı doldururuz.\" Bu görüş hangi akıma ve filozofa aittir?",
-      a: "Anahtar ifade: \"hiçbir şey yazılmamış sayfa\". Bu, Locke'un **boş levha (tabula rasa)** benzetmesidir.\n\nBilginin duyular yoluyla, yani deneyle edinildiği vurgulandığı için görüş **empirizmdir**. Rasyonalistlerin savunduğu doğuştan bilgiler bu görüşte reddedilir."
+      "q": "Bir öğrenci geometri sorusunda vardığı sonucun doğru olduğunu, onun kabul ettiği aksiyomlarla ve daha önce ispatlanmış teoremlerle çelişmediğini göstererek savunuyor. Öğrenci hangi doğruluk ölçütünü kullanmaktadır?",
+      "a": "1. Öğrenci sonucu dış dünyadaki bir nesneyle karşılaştırmıyor; ölçüm ya da gözlem yok.\n2. Sonucu, önceden kabul edilmiş önermelerle çelişip çelişmediğine göre değerlendiriyor.\n\nBu, **tutarlılık** ölçütüdür ve en çok matematik ile mantıkta kullanılır."
     },
     {
-      q: "Kant'ın \"Kavramsız görüler kör, görüsüz kavramlar boştur.\" sözünü açıklayınız.",
-      a: "**Görü**, duyular yoluyla gelen malzemedir (deney). **Kavram**, aklın bu malzemeyi düzenleyen formudur.\n\n- Akıl olmadan duyu verileri düzensiz bir yığın olarak kalır; yani kördür.\n- Deney olmadan kavramların içi boştur.\n\nDemek ki bilgi, akıl ile deneyin birlikte çalışmasından doğar. Bu, Kant'ın **kritisizminin** özüdür."
+      "q": "\"Bu kitabı okuyan herkes başarılı oluyor, bence sen de olursun.\" ve \"Termometre 38,5 °C gösteriyor, yani ateşin var.\" ifadelerinden hangisi sanıya, hangisi temellendirilmiş bilgiye daha yakındır?",
+      "a": "- Birinci ifade herkesin başarılı olduğu iddiasını kanıtsız genelliyor ve kişisel bir beklentiye dayanıyor: **sanı**.\n- İkinci ifade bir ölçüm aracına, yani nesneyle uygunluğu sınanabilen bir veriye dayanıyor: **temellendirilmiş bilgi**."
     }
   ],
-  quiz: [
-    {
-      q: "\"Bir uyku uygulaması, kullanıcıların uyku düzenini gerçekten iyileştiriyorsa doğru bilgi veriyor demektir. Bir fikrin değeri, soyut kesinliğinde değil, hayatımızda yarattığı olumlu farkta yatar.\" Bu görüş aşağıdaki akımlardan hangisine aittir?",
-      choices: ["Pragmatizm", "Rasyonalizm", "Fenomenoloji", "Şüphecilik", "Kritisizm"],
-      answer: 0,
-      why: "Bilginin doğruluğunu pratik sonucuna, yani işe yarayıp yaramamasına bağlamak pragmatizmin temel ilkesidir (Peirce, James, Dewey)."
-    },
-    {
-      q: "Aşağıdakilerden hangisi Kant'ın bilgi anlayışıyla bağdaşmaz?",
-      choices: ["Bilginin malzemesini deney, biçimini akıl verir.", "Zaman ve mekân zihnin a priori formlarıdır.", "Şeyleri yalnızca bize göründükleri gibi bilebiliriz.", "Rasyonalizm ile empirizm uzlaştırılmalıdır.", "Kendinde şey (numen) akılla kesin olarak bilinebilir."],
-      answer: 4,
-      why: "Kant'a göre bilgimiz fenomenlerle sınırlıdır; kendinde şey (numen) bilinemez. Diğer seçenekler kritisizmin temel düşünceleridir."
-    },
-    {
-      q: "Aşağıdaki filozof–görüş eşleştirmelerinden hangisi yanlıştır?",
-      choices: ["Locke – Zihin doğuştan boş bir levhadır.", "Comte – İnsan düşüncesi teolojik, metafizik ve pozitif aşamalardan geçer.", "Pyrrhon – Yargıda bulunmaktan kaçınmak ruh dinginliği sağlar.", "Bergson – Yaşamın özü, akıl ve deneyle tam olarak kavranır.", "Platon – Bilgi, ruhun idealar dünyasında gördüklerini hatırlamasıdır."],
-      answer: 3,
-      why: "Bergson'a göre akıl maddeyi kavrar ama yaşamı ve süreyi kavrayamaz; bunlar ancak sezgiyle kavranır. Diğer eşleştirmeler doğrudur."
-    },
-    {
-      q: "Bir bilim insanı şöyle diyor: \"Her sabah güneşin doğduğunu görüyorum ve yarın da doğacağını düşünüyorum. Ama 'neden sonuç bağı' dediğim şeyi hiçbir zaman gözlemlemedim; yalnızca bir olayın ardından başka bir olayın geldiğini gördüm. Nedensellik inancım, tekrar eden gözlemlerden doğan bir alışkanlıktır.\" Bu düşünceler aşağıdaki filozoflardan hangisinin görüşlerine en yakındır?",
-      choices: ["Descartes", "Husserl", "David Hume", "Hegel", "Platon"],
-      answer: 2,
-      why: "Nedenselliğin gözlenemediğini, yalnızca art arda gelen olayların tekrarından doğan bir alışkanlık olduğunu savunan empirist filozof David Hume'dur."
-    },
-    {
-      q: "Bir ressam, bir elmayı çizmeden önce elma hakkında bildiği her şeyi (besin değerini, fiyatını, hangi ağaçta yetiştiğini) bir kenara bırakıyor. Önceki bilgilerini askıya alarak yalnızca elmanın kendi bilincine nasıl göründüğüne odaklanıyor ve onun özünü yakalamaya çalışıyor. Ressamın tutumu aşağıdaki akımlardan hangisinin yöntemine benzer?",
-      choices: ["Empirizm", "Fenomenoloji", "Pozitivizm", "Pragmatizm", "Şüphecilik"],
-      answer: 1,
-      why: "Ön bilgileri ve yargıları askıya almak Husserl'in paranteze alma yöntemidir; amaç, bilince görünen fenomenin özünü kavramaktır. Şüphecilikte de yargıdan kaçınılır ama amaç öz bilgisine ulaşmak değildir."
-    }
-  ],
-  video: [
-    {
-      type: "intro",
-      title: "Bilgi Felsefesi",
-      subtitle: "Neyi, nasıl ve ne kadar bilebiliriz?",
-      say: "Merhaba! Bu derste bilginin kaynağını, doğru bilginin mümkün olup olmadığını ve bilgimizin sınırlarını tartışan görüşleri öğreneceğiz. TYT'de felsefe sorularının en çok geldiği alanlardan biri burası, o yüzden anahtar kavramlara dikkat et."
-    },
-    {
-      type: "bullets",
-      title: "Şüphecilik",
-      items: ["Pyrrhon: yargıdan kaçın", "Protagoras: insan her şeyin ölçüsüdür", "Gorgias: var olsa da bilinemez", "Descartes: şüphe bir araçtır"],
-      say: "Şüpheciler kesin bilginin mümkün olmadığını savunur. Pyrrhon yargıda bulunmaktan kaçınmayı önerir, Protagoras ise bilginin kişiden kişiye değiştiğini söyler. Descartes'ın şüphesi farklıdır; o şüpheyi kesin bilgiye ulaşmak için bir araç olarak kullanır ve düşünüyorum, o hâlde varım sonucuna varır."
-    },
-    {
-      type: "compare",
-      title: "Akıl mı, deney mi?",
-      left: { label: "Rasyonalizm", items: ["Kaynak akıl", "Doğuştan ilkeler", "Platon, Descartes, Leibniz"] },
-      right: { label: "Empirizm", items: ["Kaynak deney", "Zihin boş levha", "Locke, Hume, Berkeley"] },
-      say: "Rasyonalistlere göre doğru bilginin kaynağı akıldır ve akılda doğuştan ilkeler vardır. Empiristlere göre ise zihin doğduğumuzda boş bir levhadır ve onu deney doldurur. Hume bir adım ileri gider ve nedenselliği bile alışkanlıkla açıklar."
-    },
-    {
-      type: "formula",
-      title: "Kant'ın uzlaştırması",
-      formula: "Bilgi = Deney (malzeme) + Akıl (biçim)",
-      note: "Fenomen bilinir, numen bilinemez",
-      say: "Kant'a göre bilginin malzemesini deney, biçimini akıl verir. Kavramsız görüler kör, görüsüz kavramlar boştur. Bu yüzden şeyleri yalnızca bize göründükleri gibi biliriz; kendinde şey bilgimizin sınırının dışında kalır."
-    },
-    {
-      type: "bullets",
-      title: "Olgu ve fayda",
-      items: ["Pozitivizm: Comte, yalnızca olgular", "Üç hâl: teolojik, metafizik, pozitif", "Pragmatizm: işe yarayan doğrudur", "Peirce, James, Dewey"],
-      say: "Auguste Comte'a göre tek güvenilir bilgi, gözlenebilir olgulara dayanan bilimsel bilgidir ve metafizik reddedilir. Pragmatistler ise bir bilginin doğruluğunu pratik sonucuna bağlar. Onlara göre işe yarayan, sorun çözen bilgi doğrudur."
-    },
-    {
-      type: "bullets",
-      title: "Öz ve sezgi",
-      items: ["Husserl: paranteze al, öze ulaş", "Bergson: yaşam sezgiyle kavranır", "Gazali: kalbî sezgi", "Akıl maddeyi, sezgi yaşamı kavrar"],
-      say: "Husserl ön yargıları paranteze alarak bilince görünen şeyin özünü kavramayı önerir. Bergson'a göre akıl maddeyi ölçer ama yaşamın akışını ancak sezgi kavrar. Gazali de şüphe sürecinden sonra kesin bilgiye kalbe doğan bir sezgiyle ulaşır."
-    },
-    {
-      type: "example",
-      title: "Anahtar kavram avı",
-      q: "\"Zihnimiz doğduğumuzda boş bir sayfadır.\" Hangi akım?",
-      a: "Boş levha → Locke → empirizm",
-      say: "Boş sayfa ya da boş levha benzetmesi John Locke'a aittir. Bilginin duyularla, yani deneyle geldiğini söylediği için bu görüş empirizmdir. Paragraflarda bu tür anahtar ifadeleri yakalamak işini çok kolaylaştırır."
-    },
-    {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["Şüphecilik: Pyrrhon, sofistler", "Rasyonalizm akıl, empirizm deney", "Kant: fenomen bilinir, numen bilinemez", "Pragmatizm fayda, pozitivizm olgu", "Husserl öz, Bergson ve Gazali sezgi"],
-      say: "Özetleyelim: Şüpheciler kesin bilgiyi reddeder. Rasyonalistler akla, empiristler deneye dayanır; Kant ikisini uzlaştırır. Pozitivizm olgulara, pragmatizm faydaya, fenomenoloji öze, sezgicilik ise sezgiye yönelir. Şimdi mini testte anahtar kavramları yakalamayı dene!"
-    }
-  ]
-});
-
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u5",
-  order: 104,
-  title: "Ahlak Felsefesi",
-  grade: 10,
-  maarif: "Felsefe 10. sınıf, 5. ünite: Ahlak Felsefesi"
-});
-
-TYT.topic({
-  unit: "fel-u5",
-  id: "fel-ahlak-felsefesi",
-  title: "Ahlak Felsefesi (Etik)",
-  minutes: 50,
-  level: 2,
-  freq: 3,
-  summary: "İyi ve kötünün ölçütünü, özgürlük ile sorumluluk ilişkisini, evrensel ahlak yasası tartışmasını ve hazcılık, mutluluk ahlakı, faydacılık, ödev ahlakı ile sezgiciliği öğreneceksin.",
-  goals: [
-    "Ahlak felsefesinin temel kavramlarını (iyi, kötü, erdem, vicdan, sorumluluk) açıklar.",
-    "Özgürlük ile sorumluluk ilişkisine dair görüşleri karşılaştırır.",
-    "Etik görüşleri temsilcileri ve iyinin ölçütüyle eşleştirir.",
-    "Bir ahlaki ikilemi farklı etik yaklaşımlar açısından değerlendirir."
-  ],
-  sections: [
-    {
-      h: "Ahlak, etik ve temel kavramlar",
-      body: "**Ahlak**, bir toplumda bireylerin uyduğu davranış kuralları ve değerler bütünüdür. **Etik (ahlak felsefesi)** ise bu kuralları sorgular: Bir eylemi iyi yapan nedir? Ahlak kuralları herkes için geçerli midir?\n\n- **İyi:** Ahlaki açıdan değerli olan, yapılması gereken. **Kötü:** İyinin karşıtı, kaçınılması gereken.\n- **Erdem:** İyiyi sürekli yapma eğilimi (dürüstlük, cesaret, adalet).\n- **Vicdan:** Kişinin kendi davranışlarını iyi ya da kötü olarak değerlendiren iç sesi.\n- **Ahlak yasası:** Ahlaki eylemlere yön veren, bağlayıcı ilke.\n- **Sorumluluk:** Kişinin özgürce yaptığı eylemin sonuçlarını üstlenmesi."
-    },
-    {
-      h: "Özgürlük ve sorumluluk",
-      body: "Ahlaki sorumluluk özgürlüğü gerektirir: Seçme imkânı olmayan biri eyleminden sorumlu tutulamaz. Bu yüzden \"İnsan özgür müdür?\" sorusu ahlakın temel problemlerindendir.\n\n- **Determinizm (belirlenimcilik):** İnsanın eylemleri doğa, toplum ya da Tanrı tarafından önceden belirlenmiştir; insan özgür değildir. Spinoza bu görüştedir.\n- **İndeterminizm (belirlenmezcilik):** İnsan istencinde özgürdür. **Sartre**'a göre insan \"özgürlüğe mahkûmdur\"; seçmemek bile bir seçimdir.\n- **Otodeterminizm (kendi kendini belirleme):** İnsan doğal ve toplumsal koşullar içinde yaşar ama bu koşullar içinde kendi eylemini kendisi belirler; özgürlük sınırlıdır ama gerçektir."
-    },
-    {
-      h: "Evrensel ahlak yasası var mıdır?",
-      body: "**Var diyenler:** Herkes için geçerli, akla ya da insan doğasına dayanan bir ahlak yasası vardır. **Kant** ve **Farabi** bu görüşün önemli temsilcileridir.\n\n**Yok diyenler:** Ahlak kişiden kişiye, toplumdan topluma değişir. **Sofistler** (Protagoras: \"İnsan her şeyin ölçüsüdür.\") ahlakı görece sayar; bu tutuma ahlaki görecelik denir.\n\nTürk düşünür **Nurettin Topçu** ise \"İsyan Ahlakı\" adlı eserinde, topluma körü körüne uymayı eleştirir; ahlakı, kişinin sorumluluk bilinciyle önce kendi nefsine, sonra kötülüğe başkaldırması olarak görür."
-    },
-    {
-      h: "İyinin ölçütü: etik görüşler",
-      body: "| Görüş | İyinin ölçütü | Temsilciler |\n| --- | --- | --- |\n| Hazcılık (hedonizm) | Haz veren iyidir | Aristippos, Epikuros |\n| Mutluluk ahlakı | Mutluluğa götüren iyidir | Aristoteles, Farabi |\n| Faydacılık | En çok kişiye en çok mutluluk | Bentham, John Stuart Mill |\n| Ödev ahlakı | Ödev bilinciyle yapılan iyidir | Kant |\n| Sezgicilik | İyi sezgiyle kavranır | Bergson, G. E. Moore |\n\n- **Aristippos** anlık ve bedensel hazzı öne çıkarır. **Epikuros** ise ölçülülüğü öğütler; amaç acıdan uzak, dingin bir ruhtur (ataraksia).\n- **Aristoteles**'e göre mutluluk, aklın erdemli etkinliğidir; erdem iki aşırılığın **ortasıdır** (cesaret, korkaklık ile atılganlık arasındadır). **Farabi**'ye göre en yüksek iyi olan mutluluğa erdemli bir toplumda ulaşılır.\n- **Mill** hazlar arasında nitelik farkı gözetir: \"Tatmin olmuş bir domuz olmaktansa tatmin olmamış bir insan olmak daha iyidir.\"\n- **Kant**'a göre eylemin değeri sonucunda değil, **iyi niyette** ve ödev bilincindedir: \"Öyle davran ki eyleminin ilkesi aynı zamanda evrensel bir yasa olabilsin.\" İnsan asla yalnızca bir araç olarak görülmemelidir.\n- **Bergson**, toplumsal baskıya dayanan **kapalı ahlak** ile sevgiye ve sezgiye dayanan, bütün insanlığı kucaklayan **açık ahlakı** ayırır. **Moore**'a göre \"iyi\" tanımlanamaz, ancak sezilir."
-    },
-    {
-      h: "Bağlam: Bir ahlaki ikilem",
-      body: "Bir yazılım şirketi, sürücüsüz bir otomobilin kaçınılmaz bir kaza anında nasıl karar vereceğini programlıyor. **Faydacı** bir yaklaşım, en az sayıda insanın zarar göreceği seçeneği iyi sayar. **Ödev ahlakı** ise sonuçları hesaplamak yerine, hiçbir insanın yalnızca araç olarak kullanılmaması gerektiğini vurgular. Aynı ikilem, hangi ölçütü seçtiğine göre farklı cevaplanır; TYT'de de görüşlerin **ölçütü** sorulur.\n\n> İpucu: \"Sonuç, fayda, en çok kişi\" faydacılığı; \"niyet, ödev, evrensel yasa\" Kant'ı; \"ölçülü, dingin haz\" Epikuros'u; \"orta yol, erdem\" Aristoteles'i çağrıştırır."
-    }
-  ],
-  keyPoints: [
-    "Ahlak uyulan kurallar bütünüdür; etik bu kuralları sorgulayan felsefe dalıdır.",
-    "Sorumluluk özgürlüğü gerektirir; özgür olmayan sorumlu tutulamaz.",
-    "Determinizm insanı özgür saymaz; indeterminizm özgür sayar (Sartre); otodeterminizm sınırlı özgürlüğü savunur.",
-    "Evrensel ahlak yasası vardır: Kant, Farabi; ahlak görecedir: Sofistler.",
-    "Hazcılık: Aristippos anlık, bedensel haz; Epikuros kalıcı, ölçülü haz ve ruh dinginliği.",
-    "Mutluluk ahlakı: Aristoteles (erdem orta yoldur), Farabi (erdemli toplumda mutluluk).",
-    "Faydacılık: Bentham ve Mill, en çok sayıda insana en büyük mutluluk.",
-    "Ödev ahlakı: Kant; iyi niyet, evrensel yasa, insan asla yalnızca araç değildir.",
-    "Sezgicilik: Bergson (açık ve kapalı ahlak), Moore (iyi tanımlanamaz, sezilir)."
-  ],
-  pitfalls: [
-    "Epikuros'u sınırsız zevk peşinde koşan biri sanmak: o, ölçülü ve kalıcı hazzı, ruh dinginliğini savunur.",
-    "Faydacılığı bencillikle karıştırmak: faydacılık bireyin değil, en çok sayıda insanın mutluluğunu gözetir.",
-    "Kant'ta eylemin sonucuna bakmak: ödev ahlakında değer, sonuçta değil niyettedir.",
-    "Aristoteles'i hazcı saymak: ona göre iyinin ölçütü haz değil, erdemli etkinlikle ulaşılan mutluluktur."
-  ],
-  examples: [
-    {
-      q: "Ayşe, kasadaki görevlinin para üstünü fazla verdiğini fark ediyor ve parayı geri veriyor. (I) Ayşe parayı \"Ya biri görürse, ayıp olur.\" diye geri vermişse, (II) \"Dürüstlük, herkesin her durumda uyması gereken bir ödevdir.\" diye geri vermişse Kant bu iki eylemi nasıl değerlendirir?",
-      a: "Kant'a göre bir eylemin ahlaki değeri dıştan görünüşünde ya da sonucunda değil, **hangi niyetle** yapıldığındadır.\n\n- I. durumda eylem ödeve uygundur ama kınanma korkusuyla yapılmıştır; **ahlaki değeri yoktur**.\n- II. durumda eylem **ödev bilinciyle** yapılmıştır ve ilkesi evrenselleştirilebilir; **ahlaki değeri vardır**.\n\nİki durumda dışarıdan görünen davranış aynıdır; farkı niyet belirler."
-    }
-  ],
-  quiz: [
-    {
-      q: "\"Bir eylemi iyi yapan, ondan etkilenen insanların toplam mutluluğunu artırmasıdır. Yasa koyucu da bir yasanın en çok sayıda insana en büyük mutluluğu sağlayıp sağlamadığına bakmalıdır.\" Bu görüşün temsilcisi aşağıdakilerden hangisidir?",
-      choices: ["Kant", "Aristippos", "Bergson", "Jeremy Bentham", "Protagoras"],
-      answer: 3,
-      why: "En çok sayıda insana en büyük mutluluğu ölçüt alan görüş faydacılıktır; kurucusu Jeremy Bentham'dır."
-    },
-    {
-      q: "Epikuros'un ahlak anlayışıyla ilgili aşağıdakilerden hangisi yanlıştır?",
-      choices: ["İyinin ölçütü hazdır.", "Anlık bedensel zevkler en yüksek iyidir.", "Ölçülülük, acıdan korunmak için gereklidir.", "Amaç ruh dinginliğine (ataraksia) ulaşmaktır.", "Kalıcı ve ruhsal hazlar daha değerlidir."],
-      answer: 1,
-      why: "Anlık ve bedensel hazzı öne çıkaran Aristippos'tur. Epikuros da hazcıdır ama ölçülü, kalıcı ve ruhsal hazzı savunur."
-    },
-    {
-      q: "Bir şehirde yapılacak baraj yüz bin kişinin içme suyu sorununu çözecek, ancak küçük bir köyün halkı istemediği hâlde yerinden edilecektir. Bir düşünür \"Yüz bin kişinin yararı birkaç yüz kişinin yararından büyüktür; baraj yapılmalıdır.\" derken bir diğeri \"Hiçbir insan, sonuç ne olursa olsun, başkalarının amacı için yalnızca bir araç olarak kullanılamaz; köylülerin rızası alınmadan bu yapılamaz.\" diyor. İkinci düşünürün görüşü hangi filozofun yaklaşımına uygundur?",
-      choices: ["Bentham", "Epikuros", "Kant", "Protagoras", "Spinoza"],
-      answer: 2,
-      why: "İnsanın asla yalnızca araç olarak görülmemesi ve sonuçların değil ilkenin belirleyici olması Kant'ın ödev ahlakına aittir. Birinci düşünürün görüşü ise faydacılığa uygundur."
-    },
-    {
-      q: "Aşağıdaki eşleştirmelerden hangisi doğrudur?",
-      choices: ["Aristoteles – Erdem, iki aşırı uç arasındaki orta yoldur.", "Kant – Bir eylemin değeri sonuçlarının yararıyla ölçülür.", "Aristippos – En yüksek iyi, ölçülü ve kalıcı ruhsal hazdır.", "Sartre – İnsanın bütün eylemleri önceden belirlenmiştir.", "Bentham – İyi tanımlanamaz, yalnızca sezgiyle kavranır."],
-      answer: 0,
-      why: "Aristoteles erdemi orta yol olarak tanımlar. Kant sonuca değil niyete bakar; ölçülü ve kalıcı haz Epikuros'a aittir; Sartre insanın özgürlüğe mahkûm olduğunu söyler; iyinin tanımlanamayıp sezildiğini savunan Moore'dur."
-    },
-    {
-      q: "\"Toplum içinde yaşayan insan, alışkanlıkların ve toplumsal baskının belirlediği kurallara uyar; bu ahlak dar bir gruba kapalıdır. Oysa bilgelerin ve büyük ahlak önderlerinin ahlakı sevgiye ve sezgiye dayanır, bütün insanlığı kucaklar.\" Bu görüşü savunan filozof aşağıdakilerden hangisidir?",
-      choices: ["Jeremy Bentham", "Thomas Hobbes", "Epikuros", "Protagoras", "Henri Bergson"],
-      answer: 4,
-      why: "Toplumsal baskıya dayanan kapalı ahlak ile sevgi ve sezgiye dayanan açık ahlak ayrımı Henri Bergson'a aittir. Bergson ahlakta sezgici bir filozoftur."
-    }
-  ],
-  video: [
-    {
-      type: "intro",
-      title: "Ahlak Felsefesi",
-      subtitle: "İyiyi iyi yapan nedir?",
-      say: "Merhaba! Bu derste iyinin ve kötünün ölçütünü, özgürlük ile sorumluluk ilişkisini ve evrensel bir ahlak yasası olup olmadığını tartışacağız. Ardından hazcılıktan ödev ahlakına kadar etik görüşleri filozoflarıyla eşleştireceğiz."
-    },
-    {
-      type: "bullets",
-      title: "Temel kavramlar",
-      items: ["Ahlak: uyulan kurallar bütünü", "Etik: bu kuralları sorgulayan felsefe", "Erdem: iyiyi sürekli yapma eğilimi", "Sorumluluk özgürlüğü gerektirir"],
-      say: "Ahlak, toplumda uyulan kurallar bütünüdür; etik ise bu kuralları sorgulayan felsefe dalıdır. Erdem iyiyi sürekli yapma eğilimi, vicdan ise kendimizi yargılayan iç sesimizdir. Unutma, seçme özgürlüğü olmayan birini eyleminden sorumlu tutamayız."
-    },
-    {
-      type: "compare",
-      title: "İnsan özgür mü?",
-      left: { label: "Determinizm", items: ["Eylemler önceden belirlenmiştir", "İnsan özgür değildir", "Spinoza"] },
-      right: { label: "İndeterminizm", items: ["İnsan istencinde özgürdür", "Sartre: özgürlüğe mahkûmuz"] },
-      say: "Deterministlere göre insanın eylemleri önceden belirlenmiştir, bu yüzden insan özgür değildir. İndeterministler ise insanın özgür olduğunu savunur; Sartre insanın özgürlüğe mahkûm olduğunu söyler. Otodeterminizm de insanın koşullar içinde kendi eylemini kendisinin belirlediğini savunan ara bir görüştür."
-    },
-    {
-      type: "bullets",
-      title: "İyinin ölçütü",
-      items: ["Hazcılık: Aristippos, Epikuros", "Mutluluk ahlakı: Aristoteles, Farabi", "Faydacılık: Bentham, Mill", "Ödev ahlakı: Kant", "Sezgicilik: Bergson, Moore"],
-      say: "Hazcılar haz vereni, mutluluk ahlakını savunanlar mutluluğa götüreni iyi sayar. Faydacılar en çok kişiye en çok mutluluğu, Kant ise ödev bilinciyle yapılan eylemi ölçüt alır. Sezgicilere göre iyi, sezgiyle kavranır."
-    },
-    {
-      type: "compare",
-      title: "İki haz anlayışı",
-      left: { label: "Aristippos", items: ["Anlık, bedensel haz", "Şimdinin zevki"] },
-      right: { label: "Epikuros", items: ["Kalıcı, ruhsal haz", "Ölçülülük ve ruh dinginliği"] },
-      say: "İki filozof da hazcıdır ama hazzı farklı anlar. Aristippos anlık ve bedensel hazzı öne çıkarır. Epikuros ise ölçülü yaşamayı, acıdan uzak durmayı ve ruh dinginliğini savunur; bu fark TYT'de sıkça sorulur."
-    },
-    {
-      type: "formula",
-      title: "Kant'ın ölçütü",
-      formula: "Eyleminin ilkesi evrensel bir yasa olabilmeli",
-      note: "İnsanı asla yalnızca araç olarak görme",
-      say: "Kant'a göre bir eylemin değeri sonucunda değil, ödev bilinciyle yapılmasındadır. Öyle davranmalıyız ki eylemimizin ilkesi herkes için geçerli bir yasa olabilsin. Ayrıca insanı asla yalnızca bir araç olarak değil, her zaman bir amaç olarak görmeliyiz."
-    },
-    {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["Sorumluluk özgürlüğü gerektirir", "Epikuros ölçülü haz, Aristoteles orta yol", "Faydacılık: en çok kişiye en çok mutluluk", "Kant: niyet ve ödev", "Bergson: açık ve kapalı ahlak"],
-      say: "Özetleyelim: Sorumluluk özgürlüğü gerektirir. Epikuros ölçülü hazzı, Aristoteles orta yolu, faydacılar en çok kişinin mutluluğunu savunur. Kant için niyet ve ödev, Bergson için ise sevgiye dayanan açık ahlak belirleyicidir."
-    }
-  ]
-});
-
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u6",
-  order: 105,
-  title: "Estetik ve Sanat Felsefesi",
-  grade: 10,
-  maarif: "Felsefe 10. sınıf, 6. ünite: Estetik ve Sanat Felsefesi"
-});
-
-TYT.topic({
-  unit: "fel-u6",
-  id: "fel-sanat-felsefesi",
-  title: "Estetik ve Sanat Felsefesi",
-  minutes: 40,
-  level: 2,
-  freq: 2,
-  summary: "Güzelin ne olduğunu, estetik yargının özelliklerini, bir eseri sanat eseri yapan nitelikleri ve sanatı taklit, yaratma, oyun ya da duyguların dışavurumu olarak gören görüşleri öğreneceksin.",
-  goals: [
-    "Estetik ile sanat felsefesinin konularını ayırt eder.",
-    "Güzelin nesnel ya da öznel olduğuna ilişkin görüşleri karşılaştırır.",
-    "Sanat eserinin özelliklerini örnekler üzerinden açıklar.",
-    "Sanatın ne olduğuna ilişkin görüşleri temsilcileriyle eşleştirir."
-  ],
-  sections: [
-    {
-      h: "Estetik ve sanat felsefesi",
-      body: "**Estetik**, Yunanca \"aisthesis\" (duyum, algı) sözcüğünden gelir. Felsefenin ayrı bir dalı olarak adını 18. yüzyılda **Baumgarten** koymuştur; ona göre estetik, duyusal bilginin bilimidir. Estetik hem **doğadaki** güzeli (bir gün batımı) hem de **sanattaki** güzeli (bir tablo) inceler. **Sanat felsefesi** ise yalnızca insan elinden çıkan sanat eserlerini ve sanat etkinliğini konu edinir.\n\nTemel sorular: Güzel nedir? Güzellik nesnede mi, seyircinin zihninde mi? Sanat eserini değerli kılan nedir? Sanatın amacı nedir?"
-    },
-    {
-      h: "Güzel ve estetik yargı",
-      body: "Güzelin nesnel mi öznel mi olduğu tartışılır:\n\n- **Nesnelci görüş:** Güzellik nesnenin kendisinde bulunan bir niteliktir. **Platon**'a göre güzel şeyler, idealar dünyasındaki **güzel ideasından** pay aldıkları için güzeldir. **Aristoteles** güzelliği düzen, oran ve uyumda görür.\n- **Öznelci görüş:** Güzellik, seyreden kişinin zihnindedir. **Hume**'a göre güzellik nesnelerin kendisinde bulunan bir nitelik değildir; onları seyreden zihinde vardır.\n\n**Kant** ara bir yol izler. Ona göre \"Bu çiçek güzel.\" türünden bir **estetik yargı** (beğeni yargısı):\n\n- **Çıkarsızdır:** Nesneye sahip olma ya da ondan yararlanma isteği taşımaz.\n- **Kavramsızdır** ama herkesin onaylamasını bekler, yani **evrensellik** iddiası taşır.\n- Güzel nesne **amaçsız bir amaçlılık** gösterir: Belirli bir işe yaramasa da düzen ve uyum içerir."
-    },
-    {
-      h: "Sanat eserinin özellikleri",
-      body: "Bir nesneyi sanat eseri yapan başlıca nitelikler şunlardır:\n\n- **İnsan ürünüdür:** Doğadaki bir manzara güzel olabilir ama sanat eseri değildir.\n- **Özgündür ve biriciktir:** Kopyası aslının yerini tutmaz.\n- **Estetik değer taşır** ve izleyicide estetik haz uyandırır.\n- Sanatçının **duygu, düşünce ve hayal gücünü** yansıtır.\n- **Evrenseldir:** Farklı kültür ve çağlardan insanlar onunla bağ kurabilir.\n- **Çok anlamlıdır:** Her izleyici esere kendi yorumunu katar.\n- Asıl amacı pratik bir **yarar sağlamak değildir**."
-    },
-    {
-      h: "Sanat nedir? Dört temel görüş",
-      body: "| Görüş | Ana düşünce | Temsilciler |\n| --- | --- | --- |\n| Sanat taklittir | Sanat, doğanın ya da gerçekliğin taklididir. | Platon, Aristoteles |\n| Sanat yaratmadır | Sanatçı dehasıyla yeni bir gerçeklik ortaya koyar. | Kant, Hegel |\n| Sanat oyundur | Sanat, çıkar gütmeyen özgür bir etkinliktir. | Schiller, Spencer, Konrad Lange |\n| Sanat duyguların dışavurumudur | Sanat, sanatçının iç dünyasını ifade etmesidir. | Croce, Collingwood |\n\n- **Platon** sanatı küçümser: Doğadaki nesneler zaten ideaların kopyasıdır; sanat ise kopyanın kopyası olduğu için gerçeklikten iki kat uzaktır.\n- **Aristoteles** taklide olumlu bakar: Sanatçı olanı değil, **olabilecek olanı** taklit eder. Trajedi, izleyicide acıma ve korku uyandırarak ruhu arındırır (**katharsis**).\n- **Kant**'a göre güzel sanat **dehanın** ürünüdür; deha kurallara uymaz, kural koyar. **Hegel**'e göre sanat, tinin duyusal biçimde kendini ortaya koymasıdır; bu yüzden sanattaki güzel doğadaki güzelden üstündür.\n- **Schiller:** \"İnsan ancak oyun oynadığında tam anlamıyla insandır.\" **Spencer** sanatı, yaşam için gerekmeyen fazla enerjinin oyun gibi harcanması olarak görür.\n- **Croce**'ye göre sanat sezgi ve ifadedir. **Tolstoy** ise sanatı, sanatçının yaşadığı duyguları başkalarına aktardığı bir iletişim aracı sayar.\n\n> TYT'de nasıl sorulur? Paragrafta \"kopya, yansıtma\" taklit görüşünü; \"deha, yeni bir dünya\" yaratmayı; \"çıkarsız etkinlik, fazla enerji\" oyunu; \"iç dünya, ifade\" dışavurumu çağrıştırır."
-    }
-  ],
-  keyPoints: [
-    "Estetiği ayrı bir felsefe dalı olarak adlandıran Baumgarten'dır; estetik doğadaki ve sanattaki güzeli inceler.",
-    "Sanat felsefesi yalnızca insan ürünü olan sanat eserleriyle ilgilenir.",
-    "Nesnelci görüş: Platon (güzel ideası), Aristoteles (düzen, oran, uyum); öznelci görüş: Hume.",
-    "Kant: Estetik yargı çıkarsız ve kavramsızdır ama evrensel onay bekler; güzel, amaçsız amaçlılıktır.",
-    "Sanat eseri insan ürünüdür; özgün, estetik değerli, evrensel ve çok anlamlıdır.",
-    "Taklit: Platon (olumsuz, kopyanın kopyası), Aristoteles (olumlu, katharsis).",
-    "Yaratma: Kant (deha), Hegel; oyun: Schiller, Spencer, Lange; dışavurum: Croce, Collingwood."
-  ],
-  pitfalls: [
-    "Platon ile Aristoteles'in taklit görüşünü aynı saymak: Platon taklidi küçümser, Aristoteles olumlu bulur.",
-    "Doğadaki güzelliği sanat eseri saymak: sanat eseri insan ürünüdür.",
-    "Kant'ın estetik yargısını tamamen keyfî sanmak: öznel temellidir ama evrensel onay bekler.",
-    "Oyun görüşünü sanatın ciddiyetsiz olduğu şeklinde anlamak: vurgu, sanatın çıkar gütmeyen özgür bir etkinlik olmasıdır."
-  ],
-  examples: [
-    {
-      q: "\"Ressam bir yatak çizdiğinde, marangozun yaptığı yatağın görüntüsünü çizer. Marangozun yatağı da akılla kavranan değişmez yatak ideasının bir kopyasıdır. Bu yüzden resim, gerçekliğin gölgesinin gölgesidir.\" Bu görüş kime aittir ve sanata bakışı nasıldır?",
-      a: "Anahtar ifadeler: \"idea\", \"kopya\", \"gölgenin gölgesi\".\n\n1. Gerçek varlığı idealarda gören ve sanatı taklit olarak açıklayan filozof **Platon**'dur.\n2. Platon'a göre sanat, kopyanın kopyası olduğu için gerçeklikten iki kat uzaktır; bu yüzden sanata **olumsuz** bakar.\n\nAristoteles de sanatı taklit sayar ama ona olumlu bakar; bu fark seçeneklerde sık kullanılan bir tuzaktır."
-    }
-  ],
-  quiz: [
-    {
-      q: "\"Bir sanat eserini seyrederken ondan herhangi bir yarar beklemeyiz, ona sahip olmak da istemeyiz; yalnızca biçimindeki uyumdan hoşlanırız. Yine de 'Bu güzel.' dediğimizde, herkesin bu yargıya katılması gerektiğini düşünürüz.\" Bu görüş aşağıdaki filozoflardan hangisine aittir?",
-      choices: ["Platon", "Hume", "Kant", "Tolstoy", "Spencer"],
-      answer: 2,
-      why: "Estetik yargının çıkarsız olduğunu ama evrensel onay beklediğini söyleyen filozof Kant'tır. Hume güzelliği seyredenin zihnine bağlar; Platon ise güzelliği güzel ideasından pay almaya dayandırır."
-    },
-    {
-      q: "Aşağıdakilerden hangisi bir sanat eserinin özelliklerinden biri değildir?",
-      choices: ["İnsan elinden çıkmış olması", "Özgün ve biricik olması", "Estetik değer taşıması", "Farklı yorumlara açık olması", "Doğada kendiliğinden oluşmuş olması"],
-      answer: 4,
-      why: "Sanat eseri insan ürünüdür. Doğada kendiliğinden oluşan bir manzara güzel olabilir ama sanat eseri sayılmaz."
-    },
-    {
-      q: "Bir tiyatro eleştirmeni şöyle yazıyor: \"Oyunun sonunda kahramanın başına gelenler salondaki herkesi derinden etkiledi. İzleyiciler acıma ve korkuyu yaşayarak bir tür ruhsal arınmayla salondan ayrıldı. Yazar, gerçekte yaşanmış olanı değil, yaşanması mümkün olanı sahneye taşımıştı.\" Eleştirmenin değerlendirmesi hangi filozofun sanat anlayışını yansıtır?",
-      choices: ["Aristoteles", "Platon", "Croce", "Schiller", "Hegel"],
-      answer: 0,
-      why: "Sanatın olanı değil olabilecek olanı taklit ettiği ve trajedinin acıma ile korku yoluyla arınma (katharsis) sağladığı düşüncesi Aristoteles'e aittir."
-    },
-    {
-      q: "Aşağıdaki filozof–sanat görüşü eşleştirmelerinden hangisi yanlıştır?",
-      choices: ["Schiller – Sanat oyundur.", "Croce – Sanat, doğanın birebir kopyasıdır.", "Hegel – Sanat, tinin duyusal biçimde kendini ortaya koymasıdır.", "Spencer – Sanat, fazla enerjinin oyun gibi harcanmasıdır.", "Platon – Sanat, kopyanın kopyasıdır."],
-      answer: 1,
-      why: "Croce'ye göre sanat sezgi ve ifadedir, yani sanatçının iç dünyasının dışavurumudur. Sanatı taklit olarak gören filozoflar Platon ve Aristoteles'tir."
-    },
-    {
-      q: "Bir müzisyen röportajında şunları söylüyor: \"Şarkı yazarken dinleyicinin ne hissedeceğini hesaplamam. O gün içimde ne birikmişse, kaybettiğim bir dostun acısı ya da bir sabahın sevinci, onu seslere dökerim. Şarkı, iç dünyamın dışarıya taşmasıdır.\" Müzisyenin sözleri sanatla ilgili hangi görüşe uygundur?",
-      choices: ["Sanat taklittir.", "Sanat oyundur.", "Sanat, fazla enerjinin harcanmasıdır.", "Sanat, duyguların dışavurumudur.", "Sanat, doğadaki oranların kopyasıdır."],
-      answer: 3,
-      why: "Müzisyen eserini kendi duygularının ve iç dünyasının ifadesi olarak görüyor. Bu, Croce ve Collingwood'un savunduğu dışavurum görüşüdür."
-    }
-  ],
-  video: [
-    {
-      type: "intro",
-      title: "Estetik ve Sanat Felsefesi",
-      subtitle: "Güzel nedir, sanat nedir?",
-      say: "Merhaba! Bu derste güzelin ne olduğunu, bir eseri sanat eseri yapan özellikleri ve sanatın ne olduğuna dair dört temel görüşü öğreneceğiz. TYT'de bu alan genellikle bir sanatçının ya da eleştirmenin sözleriyle, paragraf olarak sorulur."
-    },
-    {
-      type: "compare",
-      title: "Estetik ve sanat felsefesi",
-      left: { label: "Estetik", items: ["Doğadaki ve sanattaki güzel", "Adını Baumgarten koydu"] },
-      right: { label: "Sanat felsefesi", items: ["Yalnızca sanat eserleri", "Sanatın amacı ve değeri"] },
-      say: "Estetik, duyusal algı anlamına gelen bir kelimeden türemiştir ve hem doğadaki hem sanattaki güzeli inceler. Sanat felsefesi ise yalnızca insan elinden çıkan eserlerle ve sanat etkinliğiyle ilgilenir. Estetiği ayrı bir felsefe dalı olarak adlandıran düşünür Baumgarten'dır."
-    },
-    {
-      type: "bullets",
-      title: "Güzel nerede?",
-      items: ["Platon: güzel ideasından pay alan güzeldir", "Aristoteles: düzen, oran, uyum", "Hume: güzellik seyredenin zihnindedir", "Kant: çıkarsız ama evrensel yargı"],
-      say: "Platon ve Aristoteles güzelliği nesnenin kendisinde görür. Hume'a göre ise güzellik seyreden zihindedir. Kant'a göre estetik yargı çıkarsızdır ve bir kavrama dayanmaz ama yine de herkesin onaylamasını bekler."
-    },
-    {
-      type: "bullets",
-      title: "Sanat eserinin özellikleri",
-      items: ["İnsan ürünüdür", "Özgün ve biriciktir", "Estetik değer taşır", "Evrensel ve çok anlamlıdır"],
-      say: "Bir gün batımı ne kadar güzel olursa olsun sanat eseri değildir, çünkü sanat eseri insan ürünüdür. Sanat eseri özgündür, estetik haz uyandırır ve farklı çağlardan insanlara seslenebilir. Ayrıca her izleyici esere kendi yorumunu katabilir."
-    },
-    {
-      type: "compare",
-      title: "Taklit görüşü",
-      left: { label: "Platon", items: ["Sanat kopyanın kopyasıdır", "Gerçeklikten iki kat uzak", "Olumsuz bakış"] },
-      right: { label: "Aristoteles", items: ["Olabilecek olanı taklit eder", "Katharsis: ruhsal arınma", "Olumlu bakış"] },
-      say: "İki filozof da sanatı taklit olarak görür ama değerlendirmeleri farklıdır. Platon'a göre sanat kopyanın kopyasıdır ve insanı gerçeklikten uzaklaştırır. Aristoteles ise sanatın olabilecek olanı gösterdiğini ve trajedinin izleyicinin ruhunu arındırdığını söyler."
-    },
-    {
-      type: "bullets",
-      title: "Diğer üç görüş",
-      items: ["Yaratma: Kant (deha), Hegel", "Oyun: Schiller, Spencer, Lange", "Dışavurum: Croce, Collingwood", "İletişim: Tolstoy"],
-      say: "Sanatı yaratma olarak görenler sanatçının dehasını ve hayal gücünü öne çıkarır. Schiller ve Spencer sanatı çıkar gütmeyen bir oyun etkinliği sayar. Croce ve Collingwood'a göre sanat, sanatçının iç dünyasının dışavurumudur; Tolstoy ise duyguların başkalarına aktarılmasını vurgular."
-    },
-    {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["Estetik: doğadaki ve sanattaki güzel", "Kant: çıkarsız ve evrensel beğeni", "Taklit: Platon olumsuz, Aristoteles olumlu", "Yaratma, oyun, dışavurum"],
-      say: "Özetleyelim: Estetik güzeli, sanat felsefesi sanat eserini inceler. Kant'a göre estetik yargı çıkarsız ama evrenseldir. Sanat; taklit, yaratma, oyun ya da duyguların dışavurumu olarak açıklanır; şimdi mini testte paragraflardan görüşleri bulmayı dene!"
-    }
-  ]
-});
-
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u7",
-  order: 106,
-  title: "Siyaset Felsefesi",
-  grade: 10,
-  maarif: "Felsefe 10. sınıf, 7. ünite: Siyaset Felsefesi"
-});
-
-TYT.topic({
-  unit: "fel-u7",
-  id: "fel-siyaset-felsefesi",
-  title: "Siyaset Felsefesi",
-  minutes: 50,
-  level: 2,
-  freq: 3,
-  summary: "Devlet, iktidar, meşruiyet, hak, adalet ve özgürlük kavramlarını; Platon, Farabi, More, Hobbes, Locke, Rousseau ve Marx'ın ideal düzen görüşlerini karşılaştırarak öğreneceksin.",
-  goals: [
-    "Siyaset felsefesinin temel kavramlarını açıklar.",
-    "İktidarın kaynağı ve meşruiyeti konusundaki görüşleri karşılaştırır.",
-    "İdeal devlet görüşlerini filozofları ve eserleriyle eşleştirir.",
-    "Hak, adalet ve özgürlük arasındaki ilişkiyi güncel örneklerle yorumlar."
-  ],
-  sections: [
-    {
-      h: "Temel kavramlar",
-      body: "Siyaset felsefesi, toplumun nasıl yönetilmesi gerektiğini ve yönetimin hangi gerekçeyle haklı olduğunu sorgular.\n\n- **Devlet:** Belirli bir toprak parçasında egemenlik gücüne sahip, örgütlenmiş siyasi yapı.\n- **İktidar:** Başkalarının davranışlarını yönlendirebilme ve gerektiğinde zorlayabilme gücü.\n- **Meşruiyet:** İktidarın yönetilenler tarafından haklı ve geçerli kabul edilmesi. Zorla elde tutulan bir iktidar güçlü olabilir ama meşru olmayabilir.\n- **Egemenlik:** Bir ülke üzerindeki en üstün ve bağımsız yönetme yetkisi.\n- **Hak:** Kişiye yasa ya da ahlak tarafından tanınan yetki. **Adalet:** Herkese hakkını vermek. **Özgürlük:** Başkalarının hakkına zarar vermeden kendi iradesiyle davranabilmek.\n\n**Max Weber** meşruiyetin üç kaynağını ayırır: **geleneksel** (soydan gelen otorite), **karizmatik** (liderin olağanüstü kişiliği) ve **yasal-akılcı** (hukuk kuralları ve seçim)."
-    },
-    {
-      h: "İktidarın kaynağı: toplum sözleşmesi",
-      body: "Toplum sözleşmesi kuramına göre devlet, insanların kendi aralarında yaptığı bir anlaşmayla kurulmuştur. Üç filozof aynı kavramdan farklı sonuçlara ulaşır:\n\n- **Hobbes** (Leviathan): Doğa durumunda insan bencildir; bu durum \"herkesin herkese karşı savaşı\"dır ve \"insan insanın kurdudur\". İnsanlar güvenlik için bütün haklarını **mutlak bir egemene** devreder. Hobbes mutlak monarşiyi savunur.\n- **Locke:** Doğa durumunda insanların **yaşam, özgürlük ve mülkiyet** gibi doğal hakları vardır. Devlet bu hakları korumak için kurulur; hakları çiğneyen yönetime karşı halkın **direnme hakkı** vardır. Locke liberalizmin ve sınırlı yönetimin öncüsüdür.\n- **Rousseau** (Toplum Sözleşmesi): \"İnsan özgür doğar, oysa her yerde zincire vurulmuştur.\" Doğa durumunda iyi ve özgür olan insanı özel mülkiyet bozmuştur. Egemenlik halktadır ve devredilemez; yasalar **genel iradenin** ifadesidir. Rousseau doğrudan demokrasiyi savunur."
-    },
-    {
-      h: "İdeal devlet görüşleri",
-      body: "| Filozof | Eser | İdeal düzen |\n| --- | --- | --- |\n| Platon | Devlet | Filozoflar yönetir; adalet, herkesin yeteneğine uygun işi yapmasıdır. |\n| Farabi | El-Medinetü'l-Fazıla (Erdemli Şehir) | Amaç mutluluktur; bilge ve erdemli bir yönetici toplumu yönetir. |\n| Thomas More | Ütopya | Özel mülkiyetin olmadığı, herkesin çalıştığı, dinî hoşgörünün bulunduğu bir ada. |\n| Hobbes | Leviathan | Güvenliği sağlayan mutlak egemen. |\n| Locke | Yönetim Üzerine İki İnceleme | Doğal hakları koruyan sınırlı yönetim. |\n| Rousseau | Toplum Sözleşmesi | Genel iradeye dayalı halk egemenliği. |\n| Marx | Kapital, Komünist Manifesto (Engels ile) | Özel mülkiyetin kalktığı sınıfsız toplum. |"
-    },
-    {
-      h: "Platon, Farabi, More ve Marx'ta ayrıntılar",
-      body: "- **Platon**'un devletinde üç sınıf vardır: yöneticiler (bilgelik), bekçiler ya da askerler (cesaret) ve üreticiler (ölçülülük). Yöneticiler ve bekçiler için özel mülkiyet ve aile yoktur.\n- **Farabi** toplumu bir insan bedenine benzetir; yönetici bedendeki kalp gibidir. Erdemli şehrin karşıtları olarak **cahil, fasık (yoldan çıkmış), değişmiş ve sapkın** şehirleri sayar.\n- **Thomas More**'un Ütopya'sı kendi döneminin İngiltere'sini eleştirmek için kurgulanmıştır; ütopya sözcüğü \"var olmayan yer\" demektir.\n- **Marx**'a göre tarih, sınıf mücadeleleri tarihidir. Devlet, egemen sınıfın diğer sınıfları baskı altında tutma aracıdır; özel mülkiyet kaldırılıp sınıfsız topluma ulaşıldığında devlet de ortadan kalkacaktır.\n- **Machiavelli** (Hükümdar) siyaseti ahlaktan ayırır; hükümdarın devleti korumak için gerektiğinde ahlak dışı yollara başvurabileceğini söyler. **Montesquieu** ise yasama, yürütme ve yargının birbirinden ayrılmasını savunur."
-    },
-    {
-      h: "Hak, adalet ve özgürlük",
-      body: "**Doğal haklar** (yaşam, özgürlük) insan olmaktan doğar ve devletten önce gelir; **pozitif haklar** ise yasalarla tanınır. **Aristoteles** adaleti ikiye ayırır: Toplumsal kazanç ve onurların liyakate göre paylaştırılması **dağıtıcı adalet**, uğranılan haksızlığın giderilmesi ise **düzeltici adalettir**. 20. yüzyılda **John Rawls**, kimsenin toplumdaki yerini bilmediği bir **bilgisizlik peçesi** ardında seçilecek kuralların adil olacağını savunur.\n\n> TYT'de nasıl sorulur? Bir parçada \"doğa durumu\" geçiyorsa toplum sözleşmesi filozoflarını ayırman gerekir: bencil insan ve mutlak egemen Hobbes; doğal haklar ve direnme hakkı Locke; genel irade Rousseau."
-    }
-  ],
-  keyPoints: [
-    "İktidar yönlendirme ve zorlama gücüdür; meşruiyet, iktidarın haklı ve geçerli kabul edilmesidir.",
-    "Weber: geleneksel, karizmatik ve yasal-akılcı meşruiyet.",
-    "Hobbes: insan insanın kurdudur; haklar mutlak egemene devredilir.",
-    "Locke: yaşam, özgürlük ve mülkiyet hakları; sınırlı yönetim ve direnme hakkı.",
-    "Rousseau: genel irade, devredilemez halk egemenliği, doğrudan demokrasi.",
-    "Platon: filozoflar yönetir, üç sınıf; Farabi: erdemli şehir ve mutluluk.",
-    "More: Ütopya'da özel mülkiyet yoktur; Marx: sınıfsız toplum ve devletin ortadan kalkması.",
-    "Aristoteles: dağıtıcı ve düzeltici adalet; Rawls: bilgisizlik peçesi."
-  ],
-  pitfalls: [
-    "Hobbes ile Locke'u karıştırmak: Hobbes mutlak yönetimi, Locke sınırlı yönetimi ve direnme hakkını savunur.",
-    "Rousseau'nun doğa durumunu Hobbes'unki gibi kötü sanmak: Rousseau'ya göre doğal insan iyi ve özgürdür.",
-    "Güçlü olan her iktidarı meşru saymak: meşruiyet zorla değil, kabul görmeyle ilgilidir.",
-    "Marx'ın güçlü bir devleti nihai hedef saydığını düşünmek: ona göre sınıfsız toplumda devlet ortadan kalkacaktır."
-  ],
-  examples: [
-    {
-      q: "\"Devlet olmasaydı insanlar canlarını ve mallarını korumak için sürekli birbirleriyle çatışırdı. Bu yüzden insanlar bütün haklarını tek bir güce devretmeli ve bu güç sorgulanamamalıdır.\" Bu görüş hangi filozofa aittir? Locke'un görüşünden farkı nedir?",
-      a: "1. Doğa durumunun bir çatışma (herkesin herkese karşı savaşı) olduğu ve hakların tamamen devredildiği vurgusu **Hobbes**'a aittir.\n2. Hobbes'un egemeni mutlaktır ve sorgulanamaz.\n3. **Locke**'ta ise devlet doğal hakları (yaşam, özgürlük, mülkiyet) korumakla yükümlüdür; yönetim sınırlıdır. Bu hakları çiğneyen yönetime karşı halkın direnme hakkı vardır."
-    }
-  ],
-  quiz: [
-    {
-      q: "Aşağıdakilerden hangisi meşruiyet kavramını en iyi açıklar?",
-      choices: ["İktidarın askerî gücünün büyüklüğü", "İktidarın yönetilenler tarafından haklı ve geçerli kabul edilmesi", "Devletin sınırlarının başka devletlerce tanınması", "Yöneticinin uzun süre görevde kalması", "Yasaların sayıca çok olması"],
-      answer: 1,
-      why: "Meşruiyet, iktidarın kaynağının ve kullanımının yönetilenler tarafından haklı görülmesidir. Güç ya da görevde kalma süresi tek başına meşruiyet sağlamaz."
-    },
-    {
-      q: "\"İnsan özgür doğar, oysa her yerde zincire vurulmuştur. Gerçek egemenlik halktadır ve başkasına devredilemez; yasalar ancak genel iradenin ifadesi olduğunda meşrudur.\" Bu görüşler aşağıdaki filozoflardan hangisine aittir?",
-      choices: ["Rousseau", "Hobbes", "Machiavelli", "Platon", "Marx"],
-      answer: 0,
-      why: "Özgür doğan insanın zincire vurulduğu sözü, devredilemez halk egemenliği ve genel irade kavramı Rousseau'ya aittir."
-    },
-    {
-      q: "Bir öğrenci kulübü tüzüğünü hazırlıyor. Üyeler kulüpte hangi görevi (başkan, sayman ya da yeni üye) üstleneceklerini bilmeden kuralları oylayacak. Böylece herkes, en dezavantajlı konumda olsa bile kabul edebileceği kuralları seçecek. Bu yöntem hangi düşünürün adalet anlayışına uygundur?",
-      choices: ["Thomas Hobbes", "Karl Marx", "Machiavelli", "John Rawls", "Thomas More"],
-      answer: 3,
-      why: "Kimsenin toplumdaki yerini bilmeden kural seçmesi, John Rawls'un bilgisizlik peçesi düşüncesidir. Rawls'a göre bu koşulda seçilen ilkeler adil olur."
-    },
-    {
-      q: "Aşağıdaki filozof–eser–görüş eşleştirmelerinden hangisi yanlıştır?",
-      choices: ["Platon – Devlet – Filozoflar yönetmelidir.", "Farabi – El-Medinetü'l-Fazıla – Erdemli şehrin amacı mutluluktur.", "Thomas More – Ütopya – Özel mülkiyet yoktur.", "Hobbes – Leviathan – Egemen mutlak güce sahip olmalıdır.", "Locke – Toplum Sözleşmesi – Yasalar genel iradenin ifadesidir."],
-      answer: 4,
-      why: "Toplum Sözleşmesi adlı eser ve genel irade kavramı Rousseau'ya aittir. Locke doğal hakları koruyan sınırlı yönetimi savunur."
-    },
-    {
-      q: "Bir öğretmen sınıfa şu soruyu yöneltiyor: \"Bir ülkede ordunun desteğiyle yönetime gelen bir lider, halkın büyük bölümü kabul etmediği hâlde ülkeyi yıllarca yönetiyor. Bu liderin elinde ne var, ne eksik?\" Öğretmenin sorusuna verilecek en uygun cevap aşağıdakilerden hangisidir?",
-      choices: ["Hem iktidarı hem meşruiyeti vardır.", "Ne iktidarı ne meşruiyeti vardır.", "İktidarı vardır ama meşruiyeti eksiktir.", "Meşruiyeti vardır ama iktidarı eksiktir.", "Egemenliği yoktur ama meşruiyeti vardır."],
-      answer: 2,
-      why: "Lider, davranışları yönlendirme ve zorlama gücüne, yani iktidara sahiptir. Ancak yönetilenler tarafından haklı kabul edilmediği için meşruiyeti eksiktir."
-    }
-  ],
-  video: [
-    {
-      type: "intro",
-      title: "Siyaset Felsefesi",
-      subtitle: "Kim yönetmeli, neden itaat ederiz?",
-      say: "Merhaba! Bu derste devlet, iktidar ve meşruiyet kavramlarını, toplum sözleşmesi kuramını ve Platon'dan Marx'a ideal düzen görüşlerini öğreneceğiz. TYT'de en çok filozofların birbirine karıştırılması üzerinden soru gelir; o yüzden karşılaştırmalı çalışacağız."
-    },
-    {
-      type: "bullets",
-      title: "Temel kavramlar",
-      items: ["İktidar: yönlendirme ve zorlama gücü", "Meşruiyet: haklı kabul edilme", "Egemenlik: en üstün yönetme yetkisi", "Weber: geleneksel, karizmatik, yasal"],
-      say: "İktidar, başkalarının davranışlarını yönlendirme gücüdür. Meşruiyet ise bu gücün yönetilenler tarafından haklı kabul edilmesidir; zorla elde tutulan bir iktidar güçlü ama meşruiyetten yoksun olabilir. Max Weber meşruiyetin geleneğe, liderin kişiliğine ya da hukuk kurallarına dayanabileceğini söyler."
-    },
-    {
-      type: "compare",
-      title: "Hobbes ve Locke",
-      left: { label: "Hobbes", items: ["İnsan insanın kurdudur", "Bütün haklar devredilir", "Mutlak egemen"] },
-      right: { label: "Locke", items: ["Yaşam, özgürlük, mülkiyet", "Devlet hakları korur", "Direnme hakkı"] },
-      say: "Hobbes'a göre doğa durumu herkesin herkese karşı savaşıdır; insanlar güvenlik için bütün haklarını mutlak bir egemene devreder. Locke'a göre ise insanların doğal hakları vardır ve devlet bu hakları korumak için kurulur. Haklarını çiğneyen yönetime karşı halkın direnme hakkı vardır."
-    },
-    {
-      type: "bullets",
-      title: "Rousseau",
-      items: ["İnsan özgür doğar, her yerde zincirdedir", "Özel mülkiyet eşitsizliği doğurdu", "Egemenlik halktadır, devredilemez", "Genel irade ve doğrudan demokrasi"],
-      say: "Rousseau'ya göre doğa durumundaki insan iyi ve özgürdür; onu bozan özel mülkiyettir. Egemenlik halka aittir ve başkasına devredilemez. Yasalar ancak genel iradenin ifadesi olduğunda meşrudur."
-    },
-    {
-      type: "timeline",
-      title: "İdeal düzen arayışı",
-      items: [
-        { t: "İlk Çağ", d: "Platon, Devlet: filozoflar yönetir" },
-        { t: "10. yüzyıl", d: "Farabi, Erdemli Şehir: amaç mutluluk" },
-        { t: "1516", d: "Thomas More, Ütopya: özel mülkiyet yok" },
-        { t: "19. yüzyıl", d: "Marx: sınıfsız toplum" }
+  "quiz": [
+    {
+      "q": "Sosyal medyada \"Şehrin ana köprüsü çöktü, trafik tamamen kapandı!\" mesajı hızla yayılıyor. Bir muhabir köprüye gidip canlı yayın yapıyor; kamera, köprünün sağlam olduğunu ve araçların normal biçimde geçtiğini gösteriyor. Muhabir, mesajın yanlış olduğunu gösterirken hangi doğruluk ölçütünü kullanmıştır?",
+      "choices": [
+        "Tutarlılık",
+        "Tümel uzlaşım",
+        "Apaçıklık",
+        "Uygunluk",
+        "Yarar"
       ],
-      say: "Platon devleti filozofların yönetmesi gerektiğini savunur. Farabi erdemli şehirde amacın mutluluk olduğunu ve yöneticinin bilge olması gerektiğini söyler. Thomas More özel mülkiyetin olmadığı bir ada hayal eder; Marx ise sınıfların ve sonunda devletin ortadan kalktığı bir toplumu hedefler."
+      "answer": 3,
+      "why": "Muhabir iddiayı doğrudan gerçeklikle, yani köprünün kendisiyle karşılaştırıyor. Bilginin nesnesine uyup uymadığına bakmak uygunluk ölçütüdür. Önermeler arası çelişkiye (tutarlılık) ya da uzman uzlaşısına bakılmıyor."
     },
     {
-      type: "example",
-      title: "Meşruiyet sorusu",
-      q: "Ordunun desteğiyle yönetime gelen lider, halk kabul etmediği hâlde yönetiyor. Neyi var, neyi eksik?",
-      a: "İktidarı var, meşruiyeti eksik",
-      say: "Liderin davranışları yönlendirme ve zorlama gücü olduğu için iktidarı vardır. Ama yönetilenler onu haklı kabul etmiyorsa meşruiyeti eksiktir. Unutma, güçlü olmak ile haklı kabul edilmek aynı şey değildir; güç ile meşruiyeti birbirine karıştırma."
-    },
-    {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["İktidar güç, meşruiyet kabul", "Hobbes mutlak egemen, Locke doğal haklar", "Rousseau: genel irade", "Platon filozoflar, Farabi erdemli şehir", "More ütopya, Marx sınıfsız toplum"],
-      say: "Özetleyelim: İktidar güçtür, meşruiyet ise bu gücün haklı kabul edilmesidir. Hobbes mutlak egemeni, Locke doğal hakları, Rousseau genel iradeyi savunur. Platon, Farabi, More ve Marx ise ideal bir toplum düzeni tasarlar."
-    }
-  ]
-});
-
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u8",
-  order: 107,
-  title: "Din Felsefesi",
-  grade: 10,
-  maarif: "Felsefe 10. sınıf, 8. ünite: Din Felsefesi"
-});
-
-TYT.topic({
-  unit: "fel-u8",
-  id: "fel-din-felsefesi",
-  title: "Din Felsefesi",
-  minutes: 40,
-  level: 2,
-  freq: 2,
-  summary: "Din felsefesinin konusunu, Tanrı'nın varlığına ilişkin ontolojik, kozmolojik, teleolojik ve ahlak kanıtlarını; teizm, deizm, panteizm, ateizm ve agnostisizmi öğreneceksin.",
-  goals: [
-    "Din felsefesini teolojiden (ilahiyattan) ayırt eder.",
-    "Tanrı'nın varlığına ilişkin kanıtları dayandıkları akıl yürütmeyle açıklar.",
-    "Tanrı–evren ilişkisine dair görüşleri temsilcileriyle karşılaştırır.",
-    "Bir metinde savunulan din felsefesi görüşünü tespit eder."
-  ],
-  sections: [
-    {
-      h: "Din felsefesi neyi inceler?",
-      body: "Din felsefesi, dinin temel iddialarını **akıl yoluyla, felsefi yöntemle** inceler. Belirli bir dinin savunuculuğunu yapmaz; inananın da inanmayanın da argümanlarını tartışır. **Teoloji (ilahiyat)** ise belirli bir dinin inançlarını o dinin kaynaklarına dayanarak açıklar ve temellendirir.\n\nTemel sorular:\n\n- Tanrı var mıdır? Varsa nitelikleri nelerdir?\n- Tanrı ile evren arasındaki ilişki nasıldır?\n- Evrende kötülük varsa, her şeye gücü yeten ve iyi bir Tanrı ile bu nasıl bağdaşır? (**kötülük problemi**)\n- Ruh ölümsüz müdür? Akıl ile vahiy çatışır mı?"
-    },
-    {
-      h: "Tanrı'nın varlığına ilişkin kanıtlar",
-      body: "| Kanıt | Dayanak | Temsilciler |\n| --- | --- | --- |\n| Ontolojik | Tanrı kavramının kendisi | Anselmus, Descartes |\n| Kozmolojik | Evrenin bir ilk nedeni olmalı | Aristoteles, Farabi, İbn Sina, Thomas Aquinas |\n| Teleolojik (düzen) | Evrendeki düzen ve amaçlılık | Thomas Aquinas, İbn Rüşd, William Paley |\n| Ahlak | Ahlak yasası ve en yüksek iyi | Kant |\n\n- **Ontolojik kanıt:** Anselmus'a göre Tanrı \"kendisinden daha büyüğü düşünülemeyen varlıktır\". Böyle bir varlık yalnızca zihinde olsaydı, ondan daha büyüğü (hem zihinde hem gerçekte olanı) düşünülebilirdi; o hâlde Tanrı gerçekte de vardır. Deneye değil, **yalnızca akla** dayanır.\n- **Kozmolojik kanıt:** Her şeyin bir nedeni vardır ve nedenler zinciri sonsuza dek gidemez; o hâlde bir **ilk neden** vardır. Aristoteles bunu \"hareket etmeyen ilk hareket ettirici\" olarak açıklar. İbn Sina'ya göre varlığı başkasına bağlı **mümkün varlıklar**, varlığı kendinden olan bir **zorunlu varlığa** dayanmalıdır.\n- **Teleolojik kanıt:** Bir saati gören, onun bir saatçi tarafından yapıldığını anlar (Paley). Evrendeki düzen de akıllı bir düzenleyiciyi gösterir.\n- **Ahlak kanıtı:** Kant'a göre Tanrı'nın varlığı kuramsal akılla kanıtlanamaz. Ancak ahlak yasasının anlam kazanması ve erdem ile mutluluğun birleşmesi için Tanrı'nın varlığı **pratik aklın bir koyutu** olarak kabul edilmelidir."
-    },
-    {
-      h: "Tanrı–evren ilişkisi: temel görüşler",
-      body: "- **Teizm:** Tanrı vardır ve tektir; evreni yaratmış ve yönetmeye devam eder. Peygamber gönderir; vahiy ve mucize vardır. İslam, Hristiyanlık ve Yahudilik teisttir; Farabi, İbn Sina, Gazali, Anselmus, Aquinas ve Descartes bu görüştedir.\n- **Deizm:** Tanrı evreni yaratmıştır ama yarattıktan sonra evrene **müdahale etmez**; evren kendi yasalarıyla işler. Vahiy, peygamberlik ve mucize kabul edilmez; din akla dayanmalıdır. Voltaire ve Rousseau deisttir.\n- **Panteizm:** Tanrı ile evren **aynıdır**; Tanrı evrenin dışında değil, her şeyin içindedir. **Spinoza**'nın \"Tanrı ya da Doğa\" ifadesi bunu özetler. Giordano Bruno da panteisttir.\n- **Ateizm:** Tanrı yoktur. Feuerbach'a göre Tanrı, insanın kendi özelliklerini dışarıya yansıtmasıdır; Nietzsche \"Tanrı öldü.\" der. Sartre da ateist bir varoluşçudur.\n- **Agnostisizm (bilinemezcilik):** Tanrı'nın var olup olmadığı **bilinemez**; insan aklı bu konuda kesin bir yargıya varamaz. Terimi Thomas Huxley ortaya koymuştur. Protagoras'ın \"Tanrılar hakkında, var olup olmadıklarını bilemem.\" sözü de bu tutuma örnektir."
-    },
-    {
-      h: "Bağlam ve TYT ipuçları",
-      body: "Bir bilim kurgu dizisinde evreni yaratan bir zekânın, kurduğu sisteme hiçbir zaman karışmadığı, onu kurulmuş bir saat gibi kendi hâline bıraktığı anlatılıyor. Bu kurgu **deizme** uygundur. Aynı dizide \"Evrenin kendisi kutsaldır, Tanrı her şeydedir.\" diyen bir karakter **panteizmi**, \"Bu sorunun cevabını hiçbir zaman bilemeyiz.\" diyen bir karakter ise **agnostisizmi** temsil eder.\n\n> İpucu: Teizm ile deizmi ayırmanın anahtarı \"müdahale\"dir. Deizm ile panteizmi ayırmanın anahtarı ise Tanrı'nın evrenden ayrı olup olmadığıdır. Ateizm \"yoktur\", agnostisizm \"bilinemez\" der; bu ikisi sıkça karıştırılır."
-    }
-  ],
-  keyPoints: [
-    "Din felsefesi dinî iddiaları akıl yoluyla, tarafsız biçimde inceler; teoloji belirli bir dinin içinden konuşur.",
-    "Ontolojik kanıt Tanrı kavramından hareket eder (Anselmus, Descartes).",
-    "Kozmolojik kanıt ilk nedene dayanır: ilk hareket ettirici (Aristoteles), zorunlu varlık (İbn Sina), Aquinas.",
-    "Teleolojik kanıt evrendeki düzen ve amaçlılığa dayanır (Aquinas, İbn Rüşd, Paley'in saat benzetmesi).",
-    "Ahlak kanıtı: Kant'a göre Tanrı, pratik aklın bir koyutudur.",
-    "Teizm: Tanrı yaratır ve müdahale eder; deizm: yaratır ama müdahale etmez (Voltaire, Rousseau).",
-    "Panteizm: Tanrı ile evren birdir (Spinoza, Bruno).",
-    "Ateizm: Tanrı yoktur (Feuerbach, Nietzsche); agnostisizm: bilinemez (Huxley, Protagoras)."
-  ],
-  pitfalls: [
-    "Deizmi ateizm sanmak: deist Tanrı'nın varlığını kabul eder; yalnızca vahyi ve müdahaleyi reddeder.",
-    "Agnostisizmi ateizmle karıştırmak: agnostik \"yoktur\" demez, \"bilinemez\" der.",
-    "Kant'ı Tanrı'nın varlığını kuramsal akılla kanıtlayan biri sanmak: ona göre Tanrı ahlakın gerektirdiği bir koyuttur.",
-    "Teleolojik kanıtı kozmolojik kanıtla karıştırmak: biri düzene ve amaca, diğeri ilk nedene dayanır."
-  ],
-  examples: [
-    {
-      q: "\"Ormanda bir saat bulan biri, onun çarklarının bir amaca göre uyumla yerleştirildiğini görür ve bu saatin bir saatçi tarafından yapıldığı sonucuna varır. Evrendeki gezegenlerin düzeni ve canlıların yapısı bir saatten çok daha karmaşıktır.\" Bu düşünce Tanrı'nın varlığına ilişkin hangi kanıta örnektir?",
-      a: "1. Düşünce evrendeki **düzen, uyum ve amaçlılıktan** yola çıkıyor.\n2. Bu düzenin akıllı bir düzenleyiciyi gerektirdiği sonucuna varıyor.\n\nDüzen ve amaçtan hareket eden kanıt **teleolojik kanıttır**. Saat ile saatçi benzetmesi William Paley'e aittir. Akıl yürütme biçimi bakımından da bir **analojidir**: Saatin bir yapıcısı olduğu gibi evrenin de bir yapıcısı olmalıdır."
-    }
-  ],
-  quiz: [
-    {
-      q: "\"Tanrı evreni yaratmış ve ona kusursuz yasalar koymuştur. Ancak yaratılıştan sonra evrenin işleyişine karışmaz; peygamber göndermez, mucize yaratmaz. İnsan, doğru dini aklıyla bulabilir.\" Bu görüş aşağıdakilerden hangisidir?",
-      choices: ["Teizm", "Panteizm", "Ateizm", "Agnostisizm", "Deizm"],
-      answer: 4,
-      why: "Tanrı'nın varlığını ve yaratıcılığını kabul edip evrene müdahalesini, vahyi ve mucizeyi reddeden görüş deizmdir."
-    },
-    {
-      q: "Aşağıdakilerden hangisi kozmolojik kanıtın temel düşüncesidir?",
-      choices: ["Kendisinden daha büyüğü düşünülemeyen varlık gerçekte de vardır.", "Ahlak yasası Tanrı'nın varlığını gerektirir.", "Evrendeki düzen akıllı bir düzenleyiciyi gösterir.", "Nedenler zinciri sonsuza gidemeyeceğine göre bir ilk neden vardır.", "Tanrı'nın var olup olmadığı akılla bilinemez."],
-      answer: 3,
-      why: "Kozmolojik kanıt, evrendeki neden sonuç zincirinden yola çıkarak bir ilk nedene ulaşır. Daha büyüğü düşünülemeyen varlık ontolojik kanıtın, ahlak yasası ahlak kanıtının, evrendeki düzen teleolojik kanıtın düşüncesidir; bilinemezlik ise agnostik bir tutumdur."
-    },
-    {
-      q: "Bir öğrenci felsefe dersinde şöyle diyor: \"Tanrı'nın var olduğunu kanıtlamaya çalışan argümanlar da var olmadığını kanıtlamaya çalışan argümanlar da bana yetersiz görünüyor. İnsan aklının bu soruya kesin bir cevap vermesi mümkün değil; bu yüzden ne 'vardır' ne de 'yoktur' diyebilirim.\" Öğrencinin tutumu aşağıdakilerden hangisine uygundur?",
-      choices: ["Ateizm", "Agnostisizm", "Deizm", "Panteizm", "Teizm"],
-      answer: 1,
-      why: "Öğrenci Tanrı'nın varlığı konusunda kesin bilginin mümkün olmadığını söylüyor ve yargıdan kaçınıyor. Bu, bilinemezcilik yani agnostisizmdir. Ateizm ise Tanrı'nın olmadığını savunur."
-    },
-    {
-      q: "Aşağıdaki filozof–görüş eşleştirmelerinden hangisi yanlıştır?",
-      choices: ["Spinoza – Tanrı ile doğa aynıdır.", "Anselmus – Tanrı, kendisinden daha büyüğü düşünülemeyen varlıktır.", "Voltaire – Tanrı evrene sürekli müdahale eder ve vahiy gönderir.", "Feuerbach – Tanrı, insanın kendi özünü dışarıya yansıtmasıdır.", "İbn Sina – Mümkün varlıklar, zorunlu bir varlığa dayanır."],
-      answer: 2,
-      why: "Voltaire deisttir; Tanrı'nın evreni yarattığını ama ona müdahale etmediğini savunur. Evrene sürekli müdahale ve vahiy teizmin görüşüdür."
-    },
-    {
-      q: "Bir şair dizelerinde şöyle diyor: \"Dağda, denizde, yaprakta, damlada; baktığım her yerde O'nu görüyorum. O, evrenin dışında bir yaratıcı değil, evrenin ta kendisidir.\" Bu dizelerde dile getirilen düşünce aşağıdaki görüşlerden hangisine yakındır?",
-      choices: ["Panteizm", "Deizm", "Agnostisizm", "Ateizm", "Teizm"],
-      answer: 0,
-      why: "Tanrı'yı evrenin dışında değil, evrenle özdeş gören görüş panteizmdir (Spinoza: Tanrı ya da Doğa). Teizm ise Tanrı'yı evreni yaratan ama ondan ayrı ve aşkın bir varlık olarak görür."
-    }
-  ],
-  video: [
-    {
-      type: "intro",
-      title: "Din Felsefesi",
-      subtitle: "Tanrı, evren ve akıl",
-      say: "Merhaba! Bu derste din felsefesinin neyi incelediğini, Tanrı'nın varlığı için öne sürülen dört kanıtı ve Tanrı ile evren arasındaki ilişkiye dair beş temel görüşü öğreneceğiz. TYT'de en çok bu görüşlerin birbirinden ayrılması sorulur."
-    },
-    {
-      type: "compare",
-      title: "Din felsefesi ve teoloji",
-      left: { label: "Din felsefesi", items: ["Akıl ve felsefi yöntem", "Belirli bir dine bağlı değil", "Farklı argümanları tartışır"] },
-      right: { label: "Teoloji", items: ["Belirli bir dinin içinden", "Kutsal kaynaklara dayanır", "İnancı açıklar ve savunur"] },
-      say: "Din felsefesi dinin iddialarını akıl yoluyla, tarafsız biçimde inceler. Teoloji, yani ilahiyat ise belirli bir dinin inançlarını o dinin kaynaklarına dayanarak açıklar ve savunur. Kötülük problemi ve ruhun ölümsüzlüğü de din felsefesinin konuları arasındadır."
-    },
-    {
-      type: "bullets",
-      title: "Dört kanıt",
-      items: ["Ontolojik: Tanrı kavramının kendisi", "Kozmolojik: ilk neden", "Teleolojik: evrendeki düzen", "Ahlak: Kant'ın koyutu"],
-      say: "Ontolojik kanıt, Anselmus'un kendisinden daha büyüğü düşünülemeyen varlık kavramından yola çıkar. Kozmolojik kanıt, nedenler zincirinin bir ilk nedende son bulması gerektiğini söyler. Teleolojik kanıt evrendeki düzenden bir düzenleyiciye ulaşır; Kant ise Tanrı'yı ahlakın gerektirdiği bir koyut olarak kabul eder."
-    },
-    {
-      type: "compare",
-      title: "Teizm ve deizm",
-      left: { label: "Teizm", items: ["Tanrı yaratır ve yönetir", "Vahiy, peygamber, mucize", "Farabi, İbn Sina, Gazali"] },
-      right: { label: "Deizm", items: ["Tanrı yaratır ama karışmaz", "Vahiy ve mucize yok", "Voltaire, Rousseau"] },
-      say: "Teizme göre Tanrı evreni yaratmış ve yönetmeye devam eder; peygamber ve vahiy gönderir. Deizm de Tanrı'nın yarattığını kabul eder ama yaratılıştan sonra evrene karışmadığını söyler. Aradaki farkın anahtar kelimesi müdahaledir."
-    },
-    {
-      type: "bullets",
-      title: "Diğer üç görüş",
-      items: ["Panteizm: Tanrı ile evren birdir", "Spinoza: Tanrı ya da Doğa", "Ateizm: Tanrı yoktur", "Agnostisizm: bilinemez"],
-      say: "Panteizme göre Tanrı ile evren aynıdır; Spinoza bunu Tanrı ya da Doğa diye ifade eder. Ateizm Tanrı'nın olmadığını savunur; Feuerbach ve Nietzsche bu görüştedir. Agnostisizm ise Tanrı'nın var olup olmadığının bilinemeyeceğini söyler."
-    },
-    {
-      type: "example",
-      title: "Şairin dizeleri",
-      q: "\"O, evrenin dışında bir yaratıcı değil, evrenin ta kendisidir.\" Hangi görüş?",
-      a: "Tanrı ile evren özdeş → panteizm",
-      say: "Dizelerde Tanrı'nın evrenden ayrı olmadığı, evrenin kendisi olduğu söyleniyor. Tanrı ile evreni özdeş gören görüş panteizmdir. Teizmde ise Tanrı evreni yaratır ama ondan ayrıdır."
-    },
-    {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["Ontolojik, kozmolojik, teleolojik, ahlak", "Teizm müdahale eder, deizm etmez", "Panteizm: Tanrı ile evren bir", "Ateizm yoktur, agnostisizm bilinemez der"],
-      say: "Özetleyelim: Tanrı'nın varlığı için kavramdan, ilk nedenden, düzenden ve ahlaktan yola çıkan dört kanıt vardır. Teizm Tanrı'nın evrene müdahalesini kabul eder, deizm etmez, panteizm ise Tanrı ile evreni bir sayar. Ateizm yoktur, agnostisizm bilinemez der."
-    }
-  ]
-});
-
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u9",
-  order: 108,
-  title: "Bilim Felsefesi",
-  grade: 10,
-  maarif: "Felsefe 10. sınıf, 9. ünite: Bilim Felsefesi"
-});
-
-TYT.topic({
-  unit: "fel-u9",
-  id: "fel-bilim-felsefesi",
-  title: "Bilim Felsefesi",
-  minutes: 45,
-  level: 3,
-  freq: 2,
-  summary: "Bilimin doğasını ve bilimsel yöntemi; mantıkçı pozitivistlerin doğrulamacılığını, Popper'ın yanlışlanabilirlik ölçütünü ve Kuhn'un paradigma ile bilimsel devrim kavramlarını öğreneceksin.",
-  goals: [
-    "Bilim ile bilim felsefesinin konularını ayırt eder.",
-    "Bilimsel yöntemin aşamalarını ve bilimsel bilginin özelliklerini açıklar.",
-    "Doğrulamacılık, yanlışlanabilirlik ve paradigma görüşlerini karşılaştırır.",
-    "Bilimsel gelişmelerin etik boyutunu güncel örneklerle tartışır."
-  ],
-  sections: [
-    {
-      h: "Bilim ve bilim felsefesi",
-      body: "**Bilim**, olguları deney ve gözleme dayanarak, sistemli bir yöntemle inceleyen ve genel yasalara ulaşmaya çalışan etkinliktir. **Bilim felsefesi** ise bilimin kendisini konu edinir: Bilimi bilim yapan nedir? Bilimsel bilgi kesin midir? Bilim nasıl ilerler?\n\nBilimsel bilginin özellikleri:\n\n- **Olgusaldır** ve deney ile gözlemle **sınanabilir**.\n- **Nesnel** ve **genel geçerdir**; kişiden kişiye değişmez.\n- **Birikimlidir** ve kendini **düzeltebilir**; yeni verilerle değişebilir.\n- **Öndeyide bulunur:** Yasalardan hareketle gelecekteki olayları tahmin eder (bir tutulmanın tarihini hesaplamak gibi).\n\nBilime iki açıdan bakılır: **Mantıkçı pozitivistler** bilimi bir **ürün**, yani doğrulanmış önermeler bütünü olarak görür. **Kuhn** ise bilimi, bilim insanları topluluğunun tarihsel ve toplumsal bir **etkinliği** olarak ele alır."
-    },
-    {
-      h: "Bilimsel yöntem ve tümevarım sorunu",
-      body: "Bilimsel yöntemin aşamaları genellikle şöyle sıralanır:\n\n1. Problemin belirlenmesi ve gözlem\n2. **Hipotez** (denence) kurma\n3. Deney ve veri toplama\n4. Sonuçların değerlendirilmesi; sınamalardan geçen açıklamanın **teori** ya da **yasa** hâline gelmesi\n\nBilim büyük ölçüde **tümevarıma** dayanır: Tek tek gözlemlerden genel yasalara ulaşır. Ancak **Hume**'un gösterdiği gibi geçmişte gözlenenler geleceği garanti etmez. Binlerce beyaz kuğu görmek \"Bütün kuğular beyazdır.\" önermesini kesinleştirmez; tek bir siyah kuğu onu çürütür. Bilim felsefesindeki büyük tartışmalar bu sorundan doğar."
-    },
-    {
-      h: "Doğrulamacılık: mantıkçı pozitivizm",
-      body: "1920'lerde **Viyana Çevresi** (Moritz Schlick, Rudolf Carnap) **mantıkçı pozitivizmi** geliştirdi. Bu görüşe göre bir önerme ancak iki durumda anlamlıdır:\n\n- **Analitik** önermeler: Doğrulukları tanımdan gelir (\"Bütün bekârlar evli değildir.\", matematik ve mantık önermeleri).\n- **Deneyle doğrulanabilir** önermeler: \"Deniz seviyesinde saf su 100 °C'de kaynar.\"\n\nDeneyle doğrulanamayan metafizik önermeler (\"Ruh ölümsüzdür.\", \"Mutlak varlık vardır.\") yanlış değil, **anlamsızdır**. Bilimin görevi önermeleri gözlemle doğrulamaktır; buna **doğrulamacılık** denir."
-    },
-    {
-      h: "Yanlışlanabilirlik: Karl Popper",
-      body: "**Popper**, tümevarım sorunu yüzünden hiçbir genel bilimsel önermenin kesin olarak doğrulanamayacağını söyler. Ona göre bir kuramı bilimsel yapan, **yanlışlanabilir** olmasıdır; yani kuram, onu çürütebilecek gözlemin ne olacağını açıkça ortaya koymalıdır.\n\n- \"Yarın bu bölgede ya yağmur yağacak ya da yağmayacak.\" önermesi hiçbir durumda yanlışlanamaz; bu yüzden dünya hakkında bilgi vermez.\n- Popper, astrolojiyi ve her durumu açıklayabildiğini öne süren kuramları bu gerekçeyle bilim dışı sayar.\n- Bilim **deneme ve yanılma** yoluyla ilerler: Cesur varsayımlar kurulur ve yanlışlanmaya çalışılır. Sınamalardan geçen kuram kesin doğru değil, **şimdilik çürütülmemiş** kabul edilir.\n\nPopper'ın bu yaklaşımına **eleştirel akılcılık** denir."
-    },
-    {
-      h: "Paradigma ve bilimsel devrimler: Thomas Kuhn",
-      body: "**Kuhn**, Bilimsel Devrimlerin Yapısı (1962) adlı eserinde bilimin düz bir çizgide birikerek ilerlemediğini, **devrimlerle** değiştiğini savunur.\n\n- **Paradigma:** Bir bilim topluluğunun belirli bir dönemde paylaştığı kuramlar, yöntemler, sorular ve değerler bütünü.\n- **Normal bilim:** Bilim insanları paradigmanın içinde, bulmaca çözer gibi çalışır.\n- Paradigmanın açıklayamadığı **anomaliler** biriktikçe **bunalım** doğar.\n- **Bilimsel devrim:** Eski paradigma yerini yenisine bırakır. Yer merkezli (Ptolemaios) evren modelinden güneş merkezli (Kopernik) modele geçiş buna örnektir.\n\nKuhn'a göre farklı paradigmalar ortak bir ölçütle karşılaştırılamaz; buna **eşölçülemezlik** denir.\n\n> TYT'de nasıl sorulur? \"Yanlışlanabilir, çürütme\" Popper'ı; \"paradigma, normal bilim, devrim\" Kuhn'u; \"doğrulanamayan önerme anlamsızdır\" Viyana Çevresi'ni çağrıştırır."
-    },
-    {
-      h: "Bilim ve değerler",
-      body: "Bilimsel bilgi değerlerden bağımsız mıdır? Atom enerjisi hem elektrik üretiminde hem de silahlarda kullanıldı; gen düzenleme teknikleri hastalıkları tedavi edebilir ama insan genetiğine müdahale tartışmalarını da beraberinde getirir. Bu yüzden bilim felsefesi bilimin **etik sorumluluğunu** da tartışır: Bilim insanı yalnızca \"Yapabilir miyiz?\" diye değil, \"Yapmalı mıyız?\" diye de sormalıdır."
-    }
-  ],
-  keyPoints: [
-    "Bilim olguları inceler; bilim felsefesi bilimin yöntemini, değerini ve ilerleyişini inceler.",
-    "Bilimsel bilgi olgusal, sınanabilir, nesnel, birikimli, düzeltilebilir ve öndeyide bulunabilen bilgidir.",
-    "Tümevarım sorunu: Gözlem sayısı ne kadar çok olursa olsun genel önerme kesinleşmez.",
-    "Viyana Çevresi: Analitik olmayan ve deneyle doğrulanamayan önermeler anlamsızdır.",
-    "Popper: Bilimsellik ölçütü yanlışlanabilirliktir; bilim deneme ve yanılmayla ilerler.",
-    "Kuhn: paradigma, normal bilim, anomali, bunalım, bilimsel devrim.",
-    "Kuhn'a göre bilim düz bir çizgide birikerek değil, paradigma değişimleriyle ilerler.",
-    "Bilim etik sorumluluk taşır: \"Yapabilir miyiz?\" sorusu \"Yapmalı mıyız?\" sorusundan ayrılamaz."
-  ],
-  pitfalls: [
-    "Yanlışlanabilir olmayı yanlış olmakla karıştırmak: yanlışlanabilir kuram bilimseldir; gerçekten yanlışlanırsa terk edilir.",
-    "Popper ile Viyana Çevresi'ni karıştırmak: biri yanlışlamayı, diğeri doğrulamayı ölçüt alır.",
-    "Kuhn'un bilimin düz bir çizgide biriktiğini savunduğunu düşünmek: ona göre bilim devrimlerle değişir.",
-    "Metafizik önermelerin mantıkçı pozitivistlere göre yanlış olduğunu sanmak: bu önermeler yanlış değil, anlamsızdır."
-  ],
-  examples: [
-    {
-      q: "Bir araştırmacı, \"Bu ilaç doğru dozda kullanıldığında bütün hastalarda ateşi 24 saat içinde düşürür.\" iddiasını ortaya atıyor. Popper'a göre bu iddia bilimsel midir? Nasıl sınanmalıdır?",
-      a: "1. İddia, onu çürütebilecek gözlemi açıkça belirtiyor: Doğru dozda ilaç alan ama 24 saat içinde ateşi düşmeyen tek bir hasta.\n2. Yani iddia **yanlışlanabilir**; Popper'a göre bu, onu **bilimsel** yapar.\n3. Sınama, iddiayı doğrulamaya değil **çürütmeye** yönelik olmalıdır: Farklı yaş ve koşullardaki hastalarda karşı örnek aranır.\n\nİddia bütün sınamalardan geçse bile kesin doğru değil, şimdilik çürütülmemiş kabul edilir."
-    },
-    {
-      q: "Yer merkezli evren modelinden güneş merkezli modele geçişi Kuhn'un kavramlarıyla açıklayınız.",
-      a: "- **Paradigma:** Ptolemaios'un yer merkezli modeli yüzyıllarca gökbilimcilerin ortak çerçevesiydi.\n- **Normal bilim:** Gökbilimciler gezegen hareketlerini bu model içinde hesapladı.\n- **Anomali ve bunalım:** Gözlenen hareketleri açıklamak için model giderek karmaşıklaştı.\n- **Bilimsel devrim:** Kopernik'in güneş merkezli modeli yeni paradigma oldu.\n\nBu geçiş bilgilerin üst üste eklenmesiyle değil, bakış açısının köklü biçimde değişmesiyle gerçekleşti."
-    }
-  ],
-  quiz: [
-    {
-      q: "\"Bir kuramın bilimsel olup olmadığını anlamak için onu doğrulayan örnekler aramak yetmez. Asıl sorulması gereken şudur: Hangi gözlem bu kuramı çürütebilir? Hiçbir gözlemle çürütülemeyen bir kuram, her şeyi açıklıyor gibi görünse de bilim dışıdır.\" Bu görüş aşağıdaki düşünürlerden hangisine aittir?",
-      choices: ["Karl Popper", "Thomas Kuhn", "Rudolf Carnap", "Auguste Comte", "Francis Bacon"],
-      answer: 0,
-      why: "Bilimsellik ölçütü olarak yanlışlanabilirliği öne süren ve çürütülemeyen kuramları bilim dışı sayan düşünür Karl Popper'dır."
-    },
-    {
-      q: "Thomas Kuhn'a göre bilimin gelişimiyle ilgili aşağıdaki sıralamalardan hangisi doğrudur?",
-      choices: ["Bilimsel devrim – Normal bilim – Anomali – Bunalım – Paradigma", "Anomali – Paradigma – Bunalım – Normal bilim – Bilimsel devrim", "Paradigma – Normal bilim – Anomali – Bunalım – Bilimsel devrim", "Normal bilim – Bilimsel devrim – Paradigma – Anomali – Bunalım", "Bunalım – Anomali – Paradigma – Bilimsel devrim – Normal bilim"],
-      answer: 2,
-      why: "Bir paradigma altında normal bilim yapılır; paradigmanın açıklayamadığı anomaliler bunalıma yol açar; bunalım bilimsel devrimle ve yeni bir paradigmayla aşılır."
-    },
-    {
-      q: "Bir öğrenci şu iki önermeyi Viyana Çevresi'nin ölçütüne göre değerlendiriyor: (I) \"Demir ısıtıldığında genleşir.\" (II) \"Evrenin ardında, duyularla kavranamayan mutlak bir ruh vardır.\" Bu değerlendirmenin sonucu aşağıdakilerden hangisidir?",
-      choices: ["I de II de anlamsızdır.", "I anlamsız, II anlamlıdır.", "I de II de doğrulanmış bilgidir.", "I yanlış, II doğrudur.", "I anlamlıdır; II ise deneyle doğrulanamadığı için anlamsızdır."],
-      answer: 4,
-      why: "Mantıkçı pozitivistlere göre deneyle doğrulanabilen I. önerme anlamlıdır. II. önerme ne analitiktir ne de deneyle doğrulanabilir; bu yüzden yanlış değil, anlamsızdır."
-    },
-    {
-      q: "Aşağıdakilerden hangisi bilimsel bilginin özelliklerinden biri değildir?",
-      choices: ["Deney ve gözlemle sınanabilir olması", "Nesnel olması", "Yeni verilerle düzeltilebilmesi", "Kesin ve değişmez olması", "Öndeyide bulunabilmesi"],
-      answer: 3,
-      why: "Bilimsel bilgi yeni verilerle değişebilir ve düzeltilebilir; bu yüzden kesin ve değişmez değildir. Diğer seçenekler bilimsel bilginin özellikleridir."
-    },
-    {
-      q: "Bir laboratuvarda, kalıtsal bir hastalığa yol açan geni embriyolarda düzeltebilen bir yöntem geliştirildi. Bir bilim insanı \"Teknik olarak yapabiliyorsak yapmalıyız.\" derken bir felsefeci \"Bu yöntem gelecek kuşakların genetiğini kalıcı olarak değiştirir; önce bunun doğru olup olmadığını tartışmalıyız.\" diyor. Felsefecinin yaklaşımı bilim felsefesinin hangi konusuyla ilgilidir?",
-      choices: ["Bilimsel yöntemin aşamaları", "Bilim ile etik değerler arasındaki ilişki", "Paradigmaların eşölçülemezliği", "Analitik önermelerin anlamı", "Tümevarım sorunu"],
-      answer: 1,
-      why: "Felsefeci, bilimsel bir imkânın uygulanmasının ahlaki açıdan doğru olup olmadığını soruyor. Bu, bilimin etik sorumluluğuyla, yani bilim ile değerler arasındaki ilişkiyle ilgilidir."
-    }
-  ],
-  video: [
-    {
-      type: "intro",
-      title: "Bilim Felsefesi",
-      subtitle: "Bilimi bilim yapan nedir?",
-      say: "Merhaba! Bu derste bilimin kendisini sorgulayacağız: Bilimsel bilgi nasıl üretilir, kesin midir, bilim nasıl ilerler? Viyana Çevresi, Karl Popper ve Thomas Kuhn'un görüşlerini karşılaştırarak TYT'de sık çıkan ayrımları netleştireceğiz."
-    },
-    {
-      type: "bullets",
-      title: "Bilimsel bilginin özellikleri",
-      items: ["Olgusal ve sınanabilir", "Nesnel ve genel geçer", "Birikimli ve düzeltilebilir", "Öndeyide bulunur"],
-      say: "Bilimsel bilgi olgulara dayanır ve deneyle sınanabilir. Nesneldir, kişiden kişiye değişmez. Yeni verilerle düzeltilebilir ve yasalardan hareketle geleceği tahmin edebilir; bu yüzden kesin ve değişmez değildir."
-    },
-    {
-      type: "steps",
-      title: "Bilimsel yöntem",
-      items: ["Problem ve gözlem", "Hipotez kurma", "Deney ve veri toplama", "Değerlendirme: teori ya da yasa"],
-      say: "Bilim insanı önce bir problemi belirler ve gözlem yapar. Sonra bir hipotez kurar ve onu deneyle sınar. Ancak tümevarım sorunu nedeniyle binlerce beyaz kuğu bile bütün kuğuların beyaz olduğunu kesinleştirmez; tek bir siyah kuğu bu genellemeyi çürütür."
-    },
-    {
-      type: "compare",
-      title: "Doğrulama mı, yanlışlama mı?",
-      left: { label: "Viyana Çevresi", items: ["Doğrulanabilen önerme anlamlıdır", "Metafizik anlamsızdır", "Schlick, Carnap"] },
-      right: { label: "Popper", items: ["Ölçüt yanlışlanabilirlik", "Deneme ve yanılma", "Kuram şimdilik çürütülmemiştir"] },
-      say: "Mantıkçı pozitivistlere göre anlamlı bir önerme ya tanım gereği doğrudur ya da deneyle doğrulanabilir; metafizik önermeler anlamsızdır. Popper ise genel önermelerin kesin olarak doğrulanamayacağını söyler. Ona göre bir kuramı bilimsel yapan, yanlışlanabilir olmasıdır."
-    },
-    {
-      type: "steps",
-      title: "Kuhn: bilim nasıl değişir?",
-      items: ["Paradigma", "Normal bilim", "Anomaliler", "Bunalım", "Bilimsel devrim ve yeni paradigma"],
-      say: "Kuhn'a göre bilim insanları bir paradigma içinde normal bilim yapar. Paradigmanın açıklayamadığı anomaliler biriktikçe bunalım doğar. Sonunda bir bilimsel devrimle yeni bir paradigma ortaya çıkar; yer merkezli evrenden güneş merkezli evrene geçiş buna örnektir."
-    },
-    {
-      type: "example",
-      title: "Bilimsel mi?",
-      q: "\"Yarın ya yağmur yağacak ya da yağmayacak.\" Popper'a göre bilimsel mi?",
-      a: "Hiçbir gözlem onu çürütemez → yanlışlanamaz → bilimsel değil",
-      say: "Bu önerme her durumda doğru çıkar, çünkü hiçbir gözlem onu çürütemez. Popper'a göre yanlışlanamayan bir önerme dünya hakkında bilgi vermez. Bu yüzden bilimsel değildir."
-    },
-    {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["Viyana Çevresi: doğrulama", "Popper: yanlışlanabilirlik", "Kuhn: paradigma ve devrim", "Bilim etik sorumluluk taşır"],
-      say: "Özetleyelim: Viyana Çevresi doğrulamayı, Popper ise yanlışlanabilirliği bilimsellik ölçütü yapar. Kuhn'a göre bilim paradigma değişimleriyle, yani devrimlerle ilerler. Unutma, bilim yalnızca yapabilir miyiz diye değil, yapmalı mıyız diye de sormalıdır."
-    }
-  ]
-});
-
-TYT.unit({
-  subject: "felsefe",
-  id: "fel-u10",
-  order: 109,
-  title: "Felsefe Tarihine Genel Bakış",
-  grade: 10,
-  maarif: null
-});
-
-TYT.topic({
-  unit: "fel-u10",
-  id: "fel-felsefe-tarihi",
-  title: "Felsefenin Dönemleri ve Önemli Filozoflar",
-  minutes: 50,
-  level: 2,
-  freq: 2,
-  summary: "İlk Çağ'dan 20. yüzyıla felsefenin dönemlerini, her dönemin temel sorusunu ve TYT'de sıkça eşleştirilen filozofları eserleri ve kavramlarıyla birlikte öğreneceksin.",
-  goals: [
-    "Felsefenin dönemlerini temel sorunlarıyla sıralar.",
-    "Önemli filozofları dönemleri, eserleri ve kavramlarıyla eşleştirir.",
-    "Bir dönemin felsefesini o dönemin toplumsal ve bilimsel koşullarıyla ilişkilendirir.",
-    "Bir paragraftaki görüşün hangi döneme ve filozofa ait olduğunu çıkarır."
-  ],
-  sections: [
-    {
-      h: "İlk Çağ (MÖ 6. yüzyıl – MS 2. yüzyıl)",
-      body: "Felsefe MÖ 6. yüzyılda Batı Anadolu'daki **Miletos**'ta doğdu. İlk filozofların ortak sorusu \"Evrenin ana maddesi (arkhe) nedir?\" idi.\n\n- **Doğa filozofları:** Thales (su; ilk filozof sayılır), Anaksimandros (apeiron, yani sınırsız ve belirsiz olan), Anaksimenes (hava), Herakleitos (ateş ve değişim), Pythagoras (sayı), Parmenides (değişmeyen varlık), Empedokles (dört öge), Demokritos (atom).\n- **Sofistler:** Felsefenin ilgisini doğadan insana çevirdiler. Protagoras: \"İnsan her şeyin ölçüsüdür.\"\n- **Sokrates:** \"Kendini bil.\" Soru sorarak karşısındakine bilgiyi buldurmayı amaçlayan **diyalektik yöntemi** (ironi ve doğurtma) kullandı. Erdemi bilgi, kötülüğü bilgisizlik saydı; hiç yazı bırakmadı.\n- **Platon:** İdealar kuramı, Akademia okulu, Devlet adlı eser.\n- **Aristoteles:** **Mantığın kurucusu** (kıyas); madde ve form, orta yol; Lykeion okulunu kurdu.\n- **Helenistik ve Roma dönemi:** Epikurosçular (ölçülü haz), Stoacılar (doğaya ve akla uygun yaşa; tutkulardan arın; dünya vatandaşlığı), Septikler (Pyrrhon). MS 3. yüzyılda Plotinos'un kurduğu **Yeni Platonculuk** (her şey Bir'den taşma yoluyla çıkar) ise Orta Çağ düşüncesini derinden etkiledi."
-    },
-    {
-      h: "Orta Çağ (MS 2. – 15. yüzyıl): Hristiyan ve İslam felsefesi",
-      body: "Bu dönemin temel sorunu **inanç ile akıl** arasındaki ilişkidir.\n\n- **Hristiyan felsefesi:** en önemli temsilcisi Augustinus olan Kilise Babaları dönemine **patristik**, Anselmus ve Thomas Aquinas'ın temsil ettiği okul felsefesine **skolastik** denir. Anselmus (\"Anlamak için inanıyorum.\"; ontolojik kanıt), Aquinas (akıl ile imanı uzlaştırma; Aristoteles'i Hristiyan düşüncesiyle birleştirme).\n- **İslam felsefesi:** Kindi (ilk İslam filozofu kabul edilir), Farabi (Aristoteles'ten sonra \"İkinci Öğretmen\", yani **Muallim-i Sani**; Erdemli Şehir), İbn Sina (zorunlu ve mümkün varlık; tıpta El-Kanun), Gazali (Filozofların Tutarsızlığı; şüpheden sezgiye), İbn Rüşd (Tutarsızlığın Tutarsızlığı; din ile felsefenin çelişmediğini savundu; Batı'da Aristoteles şerhleriyle tanındı), İbn Haldun (Mukaddime; toplumların yükselişini ve çöküşünü **asabiyet** kavramıyla açıkladı).\n- **Türk düşüncesi:** Yusuf Has Hacib'in **Kutadgu Bilig** (1069-1070) adlı eseri adalet, devlet, akıl ve akıbet kavramlarını dört karakter üzerinden işler."
-    },
-    {
-      h: "15.–17. yüzyıl: Rönesans ve modern felsefenin doğuşu",
-      body: "Rönesans ve bilim devrimiyle düşüncenin merkezine **insan, doğa ve yöntem** yerleşti.\n\n- **Machiavelli** (Hükümdar) siyaseti ahlaktan ayırdı. **Thomas More** (Ütopya), **Campanella** (Güneş Ülkesi) ve **Francis Bacon** (Yeni Atlantis) ideal toplumlar tasarladı.\n- **Bacon:** \"Bilgi güçtür.\" Doğru bilgiye ulaşmayı engelleyen ön yargıları dört **idol** (soy, mağara, çarşı pazar ve tiyatro idolleri) olarak sınıflandırdı; deneye dayalı tümevarım yöntemini savundu.\n- **Descartes:** Modern felsefenin kurucusu sayılır; yöntemsel şüphe ve \"Düşünüyorum, o hâlde varım.\"\n- **Spinoza** (panteizm), **Leibniz** (monadlar), **Hobbes** ve **Locke** bu dönemin diğer önemli düşünürleridir."
-    },
-    {
-      h: "18. ve 19. yüzyıl: Aydınlanma ve sonrası",
-      body: "- **Aydınlanma:** Aklın, bilimin ve özgürlüğün yüceltildiği dönem. **Kant**, Aydınlanmayı insanın kendi aklını başkasının yönlendirmesi olmadan kullanabilmesi olarak tanımladı ve şu çağrıyı yaptı: **\"Aklını kullanma cesaretini göster!\"** Voltaire, Montesquieu, Rousseau ve Hume bu dönemin düşünürleridir.\n- **19. yüzyıl:** Hegel (diyalektik ve mutlak tin), Marx (tarihsel materyalizm), Comte (pozitivizm), Mill (faydacılık), Kierkegaard (varoluşçuluğun öncüsü), Schopenhauer (istenç ve kötümserlik), Nietzsche (\"Tanrı öldü.\", üstinsan, değerlerin yeniden değerlendirilmesi)."
-    },
-    {
-      h: "20. yüzyıl",
-      body: "- **Fenomenoloji:** Husserl. **Varoluşçuluk:** Heidegger, Jaspers, Sartre.\n- **Pragmatizm:** William James, John Dewey. **Sezgicilik:** Bergson.\n- **Analitik felsefe:** Russell ve Wittgenstein, felsefenin temel görevini dilin ve kavramların mantıksal çözümlemesi olarak gördü; Viyana Çevresi mantıkçı pozitivizmi geliştirdi.\n- **Bilim felsefesi:** Popper (yanlışlanabilirlik), Kuhn (paradigma).\n- **Eleştirel teori (Frankfurt Okulu):** Adorno, Horkheimer, Habermas.\n- **Türkiye'de felsefe:** Hilmi Ziya Ülken, Nurettin Topçu ve felsefi antropoloji çalışmalarıyla Takiyettin Mengüşoğlu öne çıkan isimlerdendir.\n\n> TYT'de nasıl sorulur? Bir filozofun sözü verilir ve hangi döneme ait olduğu ya da hangi sorunla ilgilendiği sorulur. Dönemin temel sorusunu hatırla: İlk Çağ'da arkhe ve insan, Orta Çağ'da inanç ve akıl, Rönesans'ta yöntem, Aydınlanma'da akıl ve özgürlük, 20. yüzyılda dil, varoluş ve bilim."
-    }
-  ],
-  keyPoints: [
-    "İlk Çağ'ın temel sorusu arkhedir; felsefe Miletos'ta Thales ile başlar.",
-    "Sofistler ve Sokrates felsefenin ilgisini doğadan insana çevirdi.",
-    "Aristoteles mantığın kurucusudur; Farabi \"İkinci Öğretmen\" (Muallim-i Sani) olarak anılır.",
-    "Orta Çağ'ın temel sorunu inanç ile akıl ilişkisidir: patristik, skolastik ve İslam felsefesi.",
-    "Gazali: Filozofların Tutarsızlığı; İbn Rüşd: Tutarsızlığın Tutarsızlığı.",
-    "Bacon: \"Bilgi güçtür.\" ve dört idol; Descartes modern felsefenin kurucusudur.",
-    "Kant: Aydınlanma, kendi aklını kullanma cesaretidir.",
-    "20. yüzyıl: fenomenoloji, varoluşçuluk, pragmatizm, analitik felsefe, bilim felsefesi."
-  ],
-  pitfalls: [
-    "Gazali ile İbn Rüşd'ün eserlerini karıştırmak: önce Gazali Filozofların Tutarsızlığı'nı yazdı, İbn Rüşd ona Tutarsızlığın Tutarsızlığı ile cevap verdi.",
-    "Sokrates'in görüşlerini kendi kitaplarından öğrendiğimizi sanmak: Sokrates yazı bırakmamıştır; görüşlerini büyük ölçüde Platon'un diyaloglarından biliyoruz.",
-    "Ütopyaları yalnızca More'a bağlamak: Campanella ve Bacon da ideal toplum tasarlamıştır.",
-    "Kierkegaard'ı 20. yüzyıl filozofu sanmak: 19. yüzyılda yaşamıştır ve varoluşçuluğun öncüsüdür."
-  ],
-  examples: [
-    {
-      q: "\"Bilgi güçtür. Ama insan zihni; türün doğasından, kişisel eğilimlerden, dilin yanlış kullanımından ve geleneksel öğretilerden kaynaklanan ön yargılarla doludur. Doğayı anlamak için önce bu ön yargılardan arınmalı, sonra deneye dayalı bir yöntem izlemeliyiz.\" Bu görüş hangi filozofa ve döneme aittir?",
-      a: "1. \"Bilgi güçtür\" sözü ve ön yargıların dört kaynağı (tür, kişi, dil, gelenek), **Francis Bacon**'ın dört idolüdür: soy, mağara, çarşı pazar ve tiyatro idolleri.\n2. Deneye dayalı yöntem vurgusu, bilim devriminin yaşandığı **15.–17. yüzyıl** felsefesine işaret eder.\n\nCevap: Francis Bacon; Rönesans ve modern felsefenin doğuşu dönemi."
-    }
-  ],
-  quiz: [
-    {
-      q: "Aşağıdaki filozof–dönem eşleştirmelerinden hangisi yanlıştır?",
-      choices: ["Thales – İlk Çağ", "Farabi – MS 2. ile 15. yüzyıl arası", "Descartes – 15.–17. yüzyıl", "Kierkegaard – 20. yüzyıl", "Husserl – 20. yüzyıl"],
-      answer: 3,
-      why: "Kierkegaard 19. yüzyılda yaşamış ve varoluşçuluğun öncüsü olmuştur. Varoluşçuluk 20. yüzyılda Heidegger, Jaspers ve Sartre ile gelişmiştir."
-    },
-    {
-      q: "Bir filozof, Atina sokaklarında insanlara \"Cesaret nedir?\", \"Adalet nedir?\" gibi sorular soruyor. Karşısındakinin verdiği cevaplardaki çelişkileri gösteriyor, ardından yeni sorularla onun doğru tanıma kendi başına ulaşmasını sağlıyor. Kendisi için de \"Bildiğim tek şey, hiçbir şey bilmediğimdir.\" diyor. Bu filozof aşağıdakilerden hangisidir?",
-      choices: ["Protagoras", "Sokrates", "Thales", "Epikuros", "Pyrrhon"],
-      answer: 1,
-      why: "Soru sorarak çelişkileri göstermek (ironi) ve karşısındakine bilgiyi buldurmak (doğurtma), Sokrates'in diyalektik yöntemidir. \"Bildiğim tek şey, hiçbir şey bilmediğimdir.\" sözü de ona atfedilir."
-    },
-    {
-      q: "Aşağıdakilerden hangisi Orta Çağ (MS 2. – 15. yüzyıl) felsefesinin temel sorunudur?",
-      choices: ["İnanç ile akıl arasındaki ilişki", "Evrenin ana maddesinin ne olduğu", "Bilimsel kuramların yanlışlanabilirliği", "Dilin mantıksal çözümlemesi", "Bireyin varoluşsal kaygısı"],
-      answer: 0,
-      why: "Hristiyan ve İslam felsefesinin ortak sorunu, dinî inançlar ile akıl arasındaki ilişkidir. Arkhe İlk Çağ'ın; yanlışlanabilirlik ve dilin çözümlemesi ise 20. yüzyılın konularıdır."
-    },
-    {
-      q: "Bir öğrenci felsefe tarihi sunumunda şu bilgileri veriyor: \"Bu düşünür, kendisinden önceki bir düşünürün 'Filozofların Tutarsızlığı' adlı eserine cevap yazmıştır. Ona göre din ile felsefe aynı hakikati farklı yollardan dile getirir, bu yüzden birbiriyle çelişmez. Aristoteles'e yazdığı şerhler Latinceye çevrilmiş ve Avrupa'da büyük etki bırakmıştır.\" Sunumda sözü edilen düşünür aşağıdakilerden hangisidir?",
-      choices: ["Kindi", "Farabi", "İbn Rüşd", "Gazali", "İbn Haldun"],
-      answer: 2,
-      why: "Gazali'nin Filozofların Tutarsızlığı adlı eserine Tutarsızlığın Tutarsızlığı ile cevap veren, din ile felsefenin çelişmediğini savunan ve Aristoteles şerhleriyle Batı'da tanınan düşünür İbn Rüşd'dür."
-    },
-    {
-      q: "Aşağıdaki söz–filozof eşleştirmelerinden hangisi doğrudur?",
-      choices: ["\"Aklını kullanma cesaretini göster!\" – Hume", "\"İnsan her şeyin ölçüsüdür.\" – Sokrates", "\"Bilgi güçtür.\" – Hegel", "\"Tanrı öldü.\" – Augustinus", "\"Düşünüyorum, o hâlde varım.\" – Descartes"],
-      answer: 4,
-      why: "\"Düşünüyorum, o hâlde varım.\" sözü Descartes'a aittir. Aklını kullanma cesareti çağrısı Kant'ın, insanın her şeyin ölçüsü olduğu Protagoras'ın, bilginin güç olduğu Bacon'ın, Tanrı'nın öldüğü ise Nietzsche'nin sözüdür."
-    }
-  ],
-  video: [
-    {
-      type: "intro",
-      title: "Felsefenin Dönemleri",
-      subtitle: "İlk Çağ'dan 20. yüzyıla",
-      say: "Merhaba! Bu derste felsefenin yaklaşık iki buçuk bin yıllık yolculuğunu dönem dönem özetleyeceğiz. Her dönemin temel sorusunu ve TYT'de en sık eşleştirilen filozofları öğrenince paragraf sorularında doğru filozofu bulmak çok kolaylaşacak."
-    },
-    {
-      type: "timeline",
-      title: "Dönemler ve temel sorular",
-      items: [
-        { t: "MÖ 6. yüzyıl – MS 2. yüzyıl", d: "İlk Çağ: arkhe ve insan" },
-        { t: "MS 2. – 15. yüzyıl", d: "Orta Çağ: inanç ve akıl" },
-        { t: "15. – 17. yüzyıl", d: "Rönesans: insan, doğa, yöntem" },
-        { t: "18. – 19. yüzyıl", d: "Aydınlanma: akıl ve özgürlük" },
-        { t: "20. yüzyıl", d: "Dil, varoluş ve bilim" }
+      "q": "Bir forumda şu yorum yazılıyor: \"Gazeteler yanıltıyor, uzmanlar birbirini tutmuyor, gözlerimiz bile bizi aldatıyor. Hiçbir konuda kesin bilgiye ulaşamayız; en akıllıcası hiçbir konuda kesin yargıda bulunmamak.\" Bu yorum aşağıdakilerden hangisiyle sınıflandırılabilir?",
+      "choices": [
+        "Dogmatizm: kesin bilgi mümkündür",
+        "Kuşkuculuk: kesin bilgiye ulaşılamaz, yargıdan kaçınılmalıdır",
+        "Realizm: varlık zihinden bağımsızdır",
+        "Yarar ölçütü: işe yarayan doğrudur",
+        "Tutarlılık ölçütü: çelişmeyen doğrudur"
       ],
-      say: "İlk Çağ'da filozoflar önce evrenin ana maddesini, sonra insanı sordu. Orta Çağ'da inanç ile akıl ilişkisi tartışıldı. Rönesans'tan sonra yöntem ve bilim öne çıktı, Aydınlanma aklı ve özgürlüğü yüceltti; yirminci yüzyılda ise dil, varoluş ve bilim felsefenin merkezine yerleşti."
+      "answer": 1,
+      "why": "Yorum kesin bilginin imkânsız olduğunu ve yargıdan kaçınmak gerektiğini söylüyor; bu, kuşkuculuktur (Pyrrhon'un tutumuna benzer). Dogmatizm bunun tersini savunur; diğer seçenekler bilginin imkânı sorusuna değil başka sorulara cevaptır."
     },
     {
-      type: "bullets",
-      title: "İlk Çağ",
-      items: ["Thales: su, ilk filozof", "Herakleitos oluş, Parmenides değişmezlik", "Sofistler ve Sokrates: insana dönüş", "Platon idealar, Aristoteles mantık", "Epikurosçular, Stoacılar, Septikler"],
-      say: "Felsefe Miletos'ta Thales ile başladı ve ilk soru evrenin ana maddesiydi. Sofistler ve Sokrates felsefenin ilgisini insana çevirdi; Sokrates soru sorarak bilgiyi karşısındakine buldurdu. Platon idealar kuramını geliştirdi, Aristoteles ise mantığı kurdu."
+      "q": "Felsefe kulübünde iki öğrenci konuşuyor.\n\nElif: \"Her şeyden şüphe ediyorum ve hiçbir konuda kesin yargıya varmıyorum. Böylece tartışmaların yorgunluğundan kurtulup huzur buluyorum.\"\n\nCan: \"Ben de her şeyden şüphe ediyorum, ama amacım şüpheye dayanabilecek sarsılmaz bir temel bulmak; ondan sonra bilgimi bu temel üzerine kuracağım.\"\n\nBu konuşmayla ilgili aşağıdakilerden hangisi doğrudur?",
+      "choices": [
+        "İkisi de kesin bilginin imkânsız olduğunu savunmaktadır.",
+        "Elif'in tutumu Descartes'a, Can'ın tutumu Pyrrhon'a benzer.",
+        "İkisi için de şüphe bir amaçtır.",
+        "Elif dogmatik, Can kuşkucu bir tutum sergilemektedir.",
+        "Elif'in tutumu Pyrrhon'a, Can'ın tutumu Descartes'a benzer; Elif için şüphe amaç, Can için araçtır."
+      ],
+      "answer": 4,
+      "why": "Elif yargıdan kaçınıp huzur bulmayı hedefliyor; bu, şüpheyi amaç edinen Pyrrhon'un tutumudur. Can şüpheyi kesin bir temele ulaşmak için kullanıyor; bu, şüpheyi araç olarak gören Descartes'ın yöntemidir."
     },
     {
-      type: "bullets",
-      title: "Orta Çağ",
-      items: ["Augustinus ve Anselmus: önce inanç", "Aquinas: akıl ve imanın uzlaşması", "Farabi: İkinci Öğretmen", "Gazali ve İbn Rüşd tartışması", "İbn Haldun: asabiyet"],
-      say: "Orta Çağ'da Hristiyan düşünürler inanç ile aklı uzlaştırmaya çalıştı; Aquinas bunun en önemli temsilcisidir. İslam dünyasında Farabi İkinci Öğretmen olarak anıldı, İbn Sina varlık felsefesi ve tıp alanında öne çıktı. Gazali filozofları eleştirdi, İbn Rüşd ise din ile felsefenin çelişmediğini savundu."
+      "q": "Platon'un mağara benzetmesinde zincirli insanlar ömürleri boyunca yalnızca duvara düşen gölgeleri görür ve onları gerçek sanır. İçlerinden biri dışarı çıkınca gerçek nesneleri ve güneşi görür. Bu benzetmeden aşağıdaki sonuçlardan hangisi çıkarılabilir?",
+      "choices": [
+        "Duyuların gösterdiği her şey kesin bilgidir.",
+        "Gölgeler asıl gerçekliktir; dışarıdaki dünya bir yanılsamadır.",
+        "Duyuların gösterdiği görünüşler sanıdır; gerçek bilgiye akılla, görünüşün ötesine geçilerek ulaşılır.",
+        "İnsan her şeyin ölçüsü olduğu için herkesin gördüğü kendisi için doğrudur.",
+        "Hiçbir bilgi mümkün değildir; en doğrusu yargıdan kaçınmaktır."
+      ],
+      "answer": 2,
+      "why": "Gölgeler duyuların verdiği sanıyı, dışarıdaki nesneler akılla kavranan gerçekliği temsil eder. Benzetme gerçek bilginin mümkün olduğunu ama görünüşün ötesine geçmeyi gerektirdiğini anlatır; bu yüzden D (görecelik) ve E (kuşkuculuk) seçenekleri yanlıştır."
     },
     {
-      type: "bullets",
-      title: "Rönesans ve Aydınlanma",
-      items: ["Bacon: bilgi güçtür, dört idol", "Descartes: modern felsefenin kurucusu", "Kant: aklını kullanma cesareti", "Hegel, Marx, Comte, Nietzsche"],
-      say: "Rönesans'la birlikte yöntem önem kazandı; Bacon deneye dayalı tümevarımı, Descartes ise yöntemsel şüpheyi savundu. Aydınlanma'da Kant insanları kendi aklını kullanmaya çağırdı. On dokuzuncu yüzyılda Hegel, Marx, Comte ve Nietzsche birbirinden çok farklı düşünce sistemleri kurdu."
+      "q": "Protagoras'ın \"İnsan her şeyin ölçüsüdür.\" görüşü kabul edilirse aşağıdaki sonuçlardan hangisine ulaşılır?",
+      "choices": [
+        "Herkes için geçerli, tümel ve kesin bir bilgiden söz edilemez.",
+        "Doğru bilgiye kavramların tanımı yapılarak ulaşılır.",
+        "Açık ve seçik olarak kavranan her fikir kesin olarak doğrudur.",
+        "Bir bilginin doğruluğunu ancak uzmanların ortak kabulü belirler.",
+        "Akıl yoluyla herkes aynı doğruya ulaşır."
+      ],
+      "answer": 0,
+      "why": "Protagoras'a göre bir şey kime nasıl görünüyorsa onun için öyledir; bu görecelik herkes için geçerli bilgiyi ortadan kaldırır. B Sokrates'in, C Descartes'ın görüşüne uygundur; D ve E de herkes için geçerli doğruyu varsaydığı için görecelikle çelişir."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Bilgi Felsefesi",
+      "subtitle": "Bilgi mümkün mü, doğruluğu nasıl sınanır?",
+      "say": "Merhaba! Bu derste bilginin ne olduğunu, bilgi ile sanı arasındaki farkı ve kesin bilginin mümkün olup olmadığı tartışmasını öğreneceğiz. Sonra bir iddianın doğruluğunu sınamak için kullanılan beş ölçütü günlük hayattan örneklerle tanıyacağız."
     },
     {
-      type: "bullets",
-      title: "Yirminci yüzyıl",
-      items: ["Husserl: fenomenoloji", "Heidegger, Sartre: varoluşçuluk", "Russell, Wittgenstein: analitik felsefe", "Popper ve Kuhn: bilim felsefesi"],
-      say: "Yirminci yüzyılda Husserl fenomenolojiyi kurdu, Heidegger ve Sartre varoluşçuluğu geliştirdi. Russell ve Wittgenstein felsefeyi dilin çözümlemesine yöneltti. Popper ve Kuhn ise bilimin nasıl ilerlediğini tartıştı."
+      "type": "bullets",
+      "title": "Temel kavramlar",
+      "items": [
+        "Süje: bilen, obje: bilinen",
+        "Bilgi: süje ile obje ilişkisinin ürünü",
+        "Gerçeklik: nesneye ait",
+        "Doğruluk: önermeye ait",
+        "Sanı: temellendirilmemiş inanç"
+      ],
+      "say": "Bilgi, bilen özne ile bilinen nesne arasındaki ilişkiden doğar. Gerçeklik var olan durumdur, doğruluk ise önermenin bu duruma uymasıdır. Yeterince temellendirilmemiş inanca da sanı deriz. Gerçeklik ile doğruluğu karıştırmamaya dikkat et."
     },
     {
-      type: "example",
-      title: "Kim, hangi dönem?",
-      q: "\"Bilgi güçtür; önce ön yargılardan arınmalıyız.\" Kim, hangi dönem?",
-      a: "Francis Bacon → 15.–17. yüzyıl, Rönesans ve bilim devrimi",
-      say: "Bilgi güçtür sözü ve ön yargılardan arınma çağrısı Francis Bacon'a aittir. Bacon bu ön yargıları dört idol olarak sınıflandırır. Deneye dayalı yöntem vurgusu da onu Rönesans ve bilim devrimi dönemine yerleştirir."
+      "type": "bullets",
+      "title": "Mağara benzetmesi",
+      "items": [
+        "Zincirli insanlar gölgeleri gerçek sanır",
+        "Biri dışarı çıkar, gerçeği görür",
+        "Gölgeler: sanı",
+        "Dışarısı: akılla kavranan bilgi"
+      ],
+      "say": "Platon'un mağarasında zincirli insanlar yalnızca duvardaki gölgeleri görür ve onları gerçek sanır. İçlerinden biri dışarı çıkınca güneşi ve gerçek nesneleri görür. Gölgeler duyuların verdiği sanıdır; gerçek bilgiye ise akılla, görünüşün ötesine geçerek ulaşılır."
     },
     {
-      type: "summary",
-      title: "Akılda kalsın",
-      items: ["İlk Çağ: arkhe ve insan", "Orta Çağ: inanç ve akıl", "Rönesans: yöntem", "Aydınlanma: akıl ve özgürlük", "20. yüzyıl: dil, varoluş, bilim"],
-      say: "Özetleyelim: Her dönemin temel sorusunu hatırlarsan filozofu bulmak kolaylaşır. İlk Çağ arkheyi ve insanı, Orta Çağ inanç ile aklı, Rönesans yöntemi, Aydınlanma ise akıl ve özgürlüğü sorguladı. Yirminci yüzyılda dil, varoluş ve bilim öne çıktı; şimdi mini testle kendini dene!"
+      "type": "compare",
+      "title": "Bilgi mümkün müdür?",
+      "left": {
+        "label": "Kuşkuculuk",
+        "items": [
+          "Kesin bilgi imkânsız",
+          "Protagoras: insan her şeyin ölçüsü",
+          "Gorgias, Pyrrhon",
+          "Pyrrhon: şüphe amaçtır"
+        ]
+      },
+      "right": {
+        "label": "Dogmatizm",
+        "items": [
+          "Doğru bilgi mümkün",
+          "Sokrates: kavram tanımı",
+          "Descartes: düşünüyorum, öyleyse varım",
+          "Descartes: şüphe araçtır"
+        ]
+      },
+      "say": "Kuşkuculara göre kesin bilgiye ulaşılamaz. Protagoras bilginin kişiye göre değiştiğini söyler, Pyrrhon ise yargıdan kaçınmayı önerir. Dogmatizm doğru bilginin mümkün olduğunu savunur. Descartes da her şeyden şüphe eder, ama şüpheyi kesin bilgiye ulaşmanın aracı olarak kullandığı için kuşkucu değildir."
+    },
+    {
+      "type": "bullets",
+      "title": "Beş doğruluk ölçütü",
+      "items": [
+        "Uygunluk: gerçeklikle uyuşma",
+        "Tutarlılık: çelişmeme",
+        "Tümel uzlaşım: uzmanların ortak kabulü",
+        "Apaçıklık: açık ve seçik kavrama",
+        "Yarar: işe yarama"
+      ],
+      "say": "Uygunluk ölçütü bilgiyi gerçeklikle karşılaştırır ve doğa bilimlerinde yaygındır. Tutarlılık önermelerin birbiriyle çelişmemesine bakar; matematik ve mantığın ölçütüdür. Tümel uzlaşım uzmanların ortak kabulüne, apaçıklık Descartes'ın açık ve seçik kavramasına, yarar ise William James'in pratik sonuçlarına dayanır."
+    },
+    {
+      "type": "example",
+      "title": "Hangi ölçüt?",
+      "q": "\"Köprü çöktü!\" mesajı yayılıyor. Muhabir köprüden canlı yayın yapıyor, köprü sağlam. Hangi ölçüt?",
+      "a": "İddia gerçeklikle karşılaştırıldı → uygunluk",
+      "say": "Muhabir, mesajın doğruluğunu köprünün kendisine bakarak sınıyor. Bir bilginin nesnesiyle uyuşup uyuşmadığına bakmak uygunluk ölçütüdür. Eğer mesajı aynı gün açıklanan başka verilerle karşılaştırsaydı tutarlılık ölçütünü kullanmış olurdu."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Gerçeklik nesneye, doğruluk önermeye ait",
+        "Mağara: gölgeler sanıdır",
+        "Kuşkuculuk ve dogmatizm",
+        "Pyrrhon amaç, Descartes araç",
+        "Beş doğruluk ölçütü"
+      ],
+      "say": "Özetleyelim: Bilgi süje ile obje arasındaki ilişkinin ürünüdür ve sanıdan farklıdır. Kuşkucular kesin bilgiyi imkânsız, dogmatikler mümkün görür. Bir iddiayı uygunluk, tutarlılık, tümel uzlaşım, apaçıklık ve yarar ölçütleriyle sınayabilirsin. Şimdi mini testle kendini dene!"
     }
   ]
 });
+
+TYT.topic({
+  "unit": "fel-10-u4",
+  "id": "fel-bilginin-kaynagi",
+  "title": "Bilginin Kaynağı: Akıl, Deney, Kritisizm ve Sezgi",
+  "minutes": 45,
+  "level": 3,
+  "freq": 3,
+  "summary": "Bilginin kaynağı problemine verilen dört cevabı, yani rasyonalizm, empirizm, Kant'ın kritisizmi ve sezgiciliği temsilcileri ve ana kavramlarıyla karşılaştırmayı ve bir metindeki görüşün hangisine ait olduğunu belirlemeyi öğreneceksin.",
+  "goals": [
+    "Rasyonalizm ile empirizmi kaynak, yöntem ve temsilciler bakımından karşılaştırır.",
+    "Kant'ın akıl ile deneyi uzlaştıran tutumunu bir benzetme üzerinden açıklar.",
+    "Bergson ve Gazali'nin sezgiye dayanan bilgi anlayışlarını yorumlar.",
+    "Kısa bir metindeki görüşü kavram, problem ve argüman bakımından çözümler."
+  ],
+  "outcomes": [
+    {
+      "code": "FEL.10.4.1",
+      "text": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Problem: Bilgimiz nereden gelir?",
+      "body": "Bilginin mümkün olduğunu kabul eden filozoflar bu kez şunu sorar: **Bilginin kaynağı nedir?** Akıl mı, deney mi, ikisi birlikte mi, yoksa sezgi mi? Bu soruya verilen dört temel cevap rasyonalizm, empirizm, kritisizm ve sezgiciliktir (entüisyonizm).\n\n> Sokratik soru: Duyu, akıl ve sezgiden hangisi daha az yanılır? Gözün seni yanılttığı bir anı ve aklının seni yanılttığı bir anı düşün."
+    },
+    {
+      "h": "Rasyonalizm ve empirizm",
+      "body": "**Rasyonalizm** (akılcılık) doğru bilginin kaynağının akıl olduğunu savunur. Zihinde deneyden önce bulunan doğuştan fikirler ve akıl ilkeleri vardır; tümdengelimle ilerleyen matematik, bilginin modelidir.\n\n- **Platon:** Bilgi, ruhun bedene girmeden önce gördüğü ideaları hatırlamasıdır.\n- **Descartes:** Tanrı, sonsuzluk ve matematik ilkeleri gibi doğuştan fikirler vardır; açık ve seçik olan doğrudur.\n- **Leibniz:** Empiristlerin \"Duyularda bulunmamış hiçbir şey akılda yoktur.\" sözüne \"aklın kendisi hariç\" diye ekler.\n\n**Empirizm** (deneycilik) bilginin kaynağının deney olduğunu savunur.\n\n- **Locke:** Zihin doğuşta boş bir levhadır (**tabula rasa**). Bilgi iki yoldan gelir: dış dünyayı algılayan **duyum** ve zihnin kendi işlemlerini fark ettiği **düşünme** (yansıma).\n- **Berkeley:** Var olmak algılanmaktır.\n- **Hume:** Bütün bilgi izlenimlerden gelir; neden-sonuç bağı bile tekrar eden deneyimden doğan bir alışkanlıktır."
+    },
+    {
+      "h": "Kritisizm: Kant'ın uzlaştırması",
+      "body": "**Kant**'a göre bütün bilgimiz deneyle başlar, ama bu, bilgimizin tamamının deneyden kaynaklandığı anlamına gelmez. Bilgi iki yetinin iş birliğiyle oluşur:\n\n- **Duyusallık:** Duyu verilerini uzay ve zaman biçimleri içinde alır.\n- **Anlama yetisi:** Bu verileri doğuştan getirdiği kavramlarla (kategorilerle) düzenler.\n\nKant'ın ünlü formülü: **\"İçeriksiz düşünceler boş, kavramsız görüler kördür.\"** Bu yüzden yalnızca bize görünen dünyayı (**fenomen**) bilebiliriz; şeylerin kendinde ne olduğu (**numen**) bilinemez. Rengi hiç çıkmayan bir gözlük taktığını düşün: Gördüğün her şey dünyadan gelir, ama nasıl göründüğü gözlüğüne de bağlıdır."
+    },
+    {
+      "h": "Sezgicilik: Bergson ve Gazali",
+      "body": "**Sezgicilik**, en derin bilgiye akıl yürütmeden, doğrudan ve aracısız kavrayışla (sezgi) ulaşılacağını savunur.\n\n- **Bergson:** Akıl nesneleri ölçer, parçalara böler; bu, pratik hayat ve bilim için yararlıdır. Ama yaşamın akışını, bölünmeyen **süreyi** ancak sezgi kavrar.\n- **Gazali:** Hakikat Arayışı (El-Munkız) adlı eserinde önce duyuların yanıldığını gösterir: Gölge duruyor görünür ama hareket eder; yıldız küçük görünür ama dünyadan büyüktür. Rüyada gördüklerimizi gerçek sandığımızı hatırlatarak aklın kesinliğinden de şüphe eder. Bu şüpheden akıl yürütmeyle değil, Allah'ın kalbine attığı bir nurla kurtulduğunu anlatır; bu bilgiye **keşf** denir.\n\n| Görüş | Kaynak | Yöntem | Temsilci | Ana kavram |\n| --- | --- | --- | --- | --- |\n| Rasyonalizm | Akıl | Tümdengelim | Platon, Descartes, Leibniz | Doğuştan fikir |\n| Empirizm | Deney | Gözlem, tümevarım | Locke, Berkeley, Hume | Tabula rasa |\n| Kritisizm | Akıl ve deney | Eleştiri | Kant | Fenomen, numen |\n| Sezgicilik | Sezgi | Doğrudan kavrayış | Bergson, Gazali | Süre, keşf |"
+    },
+    {
+      "h": "Metin inceleme: Locke",
+      "body": "Locke'un İnsan Anlığı Üzerine Bir Deneme'deki görüşünü kendi cümlelerimizle özetleyelim: Bu görüşe göre doğuştan fikirler olsaydı herkeste, çocuklarda bile bulunurdu; oysa çocuklar bu ilkelerden habersizdir. O hâlde doğuştan fikir yoktur, bilgi deneyle kazanılır.\n\n- **Problem:** Bilginin kaynağı nedir?\n- P1: Doğuştan fikirler olsaydı bütün insanlarda bulunurdu.\n- P2: Çocuklarda ve bazı yetişkinlerde bu fikirlerin bilgisi yoktur.\n- C: Doğuştan fikir yoktur; bilginin kaynağı deneydir."
+    }
+  ],
+  "keyPoints": [
+    "Bilginin kaynağı problemi: akıl, deney, ikisi birlikte ya da sezgi.",
+    "Rasyonalizm: kaynak akıl; doğuştan fikirler, tümdengelim, matematik model (Platon, Descartes, Leibniz).",
+    "Empirizm: kaynak deney; Locke tabula rasa, duyum ve düşünme (yansıma); Berkeley, Hume.",
+    "Kant: bilgi deneyle başlar ama hepsi deneyden gelmez; duyusallık ve anlama yetisi birlikte çalışır.",
+    "\"İçeriksiz düşünceler boş, kavramsız görüler kördür.\" (Kant)",
+    "Kant'a göre fenomen bilinebilir, numen (kendinde şey) bilinemez.",
+    "Sezgicilik: Bergson süre, Gazali keşf (kalbe doğan bilgi); Gazali şüpheden sezgiye geçer.",
+    "Rasyonalizm ve kritisizm, zihinde deneyden önce bulunan öğeleri kabul etmekte ortaktır."
+  ],
+  "pitfalls": [
+    "Kant'ı empirist saymak: Kant bilginin deneyle başladığını kabul eder ama zihnin doğuştan biçim ve kavramlarını da şart koşar.",
+    "Locke'un deney anlayışını yalnızca beş duyuya indirmek: düşünme (yansıma) da Locke'a göre deneyin bir türüdür.",
+    "Gazali'yi rüya argümanı yüzünden rasyonalist sanmak: Gazali şüpheden akıl yürütmeyle değil sezgiyle (keşf) kurtulur.",
+    "Pozitivizm, pragmatizm ya da fenomenolojiyi bilginin kaynağı akımı olarak bu dörtlüye eklemek."
+  ],
+  "examples": [
+    {
+      "q": "Bir matematikçi: \"Üçgenin iç açılarının toplamının 180° olduğunu hiçbir üçgeni ölçmeden, ispatla bilirim.\" Bir kimyacı: \"Bu sıvının asit olduğunu turnusol kâğıdıyla deneyerek öğrendim.\" Bu iki ifade bilginin kaynağı tartışmasında nasıl yorumlanır?",
+      "a": "1. Matematikçi bilgiye ölçüm yapmadan, akıl yürütme ve tümdengelimle ulaştığını söylüyor: **rasyonalist** bir tutum.\n2. Kimyacı bilgiye gözlem ve deneyle ulaşıyor: **empirist** bir tutum.\n3. Kant bu iki tutumu birleştirir: Kimyacının deneyi bile, gözlemi düzenleyen kavramlar olmadan anlamlı bir bilgiye dönüşemez."
+    },
+    {
+      "q": "Bir müzisyen şöyle diyor: \"Bir melodiyi notalara tek tek bölüp çözümleyerek değil, akışın bütününü bir anda hissederek kavrarım.\" Bu ifade hangi görüşle ilişkilidir?",
+      "a": "- Müzisyen çözümleme ve parçalara ayırmayı (aklın yöntemi) yetersiz görüyor.\n- Bütünü doğrudan ve aracısız kavradığını söylüyor.\n\nBu, **sezgicilik** ve özellikle Bergson'un, bölünmeyen akışı (süreyi) ancak sezginin kavrayabileceği görüşüdür."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir gök bilimci röportajında şöyle diyor: \"Gezegenler hakkında bildiğim her şeyi teleskopla yaptığım gözlemlerden öğrendim. Gözlem yapmaya başlamadan önce zihnim bu konuda boş bir sayfa gibiydi.\" Gök bilimcinin sözleri bilginin kaynağına ilişkin hangi görüşle uyuşmaktadır?",
+      "choices": [
+        "Rasyonalizm",
+        "Kritisizm",
+        "Empirizm",
+        "Sezgicilik",
+        "Kuşkuculuk"
+      ],
+      "answer": 2,
+      "why": "Bilginin gözlemden geldiğini ve zihnin önceden boş bir sayfa olduğunu söylemek, Locke'un tabula rasa anlayışına dayanan empirizmdir. Rasyonalizm doğuştan fikirleri, kritisizm zihnin önceden getirdiği biçimleri de kabul eder."
+    },
+    {
+      "q": "Locke ile Descartes arasındaki temel karşıtlık aşağıdakilerden hangisidir?",
+      "choices": [
+        "Descartes doğuştan fikirlerin varlığını kabul eder; Locke ise zihnin doğuşta boş bir levha olduğunu savunarak bunu reddeder.",
+        "Locke kesin bilginin imkânsız olduğunu, Descartes ise mümkün olduğunu savunur.",
+        "Descartes bilgiyi sezgiye, Locke ise akla dayandırır.",
+        "Locke fenomen ile numeni ayırır, Descartes ayırmaz.",
+        "Descartes bilginin kaynağını deney, Locke ise akıl olarak görür."
+      ],
+      "answer": 0,
+      "why": "Descartes bir rasyonalist olarak doğuştan fikirleri savunur; Locke ise empirist olarak zihnin tabula rasa olduğunu ve bütün fikirlerin deneyden geldiğini söyler. İkisi de bilginin mümkün olduğunu kabul eder; fenomen-numen ayrımı Kant'a aittir."
+    },
+    {
+      "q": "Bir pastacı çırağına şöyle anlatıyor: \"Hamur, dışarıdan gelen malzemedir; kalıp ise ona biçim verir. Kalıp olmadan hamur biçimsiz bir yığın, hamur olmadan kalıp boş bir çerçevedir.\" Hamur duyu verilerine, kalıp da zihnin kavramlarına benzetilirse pastacının sözleri hangi filozofun bilgi anlayışını en iyi yansıtır?",
+      "choices": [
+        "Platon",
+        "Locke",
+        "Hume",
+        "Kant",
+        "Bergson"
+      ],
+      "answer": 3,
+      "why": "Benzetme, bilginin hem deneyden gelen malzemeye (duyusallık) hem de zihnin biçim veren kavramlarına (anlama yetisi) ihtiyaç duyduğunu anlatıyor. Bu, Kant'ın \"İçeriksiz düşünceler boş, kavramsız görüler kördür.\" formülüdür."
+    },
+    {
+      "q": "Bir düşünür hayatını anlatırken şöyle diyor: \"Duyulara güvenemedim; duruyor sandığım gölgenin hareket ettiğini, küçük gördüğüm yıldızın dünyadan büyük olduğunu öğrendim. Akla da güvenemedim; çünkü rüyada gördüklerimizi de uyanıkken gerçek sanıyoruz. Bu şüpheden akıl yürütmeyle değil, kalbime doğan bir nurla kurtuldum.\" Bu düşünür ve görüşü aşağıdakilerden hangisidir?",
+      "choices": [
+        "Locke – empirizm",
+        "Gazali – sezgicilik",
+        "Descartes – rasyonalizm",
+        "Kant – kritisizm",
+        "Hume – empirizm"
+      ],
+      "answer": 1,
+      "why": "Duyulardan ve akıldan şüphe edip kurtuluşu akıl yürütmede değil kalbe doğan bir nurda (keşf) bulmak, Gazali'nin Hakikat Arayışı (El-Munkız) eserinde anlattığı yoldur. Descartes da şüpheden yola çıkar ama kesinliğe akıl yürütmeyle ulaşır."
+    },
+    {
+      "q": "Rasyonalizm ile Kant'ın kritisizminin ortak yönü aşağıdakilerden hangisidir?",
+      "choices": [
+        "Bilginin tek kaynağının deney olduğunu savunmaları",
+        "Zihnin doğuşta boş bir levha olduğunu kabul etmeleri",
+        "En derin bilgiye yalnızca sezgiyle ulaşılabileceğini savunmaları",
+        "Kesin bilginin imkânsız olduğunu öne sürmeleri",
+        "Bilginin oluşmasında zihinde deneyden önce bulunan öğelerin payını kabul etmeleri"
+      ],
+      "answer": 4,
+      "why": "Rasyonalizm doğuştan fikirleri, Kant ise zihnin deneyden önce getirdiği uzay-zaman biçimlerini ve kavramları kabul eder; ortak yönleri budur. A ve B empirizmin, C sezgiciliğin, D kuşkuculuğun görüşüdür."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Bilginin Kaynağı",
+      "subtitle": "Akıl mı, deney mi, sezgi mi?",
+      "say": "Merhaba! Bilginin mümkün olduğunu kabul eden filozoflar şunu sorar: Bilgimiz nereden gelir? Bu derste bu soruya verilen dört cevabı, yani rasyonalizmi, empirizmi, Kant'ın kritisizmini ve sezgiciliği karşılaştıracağız."
+    },
+    {
+      "type": "compare",
+      "title": "Akıl mı, deney mi?",
+      "left": {
+        "label": "Rasyonalizm",
+        "items": [
+          "Kaynak: akıl",
+          "Doğuştan fikirler",
+          "Tümdengelim, matematik model",
+          "Platon, Descartes, Leibniz"
+        ]
+      },
+      "right": {
+        "label": "Empirizm",
+        "items": [
+          "Kaynak: deney",
+          "Tabula rasa: boş levha",
+          "Duyum ve düşünme",
+          "Locke, Berkeley, Hume"
+        ]
+      },
+      "say": "Rasyonalistlere göre zihinde doğuştan fikirler vardır ve kesin bilgiye matematikteki gibi akıl yürütmeyle ulaşılır. Empiristlere göre ise zihin doğuşta boş bir levhadır. Locke'a göre bilgi, dış dünyayı algılayan duyumla ve zihnin kendi işlemlerini fark ettiği düşünmeyle oluşur."
+    },
+    {
+      "type": "bullets",
+      "title": "Kant'ın kritisizmi",
+      "items": [
+        "Bilgi deneyle başlar, hepsi deneyden gelmez",
+        "Duyusallık: verileri alır",
+        "Anlama yetisi: kavramlarla düzenler",
+        "İçeriksiz düşünceler boş, kavramsız görüler kör",
+        "Fenomen bilinir, numen bilinemez"
+      ],
+      "say": "Kant akıl ile deneyi uzlaştırır. Bilgimiz deneyle başlar, ama zihin bu verileri kendi kavramlarıyla düzenler. Kavramsız görüler kör, içeriksiz düşünceler boştur. Bu yüzden yalnızca bize görünen dünyayı bilebiliriz; şeylerin kendinde ne olduğu bilinemez."
+    },
+    {
+      "type": "bullets",
+      "title": "Sezgicilik",
+      "items": [
+        "Doğrudan, aracısız kavrayış",
+        "Bergson: akıl böler, sezgi süreyi kavrar",
+        "Gazali: duyulardan ve akıldan şüphe",
+        "Gazali: kalbe doğan bilgi, keşf"
+      ],
+      "say": "Sezgicilere göre en derin bilgiye akıl yürütmeden, doğrudan kavrayışla ulaşılır. Bergson'a göre akıl nesneleri ölçer ve parçalara böler, ama yaşamın akışını ancak sezgi kavrar. Gazali ise duyulardan ve akıldan şüphe ettikten sonra hakikate kalbe doğan bir nurla ulaştığını anlatır."
+    },
+    {
+      "type": "example",
+      "title": "Benzetmeden görüşe",
+      "q": "\"Hamur malzemedir, kalıp biçim verir. Kalıpsız hamur biçimsiz, hamursuz kalıp boştur.\" Kim?",
+      "a": "Hamur: duyu verileri, kalıp: zihnin kavramları → Kant, kritisizm",
+      "say": "Hamuru deneyden gelen duyu verilerine, kalıbı da zihnin kavramlarına benzetebiliriz. İkisi birbirine muhtaçtır: Biri olmadan öteki işe yaramaz. Bu, Kant'ın içeriksiz düşünceler boş, kavramsız görüler kördür sözünün günlük hayattaki karşılığıdır."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Rasyonalizm: akıl, doğuştan fikir",
+        "Empirizm: deney, tabula rasa",
+        "Kritisizm: akıl ve deney birlikte",
+        "Sezgicilik: Bergson ve Gazali"
+      ],
+      "say": "Özetleyelim: Rasyonalizm bilginin kaynağını akılda, empirizm deneyde bulur. Kant ikisini birleştirir ve bilginin sınırını görünen dünyayla çizer. Sezgicilik ise en derin bilgiyi doğrudan kavrayışta arar. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "fel-10-u5",
+  "id": "fel-ahlak-felsefesi",
+  "title": "Ahlak Felsefesi: Evrensel Ahlak Yasası ve Özgürlük",
+  "minutes": 55,
+  "level": 2,
+  "freq": 3,
+  "summary": "Ahlak felsefesinin temel kavramlarını, evrensel bir ahlak yasasının mümkün olup olmadığını savunan ve reddeden filozofları, tasavvuftaki ahlak anlayışını ve özgürlük ile sorumluluk arasındaki ilişkiyi öğreneceksin.",
+  "goals": [
+    "Ahlak, etik, erdem, iyi, kötü, özgürlük, sorumluluk ve vicdan kavramlarını açıklar.",
+    "Evrensel ahlak yasasını kabul eden ve etmeyen filozofların görüşlerini karşılaştırır.",
+    "Tasavvuftaki ahlak anlayışını Mevlana, Yunus Emre ve Hacı Bektaş Veli örnekleriyle yorumlar.",
+    "Özgürlük ile sorumluluk arasındaki ilişkiyi dijital ortamdaki davranışlar üzerinden değerlendirir.",
+    "Bir ahlaki ikilemde farklı filozofların yaklaşımını uygular."
+  ],
+  "outcomes": [
+    {
+      "code": "FEL.10.5.1",
+      "text": "Ahlak felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Konusu ve temel kavramlar",
+      "body": "**Ahlak**, bir toplumda kabul gören davranış kuralları ve değerler bütünüdür. **Etik** ise bu kuralları sorgulayan felsefe dalıdır; yani ahlak yaşanır, etik ahlakı inceler.\n\n- **İyi / kötü:** Ahlaki olarak yapılması gereken ve kaçınılması gereken.\n- **Erdem:** İyiyi kararlı biçimde yapma eğilimi (cesaret, ölçülülük, adalet).\n- **Özgürlük:** Kişinin kendi iradesiyle seçebilmesi.\n- **Sorumluluk:** Kişinin eylemlerini ve sonuçlarını üstlenmesi.\n- **Vicdan:** Kişinin kendi davranışını iyi ya da kötü diye yargılayan iç sesi."
+    },
+    {
+      "h": "Evrensel ahlak yasası mümkün müdür?",
+      "body": "Bu problem, herkes için her zaman geçerli ahlak kurallarının olup olamayacağını sorar.\n\n| Kabul edenler | Gerekçe |\n| --- | --- |\n| Sokrates | Erdem bilgidir; iyiyi gerçekten bilen kötülük yapmaz. |\n| Farabi | İnsan, erdemli toplumda akla ve erdeme göre yaşayarak mutluluğa ulaşır. |\n| Kant | Ödev ahlakı; koşulsuz buyruk: \"Öyle davran ki eyleminin ilkesi herkes için genel bir yasa olabilsin.\" İnsanı asla yalnızca araç olarak görme. |\n| J. S. Mill | Faydacılık: En çok sayıda insanın en büyük mutluluğu; zihinsel hazlar nitelikçe üstündür. |\n\n| Kabul etmeyenler | Gerekçe |\n| --- | --- |\n| Epiküros | İyi hazdır, kötü acıdır; ölçüt kişinin kendi haz ve acı deneyimidir. |\n| Hobbes | İyi ve kötü kişinin istek ve korkularına göre değişir; ortak kurallar ancak sözleşme ve devletle belirlenir. |\n| M. Stirner | Bencillik (egoizm): Tek ölçü bireyin kendi isteğidir; genel ahlak kuralları bireyi sınırlar. |\n| J. Bentham | Hazları yalnızca nicelikçe (şiddet, süre, kesinlik) hesaplar; doğru eylem her durumda yapılan bu hesaba göre değişir. |\n\n> Dikkat: Mill ile Bentham ikisi de faydacıdır ama farklı gruptadır. Mill hazlar arasında nitelik farkı gözetir ve \"en çok kişinin en büyük mutluluğu\"nu herkes için ilke yapar; Bentham'da nicel haz hesabı öne çıkar."
+    },
+    {
+      "h": "Tasavvufta ahlak",
+      "body": "**Tasavvuf**, İslam düşüncesinde insanın nefsini terbiye ederek iç dünyasını arındırmasını, Allah sevgisiyle ve güzel ahlakla olgunlaşmasını amaçlayan yoldur.\n\n- **Mevlana:** İnsanları ayırmadan kucaklayan sevgiyi ve hoşgörüyü ahlakın merkezine koyar.\n- **Yunus Emre:** Şiirlerinde gönül kırmamayı ibadet kadar önemli görür; insanı yaratandan ötürü sever.\n- **Hacı Bektaş Veli:** Geleneksel olarak ona dayandırılan \"Eline, diline, beline sahip ol.\" öğüdü; haksız kazançtan, yalan ve kötü sözden, iffetsizlikten uzak durmayı öğütler.\n\nBu yaklaşımlar sevgi, dürüstlük ve ölçülülük gibi kültürden kültüre paylaşılan değerleri öne çıkarır; bu da evrensel ahlak tartışmasına bir örnek sunar."
+    },
+    {
+      "h": "Özgürlük, sorumluluk ve vicdan",
+      "body": "İnsan özgür müdür?\n\n- **Determinizm:** Her olay önceki nedenlere bağlıdır. **Spinoza**'ya göre insanlar eylemlerinin farkındadır ama onları belirleyen nedenleri bilmedikleri için kendilerini özgür sanırlar.\n- **İndeterminizm:** İnsan özgürdür. **Sartre**'a göre insan özgür olmaya mahkûmdur; seçmemek bile bir seçimdir.\n- **Otonomi (öz-belirlenim):** **Kant**'a göre özgürlük, aklın kendi koyduğu ahlak yasasına uymasıdır.\n\nÖzgürlük ile sorumluluk birbirini gerektirir: Özgürce yapılmayan bir eylemden kişi sorumlu tutulamaz. Bu sorumluluk dijital ortamda da geçerlidir. Bir arkadaşının fotoğrafını izinsiz paylaşmak ya da siber zorbalığa katılmak, ekranın arkasında olunsa bile sorumluluk doğurur. Vicdan, kimse görmese de bu davranışları yargılayan iç sestir."
+    },
+    {
+      "h": "Metin inceleme: Kant ve Topçu",
+      "body": "Kant'ın Ahlak Metafiziğinin Temellendirilmesi'ndeki görüşünü kendi cümlelerimizle özetleyelim: Zekâ, cesaret ya da zenginlik kötü bir niyetle kullanıldığında zararlı olabilir. İyi niyet ise her koşulda iyidir.\n\n- P1: Zekâ, cesaret, zenginlik kötü niyetle kullanılınca zarar verebilir.\n- P2: İyi niyet hangi koşulda olursa olsun iyidir.\n- C: Koşulsuz iyi olan tek şey iyi niyettir; eylemin ahlaki değeri sonucunda değil, niyetindedir.\n\n**Nurettin Topçu** ise İsyan Ahlakı'nda ahlakı hazır kalıplara ve alışkanlıklara uymak olarak görmez. Ona göre ahlak, insanın kendi nefsine ve kötülüğe karşı iradesiyle isyan etmesidir."
+    }
+  ],
+  "keyPoints": [
+    "Ahlak yaşanan kurallar bütünüdür; etik bu kuralları sorgulayan felsefe dalıdır.",
+    "Vicdan, kişinin kendi davranışını iyi ya da kötü diye yargılayan iç sestir.",
+    "Evrensel ahlak yasasını kabul edenler: Sokrates, Farabi, Kant, J. S. Mill.",
+    "Kabul etmeyenler: Epiküros, Hobbes, Stirner, Bentham.",
+    "Kant: ödev ahlakı, iyi niyet, koşulsuz buyruk; insanı yalnızca araç olarak görme.",
+    "Mill: en çok sayıda insanın en büyük mutluluğu; hazlar arasında nitelik farkı.",
+    "Tasavvuf: nefsi terbiye ederek olgunlaşma; Mevlana sevgi ve hoşgörü, Yunus Emre gönül kırmamak, Hacı Bektaş Veli \"eline, diline, beline sahip ol\".",
+    "Determinizm (Spinoza), indeterminizm (Sartre), otonomi (Kant).",
+    "Özgürlük olmadan sorumluluk olmaz; dijital ortamdaki davranışlar da sorumluluk doğurur."
+  ],
+  "pitfalls": [
+    "Mill ile Bentham'ı aynı gruba koymak: ikisi de faydacıdır ama Mill hazlar arasında nitelik farkı gözettiği için kabul edenler, nicel haz hesabı yapan Bentham ise kabul etmeyenler arasında yer alır.",
+    "Kant'ı sonuçlara bakan bir filozof sanmak: Kant'ta ölçüt niyet ve ödevdir; sonuçlara bakan Mill'dir.",
+    "Ahlak ile etiği eş anlamlı saymak: etik, ahlakı inceleyen felsefi disiplindir.",
+    "Sartre'ın özgürlük anlayışını \"her şeyi yapabilirim\" diye okumak: Sartre'da özgürlük ağır bir sorumlulukla birlikte gelir."
+  ],
+  "examples": [
+    {
+      "q": "Bir doktor, hastasının moralini korumak için hastalığının ciddiyetini ondan saklamayı düşünüyor. Kant ve Mill bu durumu nasıl değerlendirir?",
+      "a": "1. **Kant:** \"Herkes iyi niyetle bile olsa yalan söylesin\" ilkesi genel bir yasa olamaz; çünkü o zaman kimse kimsenin sözüne güvenmez. Ayrıca hasta, kendi hayatı hakkında karar veremeyen bir araç gibi görülür. Bu yüzden saklamak ahlaka aykırıdır.\n2. **Mill:** Eylemin sonuçlarına bakar. Saklamanın hastaya, ailesine ve hekimlere duyulan güvene getireceği mutluluk ve acıyı karşılaştırır; en çok kişiye en büyük mutluluğu sağlayan seçenek doğrudur.\n\nKant'ta ölçüt niyet ve ödev, Mill'de sonuçtur."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Deniz, arkadaşının komik bir fotoğrafını izinsiz paylaşırsa çok beğeni alacağını biliyor. Ama şöyle düşünüyor: \"Herkes başkalarının fotoğraflarını izinsiz paylaşsaydı kimse kimseye güvenemezdi; bu davranış herkes için bir kural olamaz. Üstelik arkadaşımı beğeni toplamak için bir araç olarak kullanmış olurum.\" Deniz'in akıl yürütmesi en çok hangi filozofun ahlak anlayışına uygundur?",
+      "choices": [
+        "Epiküros",
+        "Kant",
+        "Hobbes",
+        "Stirner",
+        "Bentham"
+      ],
+      "answer": 1,
+      "why": "Deniz, eyleminin ilkesinin herkes için genel bir yasa olup olamayacağını soruyor ve insanı yalnızca araç olarak kullanmayı reddediyor. Bu, Kant'ın koşulsuz buyruğudur. Diğer filozoflar evrensel ahlak yasasını kabul etmeyenler arasındadır."
+    },
+    {
+      "q": "Bir romandaki karakter şöyle der: \"Benim için tek ölçü kendi isteğim ve çıkarımdır. Toplumun, devletin ya da ahlakçıların herkes için geçerli dediği kurallar beni bağlamaz; onlar yalnızca bireyi sınırlamak için uydurulmuştur.\" Bu karakterin görüşü en çok hangi filozofun görüşüne yakındır?",
+      "choices": [
+        "Sokrates",
+        "Farabi",
+        "Kant",
+        "J. S. Mill",
+        "Max Stirner"
+      ],
+      "answer": 4,
+      "why": "Bireyin kendi isteğini tek ölçü sayıp genel ahlak kurallarını reddetmek, Stirner'in bencillik (egoizm) anlayışıdır. Sokrates, Farabi, Kant ve Mill evrensel ahlak yasasını kabul eder."
+    },
+    {
+      "q": "Kant ve J. S. Mill evrensel ahlak yasasının imkânını kabul eder, ama bir eylemin ahlaki değerini belirleyen ölçütte ayrılırlar. Bu ayrılık aşağıdakilerin hangisinde doğru verilmiştir?",
+      "choices": [
+        "Kant'a göre ölçüt iyi niyet ve ödevdir; Mill'e göre eylemin en çok sayıda insana sağladığı mutluluktur.",
+        "Kant'a göre ölçüt kişisel hazdır; Mill'e göre devletin koyduğu yasalardır.",
+        "Kant'a göre ölçüt eylemin sonuçlarıdır; Mill'e göre yalnızca niyettir.",
+        "İkisine göre de ölçüt bireyin kendi isteğidir.",
+        "Kant'a göre ölçüt toplumsal sözleşmedir; Mill'e göre bilgidir."
+      ],
+      "answer": 0,
+      "why": "Kant'ta eylemin değeri niyetinde ve ödeve uygun yapılmasındadır; Mill ise eylemin sonuçlarına, yani en çok kişiye sağladığı mutluluğa bakar. C seçeneği ikisinin görüşünü ters çevirmiştir."
+    },
+    {
+      "q": "Bir mahkemede iki dava görülüyor: Birinde uyurgezerlik sırasında komşusunun vazosunu deviren biri, ötekinde öfkelendiği için vazoyu bilerek kıran biri yargılanıyor. Hâkim ikinci kişiyi sorumlu tutuyor, birinci kişiye ise ceza vermiyor. Bu kararın dayandığı ahlaki ilke aşağıdakilerden hangisidir?",
+      "choices": [
+        "Bir eylemin değeri yalnızca sonucuna göre belirlenir.",
+        "İnsan her durumda bütün eylemlerinden aynı ölçüde sorumludur.",
+        "Ahlak kuralları kişiden kişiye değişir.",
+        "Bir kişinin eyleminden sorumlu tutulabilmesi, o eylemi özgür iradesiyle yapmış olmasına bağlıdır.",
+        "Vicdan, ahlaki değerlendirmede hiçbir rol oynamaz."
+      ],
+      "answer": 3,
+      "why": "İki eylemin sonucu aynıdır (kırılan vazo), ama yalnızca bilerek ve isteyerek yapan sorumlu tutuluyor. Demek ki sorumluluk özgürlüğü gerektirir. A seçeneği karara aykırıdır, çünkü sonuçlar aynı olduğu hâlde değerlendirme farklıdır."
+    },
+    {
+      "q": "Ali okul bahçesinde yerde bir cüzdan buluyor. Kimse onu görmüyor ve cüzdanı alıp gitse kimsenin haberi olmayacak. Yine de cüzdanı müdür yardımcısına teslim etmeden içi rahat etmiyor. Ali'nin davranışını iyi ya da kötü diye yargılayan bu iç sesi ifade eden kavram aşağıdakilerden hangisidir?",
+      "choices": [
+        "Etik",
+        "Haz",
+        "Vicdan",
+        "Determinizm",
+        "Egoizm"
+      ],
+      "answer": 2,
+      "why": "Kişinin, kimse görmese bile kendi davranışını iyi ya da kötü diye yargılayan iç sesine vicdan denir. Etik ahlakı inceleyen felsefe dalıdır; haz ve egoizm Ali'nin davranışıyla çelişir."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Ahlak Felsefesi",
+      "subtitle": "Evrensel ahlak yasası ve özgürlük",
+      "say": "Merhaba! Bu derste ahlak felsefesinin temel kavramlarını, herkes için geçerli bir ahlak yasasının mümkün olup olmadığı tartışmasını ve özgürlük ile sorumluluk ilişkisini öğreneceğiz. Sonunda bunları dijital dünyadaki bir ikilem üzerinde deneyeceğiz."
+    },
+    {
+      "type": "bullets",
+      "title": "Temel kavramlar",
+      "items": [
+        "Ahlak: yaşanan kurallar",
+        "Etik: ahlakı inceleyen felsefe",
+        "Erdem, iyi, kötü",
+        "Özgürlük ve sorumluluk",
+        "Vicdan: yargılayan iç ses"
+      ],
+      "say": "Ahlak, bir toplumda kabul gören davranış kurallarıdır; etik ise bu kuralları sorgulayan felsefe dalıdır. Erdem iyiyi kararlı biçimde yapma eğilimidir. Özgürlük kendi iradenle seçebilmek, sorumluluk ise seçimlerinin sonuçlarını üstlenmektir. Vicdan da kimse görmese bile davranışını yargılayan iç sesindir."
+    },
+    {
+      "type": "compare",
+      "title": "Evrensel ahlak yasası",
+      "left": {
+        "label": "Kabul edenler",
+        "items": [
+          "Sokrates: erdem bilgidir",
+          "Farabi: erdemli toplum ve mutluluk",
+          "Kant: ödev, koşulsuz buyruk",
+          "Mill: en çok kişinin en büyük mutluluğu"
+        ]
+      },
+      "right": {
+        "label": "Kabul etmeyenler",
+        "items": [
+          "Epiküros: kişisel haz",
+          "Hobbes: istek, korku, sözleşme",
+          "Stirner: bencillik",
+          "Bentham: nicel haz hesabı"
+        ]
+      },
+      "say": "Sokrates, Farabi, Kant ve Mill herkes için geçerli bir ahlak yasasının mümkün olduğunu savunur. Epiküros, Hobbes, Stirner ve Bentham ise iyiyi kişiye ya da duruma bağlar. Mill ile Bentham ikisi de faydacıdır ama farklı gruptadır; Mill hazlar arasında nitelik farkı gözetir, Bentham nicel hesap yapar."
+    },
+    {
+      "type": "bullets",
+      "title": "Tasavvufta ahlak",
+      "items": [
+        "Nefsi terbiye, iç arınma",
+        "Mevlana: sevgi ve hoşgörü",
+        "Yunus Emre: gönül kırmamak",
+        "Hacı Bektaş Veli: eline, diline, beline sahip ol"
+      ],
+      "say": "Tasavvuf, insanın nefsini terbiye ederek güzel ahlakla olgunlaşmasını amaçlar. Mevlana sevgiyi ve hoşgörüyü, Yunus Emre gönül kırmamayı öne çıkarır. Hacı Bektaş Veli'ye dayandırılan eline, diline, beline sahip ol öğüdü ise dürüstlüğü ve ölçülülüğü özetler."
+    },
+    {
+      "type": "bullets",
+      "title": "İnsan özgür müdür?",
+      "items": [
+        "Determinizm: her şey nedenlere bağlı",
+        "Spinoza: nedenleri bilmediğimiz için özgür sanırız",
+        "Sartre: insan özgür olmaya mahkûm",
+        "Kant: aklın kendi yasasına uyması",
+        "Özgürlük yoksa sorumluluk yok"
+      ],
+      "say": "Determinizme göre her olay nedenlere bağlıdır; Spinoza insanların nedenleri bilmedikleri için kendilerini özgür sandığını söyler. Sartre ise insanın özgür olmaya mahkûm olduğunu savunur. Kant'a göre özgürlük aklın kendi koyduğu yasaya uymasıdır. Unutma, özgürce yapılmayan eylemden sorumluluk doğmaz."
+    },
+    {
+      "type": "example",
+      "title": "Dijital ikilem",
+      "q": "Arkadaşının komik fotoğrafını izinsiz paylaşırsan çok beğeni alacaksın. Kant ne der?",
+      "a": "Bu ilke herkes için yasa olamaz, arkadaşını araç yapar → paylaşma",
+      "say": "Kant'a göre önce şunu sor: Herkes başkalarının fotoğrafını izinsiz paylaşsa ne olurdu? Kimse kimseye güvenemezdi; bu ilke genel bir yasa olamaz. Ayrıca arkadaşını beğeni toplamak için bir araç olarak kullanırsın. Bu yüzden paylaşmak ahlaka aykırıdır."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Ahlak yaşanır, etik sorgular",
+        "Kabul edenler: Sokrates, Farabi, Kant, Mill",
+        "Etmeyenler: Epiküros, Hobbes, Stirner, Bentham",
+        "Determinizm, indeterminizm, otonomi",
+        "Dijital davranışlar da sorumluluk doğurur"
+      ],
+      "say": "Özetleyelim: Evrensel ahlak yasasını Sokrates, Farabi, Kant ve Mill kabul eder; Epiküros, Hobbes, Stirner ve Bentham etmez. Özgürlük ve sorumluluk birbirini gerektirir ve bu, ekranın arkasında da geçerlidir. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "fel-10-u6",
+  "id": "fel-sanat-felsefesi",
+  "title": "Estetik ve Sanat Felsefesi",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Estetik ile sanat felsefesinin konusunu, hoş ile güzel arasındaki farkı, sanatı taklit, yaratım ve oyun olarak açıklayan kuramları ve güzelliğin öznel mi nesnel mi olduğu tartışmasını öğreneceksin.",
+  "goals": [
+    "Estetik, hoş, güzellik, sanat ve sanat eseri kavramlarını açıklar; estetik ile sanat felsefesini ayırt eder.",
+    "Bir sanatçının ifadesinde taklit, yaratım ya da oyun kuramını belirler.",
+    "Güzelliğin öznel mi nesnel mi olduğuna ilişkin görüşleri karşılaştırır.",
+    "Kant'ın estetik yargıya ilişkin görüşünü örnekler üzerinden yorumlar."
+  ],
+  "outcomes": [
+    {
+      "code": "FEL.10.6.1",
+      "text": "Estetik ve sanat felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+    }
+  ],
+  "basis": "Temel Kabuller: sanatın insanın duygu ve düşüncelerini yansıtan bir eylem olduğu ve sanatın farklı alanları bulunduğu bilinir kabul edilir.",
+  "sections": [
+    {
+      "h": "Konusu ve temel kavramlar",
+      "body": "**Estetik**, güzeli ve güzelin duyularla algılanıp beğenilmesini inceleyen felsefe dalıdır. Adı Yunanca aisthesis (duyum, algı) sözcüğünden gelir; 18. yüzyılda **Baumgarten** estetiği bu adla bağımsız bir alan olarak tanımlamıştır. **Sanat felsefesi** ise sanatın ne olduğunu, sanat eserini ve sanatçıyı inceler. Estetik doğadaki güzelliği de kapsar; sanat felsefesi insan yapımı eserlere odaklanır.\n\n- **Sanat:** İnsanın duygu, düşünce ve hayal gücünü estetik bir biçimde ifade etme etkinliği.\n- **Sanat eseri:** İnsan yapımı, özgün, estetik değer taşıyan ve sanatçının bakışını yansıtan ürün.\n- **Hoş:** Kişisel, duyusal bir hoşlanma. \"Bu limonata tam bana göre.\" derken başkasından aynı beğeniyi beklemeyiz.\n- **Güzel:** **Kant**'a göre çıkarsız bir beğenidir ve genel geçerlik iddia eder: \"Bu tablo güzel.\" diyen, başkalarının da katılmasını bekler."
+    },
+    {
+      "h": "Sanat nedir? Üç kuram",
+      "body": "- **Taklit olarak sanat:** **Platon**'a göre duyusal nesneler ideaların kopyasıdır; bir resim ise bu kopyanın kopyasıdır, bu yüzden hakikatten iki kat uzaktır. **Aristoteles** de sanatı taklit (mimesis) olarak görür, ama değerini yükseltir: Sanat olanı değil, olabilecek olanı gösterir. Tragedya izleyicide acıma ve korku uyandırarak bir arınma (**katarsis**) sağlar.\n- **Yaratım olarak sanat:** Sanatçı doğayı kopyalamaz, özgün hayal gücüyle yeni bir dünya kurar. **Kant**'a göre güzel sanat, sanata kuralı veren doğuştan yetenek olan **dehanın** ürünüdür.\n- **Oyun olarak sanat:** **Schiller**'e göre insandaki duyusal dürtü ile biçim dürtüsü **oyun dürtüsünde** uzlaşır. Sanat, hiçbir zorunluluk ve çıkar gözetmeden yapılan, haz veren özgür bir oyundur.\n\n> Etkinlik: Masadaki bir vazoyu önce olduğu gibi kopyala, sonra hiç görmediğin bir vazoyu hayal ederek çiz. Birincisi taklit, ikincisi yaratım kuramına daha yakındır."
+    },
+    {
+      "h": "Güzellik öznel mi, nesnel mi?",
+      "body": "Bir şeyi güzel yapan, nesnenin kendisindeki nitelikler midir (içsel: oran, uyum, simetri), yoksa ona bakan kişinin beğenisi midir (dışsal)? **Nesnelciler** güzelliği nesnede, **öznelciler** izleyicide arar. Bu soru, ortak estetik yargıların mümkün olup olmadığı problemine bağlanır.\n\n- **Platon:** Güzel ideası değişmezdir; güzellik iyilik ve hakikatle iç içedir.\n- **Baumgarten:** Güzellik duyusal bilginin yetkinliğidir.\n- **Kant:** Güzellik yargısı bir hazza dayanır ama çıkarsızdır ve herkesin onayını bekler; yani öznel olduğu hâlde genel geçerlik iddia eder. Fırtınalı bir deniz ya da sonsuz bir gökyüzü karşısında duyduğumuz, ölçüleri aşan duyguya ise **yüce** der.\n- **Croce:** Sanat sezgi ve ifadedir; güzellik, bir sezginin başarıyla ifade edilmesidir."
+    },
+    {
+      "h": "Metin ve bağlam: Görme biçimleri",
+      "body": "John Berger, Görme Biçimleri'nde bir eseri görme biçimimizin bildiklerimizden ve inandıklarımızdan etkilendiğini söyler. Bir müzede asılı bir tablo, bir reklam afişine basıldığında farklı bir anlam kazanır.\n\nBir ebru ya da minyatür sergisini gezdiğini düşün. Ebrudaki renk akışını herkes beğenecek mi? Minyatürdeki perspektifsiz çizim bir eksiklik mi, yoksa bilinçli bir bakış biçimi mi? Bu sorular, estetik yargının ne kadar kişisel, ne kadar ortak olduğunu tartışmanın kapısını açar.\n\n> TYT'de nasıl sorulur? Bir sanatçının sözü verilir ve hangi kurama uyduğu sorulur. \"Doğayı yansıtmak\" taklidi, \"hayal gücüyle yeni bir dünya kurmak\" yaratımı, \"zorunluluk olmadan özgürce oynamak\" oyunu gösterir."
+    }
+  ],
+  "keyPoints": [
+    "Estetik güzeli inceler (doğadaki güzellik dâhil); sanat felsefesi sanatı ve sanat eserini inceler.",
+    "Baumgarten estetiği bağımsız bir alan olarak adlandırdı (aisthesis: duyum, algı).",
+    "Kant: hoş kişisel ve duyusaldır; güzel çıkarsız beğeni ve genel geçerlik iddiası taşır.",
+    "Taklit: Platon kopyanın kopyası; Aristoteles olabilecek olanı gösterme ve katarsis.",
+    "Yaratım: sanatçının özgün hayal gücü; Kant'ta deha.",
+    "Oyun: Schiller, oyun dürtüsü; zorunluluksuz, özgür ve haz veren etkinlik.",
+    "Güzellik problemi: içsel (nesnel) ve dışsal (öznel) nitelikler.",
+    "Croce: sanat sezgi ve ifadedir."
+  ],
+  "pitfalls": [
+    "Platon ile Aristoteles'in taklit anlayışını eşitlemek: Platon taklidi küçümser, Aristoteles ona olabilecek olanı gösterme ve katarsis değeri verir.",
+    "Hoş ile güzeli karıştırmak: \"bana göre\" denen kişisel duyusal beğeni hoş, herkesin onayını bekleyen yargı güzeldir.",
+    "Kant'ın estetiğini tamamen öznel ya da tamamen nesnel saymak: Kant'ta güzellik yargısı öznel bir hazza dayanır ama genel geçerlik iddia eder.",
+    "Yaratım ile oyunu karıştırmak: yaratımda vurgu özgün hayal gücü, oyunda vurgu zorunluluksuz özgür etkinliktir."
+  ],
+  "examples": [
+    {
+      "q": "Bir resim dersinde Ece masadaki vazoyu bütün ayrıntılarıyla olduğu gibi çiziyor. Mert ise hiç var olmamış, kanatları olan bir vazo hayal edip çiziyor. İki çizim hangi sanat kuramlarıyla ilişkilendirilebilir?",
+      "a": "1. Ece gördüğünü olduğu gibi yansıtıyor: **taklit** kuramı. Platon'a göre bu çizim, kendisi de ideanın kopyası olan vazonun kopyasıdır.\n2. Mert doğada karşılığı olmayan bir biçimi hayal gücüyle kuruyor: **yaratım** kuramı.\n\nİki çizim de sanat eseri olabilir; kuramlar sanatın neyi amaçladığına farklı cevaplar verir."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir besteci röportajında şöyle diyor: \"Beste yaparken ne para ne ün düşünürüm. Hiçbir zorunluluk yokken seslerle oynar, bundan haz alırım. Benim için müzik, bir çocuğun oyunu kadar ciddi ve özgür bir etkinliktir.\" Bestecinin sözleri en çok hangi görüşle uyuşmaktadır?",
+      "choices": [
+        "Sanat, doğadaki nesnelerin olduğu gibi taklididir.",
+        "Sanat, ideaların kopyası olan nesnelerin kopyasıdır.",
+        "Sanat, izleyiciyi acıma ve korku yoluyla arındırır.",
+        "Sanat, kutsal olana yönelen bir ibadettir.",
+        "Sanat, zorunluluk ve çıkar gözetmeden yapılan özgür bir oyundur."
+      ],
+      "answer": 4,
+      "why": "Besteci çıkar gözetmediğini, zorunluluk olmadan seslerle oynadığını ve haz aldığını söylüyor; bu, Schiller'in oyun olarak sanat kuramıdır. A ve B taklit kuramını, C Aristoteles'in katarsis düşüncesini anlatır."
+    },
+    {
+      "q": "Kant'ın ayrımına göre aşağıdaki yargılardan hangisi \"güzel\" hakkında değil, \"hoş\" hakkında verilmiş bir yargıdır?",
+      "choices": [
+        "Bu senfoni, dinleyen herkesin beğenmesi gereken bir uyuma sahip.",
+        "Bu tablo, hiçbir çıkar gözetmeden bakıldığında bile insanı etkiliyor.",
+        "Bu köprünün mimarisi herkesçe güzel bulunmayı hak ediyor.",
+        "Bu limonata tam benim damak tadıma göre.",
+        "Bu şiir, okuyan herkesin takdir etmesi gereken bir incelikte."
+      ],
+      "answer": 3,
+      "why": "\"Tam benim damak tadıma göre\" yargısı kişisel ve duyusal bir hoşlanmadır; başkasından aynı beğeniyi beklemez. Bu, Kant'a göre hoştur. Diğer yargılar çıkarsızlık ya da herkesin onayını bekleme, yani güzel yargısının özelliklerini taşır."
+    },
+    {
+      "q": "Bir ebru sergisinde iki arkadaş konuşuyor.\n\nAli: \"Bu ebrudaki renk uyumu ve denge, kim bakarsa baksın güzeldir. Güzellik eserin kendisindedir.\"\n\nDeniz: \"Bana hiçbir şey hissettirmiyor. Güzellik bakanın gözündedir; birinin güzel bulduğunu öteki çirkin bulabilir.\"\n\nBu konuşmayla ilgili aşağıdakilerden hangisi doğrudur?",
+      "choices": [
+        "İkisi de güzelliği izleyicinin beğenisine bağlamaktadır.",
+        "Ali öznelci, Deniz nesnelci bir tutum sergilemektedir.",
+        "Ali güzelliği nesnenin içsel niteliklerinde gören nesnelci, Deniz izleyicinin beğenisine bağlayan öznelci bir tutum sergilemektedir.",
+        "İkisi de sanatın taklit olduğunu savunmaktadır.",
+        "Deniz, Kant'ın genel geçerlik iddiasını savunmaktadır."
+      ],
+      "answer": 2,
+      "why": "Ali güzelliği eserdeki uyum ve dengeye, yani içsel niteliklere bağlıyor: nesnelci. Deniz güzelliği bakan kişiye bağlıyor: öznelci. Deniz herkesin aynı yargıya katılmasını beklemediği için Kant'ın genel geçerlik iddiasını savunmuyor."
+    },
+    {
+      "q": "Bir botanikçi, kırda gördüğü bir çiçeği hiçbir bilimsel ya da maddi amaç gütmeden seyrederek hoşlanıyor. \"Bu çiçek güzel.\" diyor ve bu yargısını başkalarının da paylaşması gerektiğini düşünüyor. Botanikçinin yargısı Kant'ın estetik yargıya yüklediği hangi özellikleri taşımaktadır?",
+      "choices": [
+        "Çıkarsız hoşlanma ve genel geçerlik iddiası",
+        "Taklit ve katarsis",
+        "Kişisel duyusal haz ve göreceli beğeni",
+        "Yararlılık ve işlevsellik",
+        "Deney ve gözleme dayalı kanıtlanabilirlik"
+      ],
+      "answer": 0,
+      "why": "Botanikçi çiçeğe hiçbir amaç gütmeden bakıyor (çıkarsızlık) ve yargısının başkalarınca da paylaşılmasını bekliyor (genel geçerlik). Kant'a göre güzellik yargısının iki temel özelliği budur. C seçeneği hoşun özelliğidir."
+    },
+    {
+      "q": "Aşağıdakilerden hangisi bir sanat eserinin özelliklerinden biri değildir?",
+      "choices": [
+        "İnsan tarafından ortaya konmuştur.",
+        "Doğada kendiliğinden oluşmuş olabilir.",
+        "Estetik bir değer taşır.",
+        "Özgün ve biriciktir.",
+        "Sanatçının duygu ve düşüncelerini yansıtır."
+      ],
+      "answer": 1,
+      "why": "Sanat eseri insan yapımıdır; doğada kendiliğinden oluşmuş bir kaya ya da gün batımı güzel olabilir ve estetiğin konusu olabilir, ama sanat eseri değildir. Diğer seçenekler sanat eserinin özellikleridir."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Estetik ve Sanat Felsefesi",
+      "subtitle": "Güzel nedir, sanat nedir?",
+      "say": "Merhaba! Bu derste estetik ile sanat felsefesinin neyi incelediğini, hoş ile güzel arasındaki farkı ve sanatı açıklayan üç kuramı öğreneceğiz. Son olarak güzelliğin nesnede mi, yoksa bakanın gözünde mi olduğunu tartışacağız."
+    },
+    {
+      "type": "bullets",
+      "title": "Temel kavramlar",
+      "items": [
+        "Estetik: güzeli inceler",
+        "Sanat felsefesi: sanatı ve eseri inceler",
+        "Baumgarten: estetiği adlandırdı",
+        "Hoş: kişisel, duyusal",
+        "Güzel: çıkarsız, genel geçerlik iddiası"
+      ],
+      "say": "Estetik güzeli ve beğeniyi inceler, doğadaki güzelliği de kapsar. Sanat felsefesi ise sanat eserine ve sanatçıya odaklanır. Kant'a göre hoş kişiseldir; bir limonatayı bana göre diye beğenirsin. Güzel ise çıkarsız bir beğenidir ve başkalarının da katılmasını bekler."
+    },
+    {
+      "type": "compare",
+      "title": "Taklit mi, yaratım mı?",
+      "left": {
+        "label": "Taklit",
+        "items": [
+          "Platon: kopyanın kopyası",
+          "Aristoteles: olabilecek olanı gösterir",
+          "Katarsis: arınma"
+        ]
+      },
+      "right": {
+        "label": "Yaratım",
+        "items": [
+          "Sanatçının özgün hayal gücü",
+          "Yeni bir dünya kurar",
+          "Kant: dehanın ürünü"
+        ]
+      },
+      "say": "Platon'a göre resim, ideanın kopyası olan nesnenin kopyasıdır. Aristoteles de sanatı taklit sayar ama ona değer verir: Sanat olabilecek olanı gösterir ve izleyiciyi arındırır. Yaratım kuramında ise sanatçı doğayı kopyalamaz, hayal gücüyle yeni bir dünya kurar."
+    },
+    {
+      "type": "bullets",
+      "title": "Oyun olarak sanat",
+      "items": [
+        "Schiller: oyun dürtüsü",
+        "Duyusal dürtü ile biçim dürtüsü uzlaşır",
+        "Zorunluluk ve çıkar yok",
+        "Özgür ve haz veren etkinlik"
+      ],
+      "say": "Schiller'e göre insanda duyusal bir dürtü ile biçim veren bir dürtü vardır ve ikisi oyun dürtüsünde uzlaşır. Sanat, tıpkı oyun gibi, hiçbir zorunluluk ve çıkar gözetmeden yapılan, haz veren özgür bir etkinliktir."
+    },
+    {
+      "type": "bullets",
+      "title": "Güzellik problemi",
+      "items": [
+        "Nesnelci: güzellik nesnede",
+        "Öznelci: güzellik bakanda",
+        "Platon: güzel ideası",
+        "Kant: öznel ama genel geçer",
+        "Croce: sezgi ve ifade"
+      ],
+      "say": "Nesnelcilere göre güzellik oran ve uyum gibi nesnenin kendi niteliklerindedir; öznelcilere göre ise bakan kişinin beğenisindedir. Platon değişmez bir güzel ideası kabul eder. Kant'ın güzellik yargısı öznel bir hazza dayanır ama herkesin onayını bekler. Croce'ye göre ise sanat sezgi ve ifadedir."
+    },
+    {
+      "type": "example",
+      "title": "Hangi kuram?",
+      "q": "Bir ressam: \"Doğayı olduğu gibi kopyalamıyorum; olabilecek olanı gösteriyorum.\"",
+      "a": "Taklit, ama olabilecek olanı gösteren taklit → Aristoteles",
+      "say": "Ressam doğayı yansıttığını kabul ediyor, ama yalnızca olanı değil olabilecek olanı gösterdiğini söylüyor. Bu, Aristoteles'in taklit anlayışıdır. Platon'dan farkı, taklidi küçümsememesi ve ona bir değer vermesidir."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Hoş kişisel, güzel genel geçerlik iddialı",
+        "Taklit: Platon ve Aristoteles",
+        "Yaratım: hayal gücü, deha",
+        "Oyun: Schiller",
+        "Güzellik: öznel mi, nesnel mi?"
+      ],
+      "say": "Özetleyelim: Kant'a göre hoş kişiseldir, güzel ise herkesin onayını bekler. Sanatı taklit, yaratım ve oyun olarak açıklayan üç kuram vardır. Güzelliğin nesnede mi bakanda mı olduğu ise ortak estetik yargıların imkânı sorusuna bağlanır. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "fel-10-u7",
+  "id": "fel-siyaset-felsefesi",
+  "title": "Siyaset Felsefesi: Devlet, İktidar, Meşruiyet ve İdeal Düzen",
+  "minutes": 50,
+  "level": 2,
+  "freq": 3,
+  "summary": "Siyaset felsefesinin temel kavramlarını, devletin kökenine ilişkin görüşleri, iktidarın meşruiyetinin kaynaklarını, Orhon Yazıtları ve Kutadgu Bilig'deki yönetim anlayışını ve ütopya ile distopyayı öğreneceksin.",
+  "goals": [
+    "Adalet, eşitlik, özgürlük, iktidar ve meşruiyet kavramları arasındaki ilişkiyi açıklar.",
+    "Devletin kökenine ilişkin Aristoteles, İbn Haldun ve toplum sözleşmesi görüşlerini karşılaştırır.",
+    "Bir metinden iktidarın meşruiyet kaynağını çıkarır.",
+    "Ütopya ile distopyayı ayırt eder; Platon, Farabi ve More'un ideal düzen tasarılarını karşılaştırır."
+  ],
+  "outcomes": [
+    {
+      "code": "FEL.10.7.1",
+      "text": "Siyaset felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Konusu ve temel kavramlar",
+      "body": "Siyaset felsefesi, devletin ne olduğunu, iktidarın kaynağını ve nasıl bir düzende yaşamamız gerektiğini sorgular.\n\n- **Devlet:** Belirli bir toprak üzerinde egemenliği olan siyasi örgüt.\n- **Toplum / birey:** Bir arada yaşayan insanlar ve onların her biri.\n- **İktidar:** Başkalarının davranışlarını yönlendirebilme gücü.\n- **Meşruiyet:** İktidarın yönetilenlerce haklı ve kabul edilebilir görülmesi.\n- **Adalet:** Herkese hakkını vermek. **Eşitlik:** Hak ve fırsatlarda ayrım yapılmaması. **Özgürlük:** Bireyin kendi tercihini yapabilmesi.\n- **Ütopya:** İdeal bir toplum düzeni tasarısı.\n\nÖzgürlük ile eşitlik zaman zaman çatışabilir: Sınırsız özgürlük eşitsizliği büyütebilir, katı eşitlik özgürlüğü daraltabilir. Adalet, bu iki değeri dengeleme çabasıdır."
+    },
+    {
+      "h": "Devletin kökeni",
+      "body": "İnsanlar neden devlet kurar? Düzen, güvenlik ve birlikte yaşama zorunluluğu en sık verilen cevaplardır.\n\n- **Aristoteles:** İnsan doğası gereği politik (toplumsal) bir varlıktır; devlet de doğal bir oluşumdur.\n- **İbn Haldun:** Mukaddime'de devletin, ortak dayanışma bilinci olan **asabiyet** ile kurulduğunu söyler. Devletler doğar, büyür ve asabiyet zayıfladıkça çöker.\n- **Hobbes:** Doğa durumunda herkesin herkese karşı savaşı vardır. İnsanlar güvenlik için haklarını bir sözleşmeyle mutlak bir egemene devreder.\n- **Locke:** Doğa durumunda da insanların yaşam, özgürlük ve mülkiyet hakları vardır. Devlet bu hakları korumak için halkın rızasıyla kurulur; hakları çiğneyen yönetime direnilebilir.\n- **Rousseau:** Egemenlik halkındır; yasalar ortak iyiyi amaçlayan **genel iradenin** ifadesidir."
+    },
+    {
+      "h": "İktidarın meşruiyeti: Kut ve adalet",
+      "body": "İktidar meşruiyetini güçten, ilahi bir kaynaktan, halkın rızasından ya da hukuktan alabilir.\n\n**Orhon Yazıtları**'nda (8. yüzyıl) kağan, yönetme yetkisi olan **kutu** Tanrı'dan aldığını belirtir. Ama kut koşulsuz değildir: Bilge Kağan aç halkı doyurduğunu, yoksulu zengin ettiğini, az olan halkı çoğalttığını anlatarak yönetimini halka karşı görevleriyle de temellendirir.\n\nYusuf Has Hacib'in **Kutadgu Bilig**'inde (1069-1070) dört sembolik kişi yönetimin dayanaklarını temsil eder:\n\n| Kişi | Temsil ettiği değer |\n| --- | --- |\n| Kün Togdı (hükümdar) | Adalet, kanun |\n| Ay Toldı (vezir) | Kut, devlet |\n| Ögdülmiş (vezirin oğlu) | Akıl |\n| Odgurmış (derviş) | Akıbet, kanaat |"
+    },
+    {
+      "h": "İdeal düzen: Ütopya ve distopya",
+      "body": "**Ütopya** sözcüğü Thomas More'un 1516'da yazdığı Ütopya adlı eserden gelir ve \"var olmayan yer\" anlamını taşır. Ütopya ideal bir düzen tasarlar; **distopya** ise baskı ve denetimin egemen olduğu karamsar bir geleceği anlatarak uyarır.\n\n- **Platon, Devlet:** Toplum işbölümüyle düzenlenir; yönetici bilgeliğe ulaşmış filozoftur.\n- **Farabi, El-Medinetü'l-Fâzıla:** Erdemli şehirde insanlar mutluluğa ulaşmak için yardımlaşır; başkan bilge ve erdemlidir.\n- **More, Ütopya:** Özel mülkiyetin olmadığı, herkesin çalıştığı bir ada.\n\n> Not: Marx da sınıfsız bir toplum öngörmüştür, ama kendi kuramını ütopya olarak değil, tarihin bilimsel çözümlemesi olarak görür.\n\nBağlam: Yapay zekânın insanların ne okuyacağına, kiminle konuşacağına karar verdiği bir gelecek öyküsü, bugünkü eğilimlerin tehlikesine dikkat çeken bir distopyadır."
+    },
+    {
+      "h": "Metin inceleme: Hobbes",
+      "body": "Hobbes'un Leviathan'daki görüşünü kendi cümlelerimizle özetleyelim:\n\n- P1: Doğa durumunda herkes her şey üzerinde hak iddia eder ve kimse güvende değildir.\n- P2: İnsan her şeyden önce kendi canını korumak ister.\n- C: Bu yüzden insanlar haklarını, barışı sağlayacak güçlü bir egemene devretmek üzere sözleşme yapar.\n\nKavramlar: devlet, iktidar, güvenlik. Problem: devletin kökeni."
+    }
+  ],
+  "keyPoints": [
+    "Sekiz kavram: adalet, birey, devlet, eşitlik, iktidar, özgürlük, toplum, ütopya; meşruiyet iktidarın haklı ve kabul edilebilir görülmesidir.",
+    "Aristoteles: insan politik bir varlıktır, devlet doğaldır.",
+    "İbn Haldun: asabiyet; devletler doğar, büyür, çöker.",
+    "Hobbes: herkesin herkese karşı savaşı, mutlak egemen; Locke: doğal haklar, rıza; Rousseau: genel irade.",
+    "Meşruiyet kaynakları: güç, ilahi kaynak, halkın rızası, hukuk.",
+    "Orhon Yazıtları: kut Tanrı'dan gelir ama kağan halka karşı görevlerini yerine getirmelidir.",
+    "Kutadgu Bilig: Kün Togdı adalet, Ay Toldı kut, Ögdülmiş akıl, Odgurmış akıbet.",
+    "Ütopya (More, 1516: var olmayan yer) ideal düzeni, distopya karamsar bir geleceği anlatır.",
+    "Platon ve Farabi: ideal devleti bilge ve erdemli yönetici yönetir."
+  ],
+  "pitfalls": [
+    "Hobbes ile Locke'u karıştırmak: mutlak egemen Hobbes'ta, devredilemez haklar ve rıza Locke'tadır.",
+    "Aristoteles'i toplum sözleşmesi kuramcısı sanmak: Aristoteles'e göre devlet sözleşmeyle değil, doğal olarak oluşur.",
+    "Kutadgu Bilig'deki kişileri ve değerleri karıştırmak: hükümdar Kün Togdı adaleti, vezir Ay Toldı kutu temsil eder.",
+    "Ütopya ile distopyayı karıştırmak: ütopya ideal olanı tasarlar, distopya kötü bir geleceğe karşı uyarır."
+  ],
+  "examples": [
+    {
+      "q": "Büyük bir depremin ardından bir kasabada elektrik ve iletişim kesiliyor; ilk günlerde marketler yağmalanıyor, herkes kendi derdine düşüyor. Bir hafta sonra halk toplanıp bir kriz kurulu seçiyor, kurula yardımları dağıtma ve kuralları uygulatma yetkisi veriyor. Bu süreç Hobbes ve Locke açısından nasıl yorumlanabilir?",
+      "a": "1. Düzenin çöktüğü ilk günler, Hobbes'un doğa durumuna benziyor: Güvensizlik ve herkesin kendi çıkarını koruma çabası.\n2. Halkın bir yönetime yetki vermesi **toplum sözleşmesi** fikrini gösterir.\n3. **Hobbes** açısından halk güvenlik için kurula geniş, sorgulanamaz bir yetki devretmelidir.\n4. **Locke** açısından ise kurul yetkisini halkın rızasından alır; temel hakları çiğnerse halk yetkiyi geri alabilir."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir gemi kazasından sonra ıssız bir adaya düşen yolcular ilk günden itibaren birlikte barınak kuruyor, işleri paylaşıyor ve ortak kararlar alıyor. Grubun en yaşlısı şöyle diyor: \"İnsan zaten tek başına yaşayamaz. Bir arada yaşamak ve bu yaşamı düzenlemek doğamızda var.\" Bu sözler devletin kökenine ilişkin hangi filozofun görüşüyle örtüşür?",
+      "choices": [
+        "Aristoteles",
+        "Hobbes",
+        "Rousseau",
+        "Thomas More",
+        "Max Stirner"
+      ],
+      "answer": 0,
+      "why": "İnsanın doğası gereği toplumsal ve politik bir varlık olduğu, siyasal düzenin de bu doğadan kendiliğinden doğduğu görüşü Aristoteles'e aittir. Hobbes ve Rousseau devleti bir sözleşmeye dayandırır."
+    },
+    {
+      "q": "Bir tartışma programında iki konuk devletin kökenini Hobbes ve Locke'a dayanarak tartışıyor. Bu iki filozofun görüşleri arasındaki fark aşağıdakilerin hangisinde doğru verilmiştir?",
+      "choices": [
+        "Hobbes doğa durumunu barış ve uyum içinde görür; Locke ise herkesin herkese karşı savaşı olarak görür.",
+        "Locke mutlak bir egemeni savunur; Hobbes ise yönetime direnme hakkını savunur.",
+        "Hobbes'a göre insanlar güvenlik için haklarını mutlak bir egemene devreder; Locke'a göre yaşam, özgürlük ve mülkiyet hakları korunmalıdır ve yönetim halkın rızasına dayanır.",
+        "İkisine göre de devlet sözleşmeyle değil, doğal olarak ortaya çıkar.",
+        "Hobbes genel iradeyi, Locke ise asabiyeti devletin temeli sayar."
+      ],
+      "answer": 2,
+      "why": "Hobbes güvenlik için mutlak egemeni savunur; Locke ise doğal hakları ve yönetimin rızaya dayanmasını savunur. A ve B iki filozofu ters çevirmiştir; genel irade Rousseau'ya, asabiyet İbn Haldun'a aittir."
+    },
+    {
+      "q": "Orhon Yazıtları'nda Bilge Kağan, yönetme yetkisi olan kutu Tanrı'nın verdiğini söyler. Ardından aç halkı doyurduğunu, yoksul halkı zengin ettiğini, az olan halkı çoğalttığını anlatır. Bu anlatıma göre kağanın iktidarının meşruiyeti neye dayanmaktadır?",
+      "choices": [
+        "Yalnızca askerî güce",
+        "Halkın seçimle verdiği yetkiye",
+        "Yazılı bir anayasaya",
+        "Yalnızca soyunun üstünlüğüne",
+        "Hem Tanrı'nın verdiği kuta hem de kağanın halka karşı görevlerini yerine getirmesine"
+      ],
+      "answer": 4,
+      "why": "Metin iki dayanak gösteriyor: kutun Tanrı'dan gelmesi ve kağanın halkı doyurma, zenginleştirme, çoğaltma gibi görevlerini yerine getirmesi. Seçim, anayasa ya da yalnızca güç metinde yer almaz."
+    },
+    {
+      "q": "Bir öyküde yapay zekâ, insanların ne okuyacağına, kiminle konuşacağına ve hangi işi yapacağına karar veriyor. İnsanlar dışarıdan mutlu görünüyor ama hiçbir şeyi kendileri seçemiyor. Yazar bu öyküyle bugünkü teknolojik eğilimlerin tehlikelerine dikkat çekmek istiyor. Bu öykü aşağıdakilerden hangisine örnektir?",
+      "choices": [
+        "Ütopya",
+        "Distopya",
+        "Toplum sözleşmesi",
+        "Erdemli şehir",
+        "Doğa durumu"
+      ],
+      "answer": 1,
+      "why": "Baskı ve denetimin egemen olduğu, özgürlüğün ortadan kalktığı karamsar bir geleceği anlatarak uyarmak distopyanın özelliğidir. Ütopya ve erdemli şehir ideal bir düzeni tasarlar."
+    },
+    {
+      "q": "Platon'un Devlet'i ile Farabi'nin El-Medinetü'l-Fâzıla'sının ortak yönü aşağıdakilerden hangisidir?",
+      "choices": [
+        "Devletin bir toplum sözleşmesiyle kurulduğunu savunmaları",
+        "Yöneticilerin halk tarafından seçimle belirlenmesi gerektiğini savunmaları",
+        "Devletsiz bir toplum düzenini savunmaları",
+        "İdeal toplumun bilge ve erdemli bir yönetici tarafından yönetilmesi gerektiğini savunmaları",
+        "Teknolojinin insanları denetlediği karamsar bir gelecek anlatmaları"
+      ],
+      "answer": 3,
+      "why": "Platon'da filozof yönetici, Farabi'de bilge ve erdemli başkan ideal toplumu yönetir; ikisi de toplumun amacını adalet ve mutlulukla ilişkilendirir. Toplum sözleşmesi Hobbes, Locke ve Rousseau'ya; E seçeneği distopyaya aittir."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Siyaset Felsefesi",
+      "subtitle": "Devlet, iktidar ve ideal düzen",
+      "say": "Merhaba! Bu derste insanların neden devlet kurduğunu, bir iktidarın hangi durumda meşru sayıldığını ve filozofların hayal ettiği ideal toplum düzenlerini öğreneceğiz. Orhon Yazıtları'ndan Thomas More'a uzanan bir yolculuğa çıkıyoruz."
+    },
+    {
+      "type": "bullets",
+      "title": "Temel kavramlar",
+      "items": [
+        "Devlet, toplum, birey",
+        "İktidar: yönlendirme gücü",
+        "Meşruiyet: haklı ve kabul edilir olma",
+        "Adalet, eşitlik, özgürlük",
+        "Ütopya: ideal düzen tasarısı"
+      ],
+      "say": "İktidar başkalarının davranışlarını yönlendirebilme gücüdür; meşruiyet ise bu gücün yönetilenlerce haklı görülmesidir. Adalet herkese hakkını vermektir. Özgürlük ile eşitlik zaman zaman çatışabilir ve adalet bu iki değeri dengelemeye çalışır."
+    },
+    {
+      "type": "bullets",
+      "title": "Devletin kökeni",
+      "items": [
+        "Aristoteles: insan politik varlıktır",
+        "İbn Haldun: asabiyet",
+        "Hobbes: güvenlik için sözleşme",
+        "Locke: haklar ve rıza",
+        "Rousseau: genel irade"
+      ],
+      "say": "Aristoteles'e göre insan doğası gereği politik bir varlıktır ve devlet doğaldır. İbn Haldun devletin ortak dayanışma bilinciyle, yani asabiyetle kurulduğunu söyler. Hobbes, Locke ve Rousseau ise devleti insanların yaptığı bir sözleşmeye dayandırır."
+    },
+    {
+      "type": "compare",
+      "title": "Hobbes ve Locke",
+      "left": {
+        "label": "Hobbes",
+        "items": [
+          "Doğa durumu: herkesin herkese savaşı",
+          "Amaç: güvenlik",
+          "Haklar mutlak egemene devredilir"
+        ]
+      },
+      "right": {
+        "label": "Locke",
+        "items": [
+          "Doğa durumunda da haklar var",
+          "Yaşam, özgürlük, mülkiyet",
+          "Yönetim halkın rızasına dayanır"
+        ]
+      },
+      "say": "Hobbes'a göre doğa durumu herkesin herkese karşı savaşıdır; insanlar güvenlik için haklarını mutlak bir egemene devreder. Locke'a göre ise doğa durumunda da yaşam, özgürlük ve mülkiyet hakları vardır. Devlet bu hakları korumak için rızayla kurulur ve hakları çiğnerse halk ona direnebilir."
+    },
+    {
+      "type": "timeline",
+      "title": "İdeal düzen arayışı",
+      "items": [
+        {
+          "t": "MÖ 4. yüzyıl",
+          "d": "Platon, Devlet: filozof yönetici"
+        },
+        {
+          "t": "10. yüzyıl",
+          "d": "Farabi: erdemli şehir"
+        },
+        {
+          "t": "1069-1070",
+          "d": "Kutadgu Bilig: adalet ve kut"
+        },
+        {
+          "t": "1516",
+          "d": "More, Ütopya: var olmayan yer"
+        },
+        {
+          "t": "20. yüzyıl",
+          "d": "Distopya romanları"
+        }
+      ],
+      "say": "Platon ideal devleti bilge bir filozofun yönetmesini istedi; Farabi de erdemli şehrin başına bilge ve erdemli bir başkan koydu. Kutadgu Bilig adaleti ve kutu yönetimin dayanağı yaptı. Thomas More ütopya sözcüğünü kazandırdı; yirminci yüzyılda ise distopyalar karamsar gelecekleri anlattı."
+    },
+    {
+      "type": "example",
+      "title": "Meşruiyet nereden gelir?",
+      "q": "Bilge Kağan: kut Tanrı'dan geldi; aç halkı doyurdum, az halkı çoğalttım.",
+      "a": "Kut ve halka karşı görevler → çifte dayanak",
+      "say": "Bu anlatımda meşruiyetin iki dayanağı var. Birincisi kutun Tanrı tarafından verilmesi. İkincisi kağanın halkı doyurma ve çoğaltma gibi görevlerini yerine getirmesi. Yani kut, görevini yapmayan bir yönetici için koşulsuz bir güvence değildir."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Aristoteles: devlet doğaldır",
+        "Hobbes güvenlik, Locke rıza",
+        "Kut ve adalet: Orhon ve Kutadgu Bilig",
+        "Ütopya ideal, distopya uyarı"
+      ],
+      "say": "Özetleyelim: Devletin kökenini Aristoteles doğaya, İbn Haldun asabiyete, sözleşme kuramcıları insanların anlaşmasına bağlar. Türk siyaset düşüncesinde meşruiyet kut ve adaletle ilişkilidir. Ütopya ideal düzeni tasarlar, distopya ise kötü bir geleceğe karşı uyarır. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "fel-10-u8",
+  "id": "fel-din-felsefesi",
+  "title": "Din Felsefesi: Tanrı, Evren ve Ruh Üzerine Problemler",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Din felsefesini teolojiden ayırmayı, Tanrı'nın varlığına ilişkin dört görüşü, dört temel argümanı, evrenin ezelî mi yaratılmış mı olduğu tartışmasını ve ruhun ölümsüzlüğüne ilişkin görüşleri öğreneceksin.",
+  "goals": [
+    "Din felsefesi ile teolojinin benzer ve farklı yönlerini açıklar.",
+    "Teizm, deizm, panteizm ve ateizmi ayırt eder.",
+    "Bir paragraftaki argümanın teleolojik, kozmolojik, ontolojik ya da kötülük argümanı olduğunu belirler.",
+    "Evrenin ezelîliği ve ruhun ölümsüzlüğü tartışmalarında tarafları ve gerekçelerini karşılaştırır."
+  ],
+  "outcomes": [
+    {
+      "code": "FEL.10.8.1",
+      "text": "Din felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Din felsefesi ve teoloji",
+      "body": "Din felsefesi ile teoloji Tanrı, evren ve ruh gibi ortak konuları ele alır ve ikisi de akıl yürütmeden yararlanır. Fark yaklaşımdadır: **Teoloji** belli bir inancın içinden, onun ilkelerini temellendirip savunur. **Din felsefesi** ise belli bir dine bağlı kalmadan dinî kavram ve iddiaları akıl yoluyla, eleştirel biçimde sorgular.\n\n| Kavram | Kısa tanım |\n| --- | --- |\n| Din | Kutsal olana yönelik inanç, ibadet ve ahlak kuralları bütünü |\n| Tanrı | Evrenin yaratıcısı ve en yüce varlık olarak inanılan varlık |\n| İnanç | Bir şeyin doğru olduğunu kabul etme |\n| İman | Dinî ilkelere gönülden bağlanma ve onları doğrulama |\n| İbadet | İnanılan varlığa yönelik saygı ve bağlılık eylemleri |\n| Kutsal | Dokunulmaz ve yüce sayılan, saygı duyulan |\n| Vahiy | Tanrı'nın iradesini peygamber aracılığıyla bildirmesi |\n| Mucize | Doğa düzeninin olağan işleyişini aşan olağanüstü olay |"
+    },
+    {
+      "h": "Tanrı'nın varlığına ilişkin görüşler",
+      "body": "- **Teizm:** Tanrı evreni yaratmıştır ve onu yönetmeye devam eder; vahiy ve mucize kabul edilir.\n- **Deizm:** Tanrı evreni yaratmış, ama sonra onun işleyişine karışmaz. Vahiy ve mucize kabul edilmez; Tanrı'ya akılla ulaşılır.\n- **Panteizm:** Tanrı ile evren özdeştir. **Spinoza** \"Tanrı ya da doğa\" diyerek ikisini aynı tözün adları sayar.\n- **Ateizm:** Tanrı'nın varlığını kabul etmez.\n\n> Not: Agnostisizm, Tanrı'nın varlığının ya da yokluğunun bilinemeyeceğini savunur."
+    },
+    {
+      "h": "Tanrı'nın varlığına yönelik argümanlar",
+      "body": "- **Teleolojik (düzen) argüman:** Evrendeki düzen ve amaçlılık, bilinçli bir tasarımcıyı gösterir. Paley'e göre yerde bir saat bulan kişi onu bir saatçinin yaptığını düşünür.\n- **Kozmolojik (ilk neden) argüman:** Her şeyin bir nedeni vardır ve nedenler sonsuza kadar geriye gidemez; bir ilk neden olmalıdır. **Farabi** ve **İbn Sina**'ya göre varlığını başkasından alan mümkün varlıklar zinciri, varlığı kendinden olan **zorunlu varlıkta** son bulur.\n- **Ontolojik argüman:** Tanrı kavramından Tanrı'nın varlığına ulaşır. **Anselmus**'a göre \"kendisinden daha büyüğü düşünülemeyen varlık\" yalnızca zihinde olamaz. **Descartes**'a göre en yetkin varlık fikri var olmayı da içerir.\n- **Kötülük argümanı:** Her şeye gücü yeten, her şeyi bilen ve tümüyle iyi bir Tanrı ile dünyadaki kötülük bağdaşmaz; bu argüman Tanrı'nın varlığına karşı kullanılır. **Plantinga**'nın özgür irade savunması buna cevap verir."
+    },
+    {
+      "h": "Evren ve ruh",
+      "body": "**Evren ezelî midir, yaratılmış mı?** Farabi ve İbn Sina'ya göre evren Tanrı'dan zorunlu olarak taşar (sudur) ve zamansal bir başlangıcı yoktur. **Gazali**, Tehâfütü'l-Felâsife (Filozofların Tutarsızlığı) adlı eserinde bu görüşü eleştirir; evrenin yoktan yaratıldığını savunur. **İbn Rüşd** ise Tehâfütü't-Tehâfüt (Tutarsızlığın Tutarsızlığı) ile filozofları savunur. **Augustinus**'a göre Tanrı evreni zamanın içinde değil, zamanla birlikte yaratmıştır.\n\n**Ruh ölümsüz müdür?** **Platon** Phaidon'da ruhun ölümsüz olduğunu savunur. **İbn Sina**'nın \"uçan adam\" düşünce deneyinde boşlukta yaratılmış, hiçbir şey algılamayan bir insan bile kendi varlığının farkındadır; bu, ruhun bedenden ayrı olduğunu gösterir. **Epiküros**'a göre ise ruh atomlardan oluşur ve ölümle dağılır."
+    },
+    {
+      "h": "Metin inceleme: Plantinga",
+      "body": "Plantinga'nın Tanrı, Özgürlük ve Kötülük'teki görüşünü kendi cümlelerimizle özetleyelim:\n\n- P1: Özgür iradeye sahip varlıkların bulunduğu bir dünya, bulunmayan bir dünyadan daha değerlidir.\n- P2: Gerçekten özgür varlıklar kötüyü de seçebilir; Tanrı onları yalnızca iyiyi seçmeye zorlarsa özgür olmazlar.\n- C: Kötülüğün varlığı, her şeye gücü yeten ve iyi bir Tanrı'nın varlığıyla çelişmez.\n\n> Din felsefesi bir inancı dayatmaz ya da küçümsemez; farklı inançlara saygıyla gerekçeleri tartışır."
+    }
+  ],
+  "keyPoints": [
+    "Teoloji belli bir inancın içinden temellendirir; din felsefesi dine bağlı kalmadan akılla sorgular.",
+    "Sekiz kavram: din, ibadet, iman, inanç, kutsal, mucize, Tanrı, vahiy.",
+    "Teizm: yaratır ve yönetir; deizm: yaratır ama karışmaz; panteizm: Tanrı evrenle özdeş (Spinoza); ateizm: kabul etmez.",
+    "Teleolojik argüman: düzen ve tasarım (Paley'in saati).",
+    "Kozmolojik argüman: ilk neden; Farabi ve İbn Sina'da zorunlu varlık.",
+    "Ontolojik argüman: kavramdan varlığa (Anselmus, Descartes).",
+    "Kötülük argümanı Tanrı'nın varlığına karşıdır; Plantinga özgür irade savunmasıyla cevap verir.",
+    "Evrenin ezelîliği: Gazali eleştirir (Tehâfütü'l-Felâsife), İbn Rüşd savunur (Tehâfütü't-Tehâfüt).",
+    "Ruh: Platon (Phaidon) ve İbn Sina (uçan adam) ölümsüzlüğü savunur; Epiküros ruhun ölümle dağıldığını söyler."
+  ],
+  "pitfalls": [
+    "Deizmi ateizmle karıştırmak: deist Tanrı'nın varlığını kabul eder, yalnızca vahyi ve mucizeyi reddeder.",
+    "Kozmolojik ile teleolojik argümanı karıştırmak: kozmolojik ilk nedene, teleolojik düzene ve amaca dayanır.",
+    "Ontolojik argümanı gözleme dayalı sanmak: ontolojik argüman yalnızca Tanrı kavramının çözümlemesine dayanır.",
+    "Gazali ile İbn Rüşd'ü ters çevirmek: evrenin ezelîliğini eleştiren Gazali, filozofları savunan İbn Rüşd'dür."
+  ],
+  "examples": [
+    {
+      "q": "Bir öğrenci şöyle diyor: \"Ormanda bir saat bulsan, onu birinin yaptığını düşünürsün. Evrendeki düzen bundan çok daha karmaşık; demek ki bir tasarımcısı var.\" Arkadaşı cevap veriyor: \"Ama dünyada depremler, hastalıklar ve haksızlıklar var. Her şeye gücü yeten ve tümüyle iyi bir tasarımcı buna neden izin versin?\" İki öğrencinin kullandığı argümanlar hangileridir?",
+      "a": "1. Birinci öğrenci evrendeki düzenden bir tasarımcıya ulaşıyor: **teleolojik (düzen) argüman**. Saat benzetmesi Paley'e aittir.\n2. İkinci öğrenci kötülüğün varlığının, her şeye gücü yeten ve iyi bir Tanrı ile bağdaşmadığını söylüyor: **kötülük argümanı**.\n3. Bu itiraza verilen ünlü cevaplardan biri, kötülüğün özgür iradenin bir sonucu olduğunu söyleyen Plantinga'nın özgür irade savunmasıdır."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir öğrenci felsefe dersinde şöyle konuşuyor: \"Domino taşlarının her biri, bir önceki taşın itmesiyle düşüyor. Ama bu zincirin sonsuza kadar geriye gitmesi düşünülemez. Demek ki ilk taşı iten, kendisi başka bir şey tarafından itilmeyen bir şey olmalı.\" Öğrencinin akıl yürütmesi Tanrı'nın varlığına yönelik hangi argümana benzer?",
+      "choices": [
+        "Teleolojik argüman",
+        "Ontolojik argüman",
+        "Kötülük argümanı",
+        "Kozmolojik argüman",
+        "Panteist görüş"
+      ],
+      "answer": 3,
+      "why": "Nedenler zincirinin sonsuza kadar geriye gidemeyeceğini ve bir ilk nedenin bulunması gerektiğini söylemek kozmolojik argümandır. Teleolojik argüman düzen ve amaca, ontolojik argüman Tanrı kavramına dayanır."
+    },
+    {
+      "q": "Bir romanın kahramanı şöyle düşünür: \"Tanrı evreni usta bir saatçi gibi yaptı, kurdu ve kendi işleyişine bıraktı. Artık evrene karışmaz; ne vahiy gönderir ne mucize yaratır. Ona ancak aklımla ulaşabilirim.\" Kahramanın görüşü aşağıdakilerden hangisidir?",
+      "choices": [
+        "Deizm",
+        "Teizm",
+        "Panteizm",
+        "Ateizm",
+        "Nihilizm"
+      ],
+      "answer": 0,
+      "why": "Tanrı'nın evreni yarattığını kabul edip evrene müdahale etmediğini, vahiy ve mucizenin olmadığını söylemek deizmdir. Teizm vahiy ve mucizeyi kabul eder; ateizm Tanrı'nın varlığını hiç kabul etmez."
+    },
+    {
+      "q": "Bir üniversitede iki ders veriliyor. Birinci derste belli bir dinin temel ilkeleri kabul edilip bu ilkeler akılla temellendiriliyor ve savunuluyor. İkinci derste ise hiçbir dinin ilkeleri başlangıçta kabul edilmeden \"Tanrı'nın varlığı kanıtlanabilir mi?\", \"Kötülük nasıl açıklanır?\" gibi sorular farklı görüşlerin gerekçeleriyle tartışılıyor. İkinci dersi birinci dersten ayıran özellik aşağıdakilerden hangisidir?",
+      "choices": [
+        "Tanrı ve ruh gibi konuları ele alması",
+        "Belli bir inancı temel almadan dinî kavram ve iddiaları akıl yoluyla sorgulaması",
+        "Kutsal metinleri temel kabul edip inancı savunması",
+        "Tanrı'nın varlığını deney ve gözlemle kanıtlaması",
+        "Yalnızca ibadet biçimlerini betimlemesi"
+      ],
+      "answer": 1,
+      "why": "Birinci ders teolojiye, ikinci ders din felsefesine örnektir. Din felsefesini ayıran, belli bir dine bağlı kalmadan akıl yoluyla sorgulamasıdır. Tanrı ve ruh gibi konular iki alanda da ortak olduğu için ayırt edici değildir."
+    },
+    {
+      "q": "Bir düşünür şöyle yazıyor: \"Filozofların evrenin ezelî olduğu, yani bir başlangıcı bulunmadığı görüşü yanlıştır. Evren yoktan yaratılmıştır ve bir başlangıcı vardır. Filozoflar bu konuda tutarsızlığa düşmüştür.\" Daha sonra başka bir düşünür bu eleştiriye bir eserle cevap vererek filozofları savunuyor. Eleştiriyi yapan düşünür aşağıdakilerden hangisidir?",
+      "choices": [
+        "Farabi",
+        "İbn Sina",
+        "İbn Rüşd",
+        "Spinoza",
+        "Gazali"
+      ],
+      "answer": 4,
+      "why": "Evrenin ezelî olduğu görüşünü eleştirip filozofları tutarsızlıkla suçlayan Gazali'dir (Tehâfütü'l-Felâsife). Ona cevap veren İbn Rüşd'dür (Tehâfütü't-Tehâfüt). Farabi ve İbn Sina eleştirilen filozoflardır."
+    },
+    {
+      "q": "P1: Tanrı her şeye gücü yeten, her şeyi bilen ve tümüyle iyi bir varlıktır.\nP2: Böyle bir varlık kötülüğü hem önlemek ister hem de önleyebilir.\nP3: Dünyada kötülük vardır.\n\nBu öncüllerle kurulan argüman ve Plantinga'nın buna verdiği cevap aşağıdakilerin hangisinde doğru verilmiştir?",
+      "choices": [
+        "Ontolojik argüman; Plantinga, Tanrı kavramının varlığı içerdiğini söyler.",
+        "Kozmolojik argüman; Plantinga, nedenler zincirinin bir ilk nedende son bulduğunu söyler.",
+        "Kötülük argümanı; Plantinga, özgür varlıkların bulunduğu bir dünyanın daha değerli olduğunu ve özgürlüğün kötüyü seçme ihtimalini de içerdiğini söyler.",
+        "Teleolojik argüman; Plantinga, evrendeki düzenin bir tasarımcıyı gösterdiğini söyler.",
+        "Kötülük argümanı; Plantinga, dünyada hiçbir kötülük bulunmadığını söyler."
+      ],
+      "answer": 2,
+      "why": "Öncüller, Tanrı'nın nitelikleri ile kötülüğün varlığı arasında bir çelişki kurmaya çalışıyor; bu kötülük argümanıdır. Plantinga kötülüğün varlığını inkâr etmez (E yanlış); özgür iradenin kötülük ihtimalini de içerdiğini söyleyerek çelişkinin olmadığını savunur."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Din Felsefesi",
+      "subtitle": "Tanrı, evren ve ruh üzerine sorular",
+      "say": "Merhaba! Bu derste din felsefesinin teolojiden farkını, Tanrı'nın varlığına ilişkin görüşleri ve argümanları öğreneceğiz. Evrenin bir başlangıcı olup olmadığı ve ruhun ölümsüzlüğü tartışmalarını da tarafsız ve saygılı bir dille ele alacağız."
+    },
+    {
+      "type": "compare",
+      "title": "Din felsefesi ve teoloji",
+      "left": {
+        "label": "Din felsefesi",
+        "items": [
+          "Belli bir dine bağlı kalmaz",
+          "Akıl yoluyla, eleştirel sorgular",
+          "Farklı görüşleri tartışır"
+        ]
+      },
+      "right": {
+        "label": "Teoloji",
+        "items": [
+          "Belli bir inancın içinden bakar",
+          "İlkelerini temellendirir",
+          "İnancı savunur"
+        ]
+      },
+      "say": "İkisi de Tanrı, evren ve ruh gibi konuları ele alır ve akıl yürütmeden yararlanır. Teoloji belli bir inancın içinden bakar ve onun ilkelerini temellendirip savunur. Din felsefesi ise hiçbir dinin ilkelerini başlangıçta kabul etmeden, farklı görüşlerin gerekçelerini akılla sorgular."
+    },
+    {
+      "type": "bullets",
+      "title": "Dört görüş",
+      "items": [
+        "Teizm: yaratır ve yönetir",
+        "Deizm: yaratır ama karışmaz",
+        "Panteizm: Tanrı evrenle özdeş",
+        "Ateizm: Tanrı'yı kabul etmez"
+      ],
+      "say": "Teizme göre Tanrı evreni yaratmıştır ve yönetmeye devam eder; vahiy ve mucize vardır. Deizme göre Tanrı evreni yaratmış ama ona karışmaz. Panteizmde Tanrı ile evren özdeştir; Spinoza buna örnektir. Ateizm ise Tanrı'nın varlığını kabul etmez."
+    },
+    {
+      "type": "bullets",
+      "title": "Dört argüman",
+      "items": [
+        "Teleolojik: düzen ve tasarım",
+        "Kozmolojik: ilk neden, zorunlu varlık",
+        "Ontolojik: kavramdan varlığa",
+        "Kötülük argümanı ve Plantinga"
+      ],
+      "say": "Teleolojik argüman evrendeki düzenden bir tasarımcıya ulaşır. Kozmolojik argüman nedenler zincirinin bir ilk nedende son bulması gerektiğini söyler; Farabi ve İbn Sina buna zorunlu varlık der. Ontolojik argüman Tanrı kavramından yola çıkar. Kötülük argümanı ise Tanrı'nın varlığına karşı kullanılır ve Plantinga özgür iradeyle cevap verir."
+    },
+    {
+      "type": "bullets",
+      "title": "Evren ve ruh",
+      "items": [
+        "Farabi ve İbn Sina: evren ezelî",
+        "Gazali: evren yaratılmıştır",
+        "İbn Rüşd: filozofları savunur",
+        "Platon ve İbn Sina: ruh ölümsüz",
+        "Epiküros: ruh ölümle dağılır"
+      ],
+      "say": "Farabi ve İbn Sina'ya göre evrenin zamansal bir başlangıcı yoktur. Gazali bu görüşü eleştirip evrenin yaratıldığını savunur, İbn Rüşd de filozofları savunarak ona cevap verir. Ruh konusunda Platon ve İbn Sina ölümsüzlüğü savunur; Epiküros ise ruhun ölümle dağıldığını söyler."
+    },
+    {
+      "type": "example",
+      "title": "Hangi argüman?",
+      "q": "\"Ormanda bir saat bulsan onu birinin yaptığını düşünürsün; evrenin düzeni de bir tasarımcıyı gösterir.\"",
+      "a": "Düzen ve amaçtan tasarımcıya → teleolojik argüman",
+      "say": "Bu akıl yürütme, evrendeki düzen ve amaçlılıktan bilinçli bir tasarımcıya ulaşıyor. Saat benzetmesi Paley'e aittir ve teleolojik argümanın en bilinen örneğidir. Nedenler zincirinden söz etseydi kozmolojik argüman olurdu."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Din felsefesi akılla, teoloji inancın içinden",
+        "Teizm, deizm, panteizm, ateizm",
+        "Teleolojik, kozmolojik, ontolojik, kötülük",
+        "Gazali ve İbn Rüşd tartışması",
+        "Ruhun ölümsüzlüğü: Platon, İbn Sina"
+      ],
+      "say": "Özetleyelim: Din felsefesi dine bağlı kalmadan akılla sorgular. Tanrı'nın varlığına ilişkin dört görüşü ve dört argümanı birbirinden ayırabilmelisin. Evrenin ezelîliği tartışmasında Gazali ile İbn Rüşd'ü, ruh konusunda Platon ve İbn Sina'yı hatırla. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "fel-10-u9",
+  "id": "fel-bilim-felsefesi",
+  "title": "Bilim Felsefesi: Bilim Nedir, Bilimi Oluşturan Unsurlar",
+  "minutes": 45,
+  "level": 3,
+  "freq": 2,
+  "summary": "Bilim felsefesinin temel kavramlarını, hipotez, yasa ve kuram farkını, bilim olanı olmayandan ayırma sorununu, klasik ve çağdaş bilim anlayışlarını ve Carnap, Popper ile Kuhn'un bilime bakışlarını öğreneceksin.",
+  "goals": [
+    "Gözlem, hipotez, yasa, kuram ve paradigma kavramlarını ayırt eder.",
+    "Bilim olan ve olmayan uğraşları sınır çizme ölçütleriyle ayırır.",
+    "Klasik ve çağdaş bilim anlayışlarını karşılaştırır.",
+    "Carnap, Popper ve Kuhn'un görüşlerini güçlü ve zayıf yönleriyle değerlendirir.",
+    "Bir deney betimlemesinden bilimsel yöntemin aşamasını belirler."
+  ],
+  "outcomes": [
+    {
+      "code": "FEL.10.9.1",
+      "text": "Bilim felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+    }
+  ],
+  "basis": "Temel Kabuller: bilimsel bilginin özellikleri ve bilimsel yöntemin aşamaları bilinir kabul edilir; bu yüzden yöntem aşamaları kısa tekrar olarak verilir.",
+  "sections": [
+    {
+      "h": "Konusu ve temel kavramlar",
+      "body": "Bilim felsefesi bilimin ne olduğunu, yöntemini ve bilimsel bilginin değerini sorgular.\n\n- **Bilim:** Olguları gözlem, deney ve akıl yürütmeyle inceleyen, sınanabilir ve sistemli bilgi bütünü.\n- **Bilimsel yöntem:** Bilimsel bilgiye ulaşmak için izlenen planlı yol.\n- **Gözlem:** Olguların planlı ve dikkatli biçimde incelenmesi.\n- **Hipotez:** Bir olguyu açıklamak için öne sürülen, sınanması gereken geçici açıklama.\n- **Yasa:** Olgular arasındaki düzenli ilişkiyi betimleyen genelleme.\n- **Kuram:** Birçok olguyu ve yasayı açıklayan, iyi sınanmış kapsamlı açıklama.\n- **Paradigma:** Bir bilim topluluğunun paylaştığı kuram, yöntem ve değerler bütünü.\n\n> Dikkat: Kuram yeterince kanıtlanınca yasaya dönüşmez. Yasa olguların nasıl ilişkili olduğunu betimler, kuram neden öyle olduğunu açıklar.\n\nBilim tarihinden: **İbnülheysem**, karanlık bir odaya küçük bir delikten giren ışıkla ışığın düz çizgide yayıldığını göstererek deneye dayalı yöntemin öncülerinden oldu. **Takiyüddin** 16. yüzyılda İstanbul'da rasathane kurdu ve optik üzerine çalıştı."
+    },
+    {
+      "h": "Bilim nedir? Sınır çizme ve iki anlayış",
+      "body": "Neyin bilim olduğuna karar vermek, **sınır çizme** sorunudur. Astronomi gözlemle sınanabilen öngörülerde bulunur; astroloji ise iddialarını çürütülemeyecek kadar belirsiz ifade ettiği için bilim sayılmaz.\n\n| Ölçüt | Klasik bilim anlayışı | Çağdaş bilim anlayışı |\n| --- | --- | --- |\n| Bilim nedir? | Bir ürün: kesin bilgiler bütünü | Bir etkinlik: bilim insanlarının çalışması |\n| İlerleme | Birikimsel, bilgiler üst üste eklenir | Paradigma değişimleriyle, kopuşlarla |\n| Bilgi | Kesin, nesnel | Sınanabilir, düzeltilebilir |\n| Bağlam | Bilim insanının topluluğu önemsizdir | Tarihsel ve toplumsal bağlam önemlidir |"
+    },
+    {
+      "h": "Bilimi oluşturan unsurlar: Yöntem ve tümevarım sorunu",
+      "body": "Yöntem aşamalarını kısaca hatırla: **problem → gözlem → hipotez → deney → kuram ya da yasa**.\n\nSosyal bilimlerde de bu yöntem kullanılır. Solomon **Asch**'ın 1950'lerdeki uyma deneyinde katılımcılar, çizgilerin uzunluğunu karşılaştırırken grubun bilerek verdiği yanlış cevapla karşılaştı; katılımcıların önemli bir kısmı en az bir kez gruba uydu.\n\n**Tümevarım sorunu:** Binlerce beyaz kuğu görmek \"Bütün kuğular beyazdır.\" yargısını kesinleştirmez; tek bir siyah kuğu bu yargıyı çürütür. Sınırlı gözlemden genel yargıya geçiş kesin değildir."
+    },
+    {
+      "h": "Carnap, Popper ve Kuhn",
+      "body": "| Düşünür | Temel görüş | Güçlü yönü | Zayıf yönü |\n| --- | --- | --- | --- |\n| Carnap (mantıkçı pozitivizm) | Bir önerme deneyle doğrulanabiliyorsa anlamlıdır | Bilimi metafizikten ayıran açık bir ölçüt sunar | Genel yasalar sınırlı gözlemle kesin olarak doğrulanamaz |\n| Popper | Bilimsel kuram yanlışlanabilir olmalıdır; bilim deneme-yanılmayla ilerler | Tümevarım sorununu aşar, cesur öngörüleri öne çıkarır | Bilim insanları tek bir aykırı sonuçla kuramı hemen terk etmez |\n| Kuhn | Olağan bilim, anomali, bunalım, bilimsel devrim, yeni paradigma | Bilimin tarihsel ve toplumsal yönünü gösterir | Paradigma değişimini fazla göreceli gösterdiği için eleştirilir |"
+    },
+    {
+      "h": "Metin inceleme ve bilimin değeri",
+      "body": "Popper'ın Bilimsel Araştırmaların Mantığı'ndaki görüşünü kendi cümlelerimizle özetleyelim:\n\n- P1: Hiçbir sayıda olumlu gözlem genel bir yasayı kesin olarak doğrulayamaz.\n- P2: Tek bir aykırı gözlem genel bir yasayı yanlışlayabilir.\n- C: Bir kuramı bilimsel yapan, doğrulanması değil, yanlışlanmaya açık olmasıdır.\n\nAydın Sayılı ve Fuat Sezgin, İslam dünyasının bilim tarihine katkılarını ortaya koyan çalışmalarıyla tanınır. Cemal Yıldırım ve Teoman Duralı gibi düşünürler ise bilimin değeri ve insan hayatındaki yeri üzerine düşünmeye davet eder."
+    }
+  ],
+  "keyPoints": [
+    "Yedi kavram: bilim, bilimsel yöntem, gözlem, hipotez, kuram, paradigma, yasa.",
+    "Hipotez sınanması gereken geçici açıklamadır; yasa düzenli ilişkiyi betimler; kuram açıklar.",
+    "Kuram yasaya dönüşmez; ikisi farklı işlev görür.",
+    "Sınır çizme sorunu: astronomi bilimdir, astroloji sınanamadığı için bilim değildir.",
+    "Klasik anlayış: bilim üründür, birikimseldir, kesindir. Çağdaş anlayış: bilim etkinliktir, paradigmalarla değişir.",
+    "Tümevarım sorunu: sınırlı gözlemden genel yargıya geçiş kesin değildir.",
+    "Carnap: doğrulanabilirlik; Popper: yanlışlanabilirlik; Kuhn: paradigma ve bilimsel devrim.",
+    "Kuhn'un döngüsü: olağan bilim, anomali, bunalım, devrim, yeni paradigma."
+  ],
+  "pitfalls": [
+    "Kuramın kanıtlanınca yasaya dönüştüğünü sanmak: yasa betimler, kuram açıklar.",
+    "Popper'ı doğrulamacı sanmak: doğrulanabilirlik Carnap'ın, yanlışlanabilirlik Popper'ın ölçütüdür.",
+    "Kuhn'u birikimsel ilerlemeyi savunan biri sanmak: Kuhn'a göre bilim paradigma değişimleriyle, devrimlerle ilerler.",
+    "Bir uğraşın yaygın olmasını ya da eski olmasını bilimsel olmasının ölçütü saymak."
+  ],
+  "examples": [
+    {
+      "q": "Bir gübre şirketi \"Ürünümüzü kullanan çiftçilerin verimi arttı.\" diyor ve bunu 50 memnun çiftçinin yorumuyla destekliyor. Popper ve Kuhn bu iddiayı nasıl değerlendirir?",
+      "a": "1. **Popper** açısından 50 olumlu örnek iddiayı kesinleştirmez. Asıl soru şudur: İddia hangi sonuçla yanlışlanabilir? Gübre verilen ve verilmeyen tarlaların aynı koşullarda karşılaştırıldığı bir deney yapılmalı; verim artmazsa iddia yanlışlanmış olur.\n2. **Kuhn** açısından ise iddianın değerlendirilmesi, tarım bilimcilerin paylaştığı paradigmaya, yani kabul gören yöntem ve ölçütlere göre yapılır.\n\nHer iki bakış da memnun müşteri yorumlarının bilimsel kanıt yerine geçemeyeceğini gösterir."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir bilim haberinde şöyle yazıyor: \"Bir kurama göre bir gezegenin belirli bir tarihte gökyüzünün belli bir noktasında görülmesi gerekiyordu. Gözlemciler gezegeni o noktada bulamadı.\" Habere yorum yapan bir bilim felsefecisi şöyle diyor: \"Kuram, kendisini çürütebilecek açık bir öngörüde bulunduğu için bilimseldir. Öngörü tutmadığına göre kuram yanlışlanmıştır ve gözden geçirilmelidir.\" Bu yorum en çok hangi düşünürün bilim anlayışına uygundur?",
+      "choices": [
+        "Carnap",
+        "Kuhn",
+        "Popper",
+        "Aristoteles",
+        "Descartes"
+      ],
+      "answer": 2,
+      "why": "Bir kuramın bilimselliğini, onu çürütebilecek bir öngörüde bulunmasına bağlamak ve aykırı gözlemle kuramın yanlışlandığını söylemek, Popper'ın yanlışlanabilirlik ölçütüdür. Carnap doğrulanabilirliği, Kuhn paradigmaları öne çıkarır."
+    },
+    {
+      "q": "Bir dergide iki köşe yazısı yer alıyor. Astronomi köşesinde, gelecek ay gerçekleşecek bir tutulmanın tarihi, saati ve görüleceği bölgeler veriliyor. Astroloji köşesinde ise \"Bu ay bazı ilişkilerinizde önemli gelişmeler olabilir.\" yazıyor. Astrolojinin bilim sayılmamasının temel gerekçesi aşağıdakilerden hangisidir?",
+      "choices": [
+        "Gök cisimlerini konu edinmesi",
+        "Bazı hesaplamalar kullanması",
+        "Çok sayıda okur tarafından takip edilmesi",
+        "Eski bir geçmişe sahip olması",
+        "İddialarının, çürütebilecek gözlemlere kapalı olacak kadar belirsiz ifade edilmesi"
+      ],
+      "answer": 4,
+      "why": "Astronomi kesin, sınanabilir bir öngörüde bulunuyor; astrolojideki ifade ise ne olursa olsun doğru çıkacak kadar belirsizdir ve sınanamaz. Gök cisimlerini konu edinmek ve hesap kullanmak iki alanda ortaktır; yaygınlık ve eskilik bilimsellik ölçütü değildir."
+    },
+    {
+      "q": "Aşağıdaki yargılardan hangisi çağdaş bilim anlayışına aittir?",
+      "choices": [
+        "Bilim, kesin ve değişmez bilgilerin oluşturduğu bir üründür.",
+        "Bilimsel bilgi, tümevarımla elde edilen kesin genellemelerden oluşur.",
+        "Bilim ilerledikçe önceki bütün bilgiler korunarak üst üste eklenir.",
+        "Bilim, bilim insanları topluluğunun tarihsel ve toplumsal bağlam içinde yürüttüğü bir etkinliktir.",
+        "Bilim insanının içinde bulunduğu topluluk, bilimsel bilgiyi hiçbir biçimde etkilemez."
+      ],
+      "answer": 3,
+      "why": "Bilimi bir topluluğun tarihsel ve toplumsal bağlamdaki etkinliği olarak görmek çağdaş bilim anlayışıdır. Diğer seçenekler bilimi kesin, birikimsel ve bağlamdan bağımsız bir ürün olarak gören klasik anlayışa aittir."
+    },
+    {
+      "q": "I. Sabit sıcaklıkta belirli miktardaki bir gazın basıncı ile hacminin çarpımı sabittir.\nII. Gazlar sürekli ve rastgele hareket eden taneciklerden oluşur; basınç bu taneciklerin kabın çeperlerine çarpmasından kaynaklanır.\nIII. Bu bitkinin yapraklarındaki sararma, topraktaki demir eksikliğinden kaynaklanıyor olabilir.\n\nBu ifadeler sırasıyla aşağıdaki kavramlardan hangilerine örnektir?",
+      "choices": [
+        "Yasa – Kuram – Hipotez",
+        "Kuram – Yasa – Hipotez",
+        "Hipotez – Kuram – Yasa",
+        "Yasa – Hipotez – Kuram",
+        "Kuram – Hipotez – Yasa"
+      ],
+      "answer": 0,
+      "why": "I, basınç ile hacim arasındaki düzenli ilişkiyi betimliyor: yasa (Boyle yasası). II, bu ilişkinin nedenini taneciklerin hareketiyle açıklıyor: kuram (kinetik kuram). III, sınanması gereken geçici bir açıklama: hipotez."
+    },
+    {
+      "q": "Bir öğrenci \"Müzik dinletilen fideler daha hızlı büyür.\" diye düşünüyor. Aynı türden ve aynı boydaki 20 fideyi iki gruba ayırıyor. İki gruba da aynı miktarda su, ışık ve aynı toprağı veriyor; yalnızca bir gruba her gün müzik dinletiyor. Üç hafta boyunca iki grubun boyunu ölçüp kaydediyor. Öğrencinin yaptığı çalışma bilimsel yöntemin hangi aşamasına karşılık gelir?",
+      "choices": [
+        "Problemin fark edilmesi",
+        "Hipotezin kontrollü deneyle sınanması",
+        "Kuramın oluşturulması",
+        "Yasanın genellenmesi",
+        "Paradigmanın değişmesi"
+      ],
+      "answer": 1,
+      "why": "Öğrencinin baştaki düşüncesi bir hipotezdir. Tek bir değişken (müzik) dışında bütün koşulları aynı tutup sonuçları ölçmesi, bu hipotezin kontrollü deneyle sınanmasıdır. Henüz bir kuram ya da yasa oluşturulmamıştır."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Bilim Felsefesi",
+      "subtitle": "Bilim nedir, nasıl ilerler?",
+      "say": "Merhaba! Bu derste bilimi oluşturan temel kavramları, bilim olanı olmayandan ayırma sorununu ve iki farklı bilim anlayışını öğreneceğiz. Sonra Carnap, Popper ve Kuhn'un bilimin nasıl ilerlediğine dair görüşlerini karşılaştıracağız."
+    },
+    {
+      "type": "bullets",
+      "title": "Temel kavramlar",
+      "items": [
+        "Gözlem: planlı inceleme",
+        "Hipotez: sınanacak geçici açıklama",
+        "Yasa: düzenli ilişkiyi betimler",
+        "Kuram: nedenini açıklar",
+        "Paradigma: topluluğun ortak çerçevesi"
+      ],
+      "say": "Hipotez, sınanması gereken geçici bir açıklamadır. Yasa olgular arasındaki düzenli ilişkiyi betimler, kuram ise bu ilişkinin nedenini açıklar. Kuram ne kadar kanıtlanırsa kanıtlansın yasaya dönüşmez, çünkü ikisinin işlevi farklıdır. Paradigma ise bir bilim topluluğunun paylaştığı ortak çerçevedir."
+    },
+    {
+      "type": "compare",
+      "title": "İki bilim anlayışı",
+      "left": {
+        "label": "Klasik",
+        "items": [
+          "Bilim bir üründür",
+          "Birikimsel ilerler",
+          "Kesin ve nesnel bilgi",
+          "Bağlam önemsiz"
+        ]
+      },
+      "right": {
+        "label": "Çağdaş",
+        "items": [
+          "Bilim bir etkinliktir",
+          "Paradigma değişimleriyle ilerler",
+          "Sınanabilir, düzeltilebilir bilgi",
+          "Tarihsel ve toplumsal bağlam önemli"
+        ]
+      },
+      "say": "Klasik anlayışa göre bilim, birikerek büyüyen kesin bilgilerden oluşan bir üründür. Çağdaş anlayışa göre ise bilim, bilim insanları topluluğunun yürüttüğü bir etkinliktir. Bu etkinlik tarihsel ve toplumsal bağlamdan etkilenir ve paradigma değişimleriyle ilerler."
+    },
+    {
+      "type": "steps",
+      "title": "Yöntem: kısa tekrar",
+      "items": [
+        "Problem",
+        "Gözlem",
+        "Hipotez",
+        "Kontrollü deney",
+        "Kuram ya da yasa"
+      ],
+      "say": "Bilimsel yöntem bir problemle başlar. Gözlem yapılır ve olası bir açıklama, yani hipotez kurulur. Hipotez, tek bir değişkenin değiştirildiği kontrollü deneylerle sınanır. Sınamadan geçen açıklamalar zamanla yasa ya da kurama dönüşür; ama unutma, sınırlı gözlemden genel yargıya geçiş hiçbir zaman kesin değildir."
+    },
+    {
+      "type": "bullets",
+      "title": "Üç bilim felsefecisi",
+      "items": [
+        "Carnap: doğrulanabilirlik",
+        "Popper: yanlışlanabilirlik",
+        "Kuhn: paradigma ve bilimsel devrim",
+        "Kuhn: olağan bilim, anomali, bunalım"
+      ],
+      "say": "Carnap'a göre bir önerme deneyle doğrulanabiliyorsa anlamlıdır. Popper ise hiçbir kuramın kesin olarak doğrulanamayacağını, ama yanlışlanabileceğini söyler. Kuhn'a göre bilim olağan dönemde bir paradigma içinde çalışır; anomaliler birikince bunalım ve bilimsel devrim yaşanır."
+    },
+    {
+      "type": "example",
+      "title": "Hangi bilim felsefecisi?",
+      "q": "\"Bir kuram, kendisini çürütebilecek açık bir öngörüde bulunuyorsa bilimseldir.\"",
+      "a": "Yanlışlanabilirlik ölçütü → Popper",
+      "say": "Bu ifade, bir kuramın bilimselliğini doğrulanmasına değil, yanlışlanmaya açık olmasına bağlıyor. Bu, Popper'ın yanlışlanabilirlik ölçütüdür. Aynı ifade doğrulanabilirlikten söz etseydi Carnap, paradigmadan ve bilimsel devrimden söz etseydi Kuhn olurdu."
+    },
+    {
+      "type": "summary",
+      "title": "Akılda kalsın",
+      "items": [
+        "Yasa betimler, kuram açıklar",
+        "Astroloji sınanamaz, bilim değildir",
+        "Klasik: ürün, çağdaş: etkinlik",
+        "Carnap, Popper, Kuhn"
+      ],
+      "say": "Özetleyelim: Hipotez, yasa ve kuram farklı işlevlere sahiptir; bilimi bilim olmayandan ayıran ise sınanabilirliktir. Klasik anlayış bilimi bir ürün, çağdaş anlayış bir etkinlik olarak görür. Carnap doğrulanabilirliği, Popper yanlışlanabilirliği, Kuhn paradigmaları öne çıkarır. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
