@@ -441,6 +441,273 @@ TYT.topic({
 
 TYT.topic({
   "unit": "tr-9-t3",
+  "id": "tr-metin-turleri-yapi",
+  "title": "Metin Türlerine Göre Okuma: Edebî, Öğretici ve Çok Modlu Metinler",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Metinleri edebî, öğretici ve çok modlu olarak sınıflamayı; anlatıcı, gerçeklik, amaç ve dil ipuçlarıyla bir parçanın türünü tahmin edip okuma stratejini ona göre seçmeyi öğreneceksin.",
+  "goals": [
+    "Okuduğu metnin edebî, öğretici ya da çok modlu olduğunu ayırt eder ve okuma stratejisini türe göre belirler.",
+    "Hikâye, roman, anı, gezi yazısı, deneme, fabl gibi türleri anlatıcı, gerçeklik, amaç ve dil yönünden karşılaştırır.",
+    "Anlatmaya bağlı metinlerde olay örgüsünü, şahıs kadrosunu, zamanı, mekânı ve bakış açısını çözümler.",
+    "Gerçek ile kurguyu, öznel ile nesnel yargıyı ayırt ederek metni yorumlar."
+  ],
+  "outcomes": [
+    {
+      "code": "TDE2.1",
+      "text": "9. sınıf, 3. tema (Anlamın Yapı Taşları): “Anlamın Yapı Taşları” temasında ele alınan metinlerde okumayı yönetebilme"
+    },
+    {
+      "code": "TDE2.3",
+      "text": "9. sınıf, 3. tema (Anlamın Yapı Taşları): “Anlamın Yapı Taşları” temasında ele alınan metinleri çözümleyebilme"
+    },
+    {
+      "code": "TDE2.2",
+      "text": "9. sınıf, 2. tema (Anlam Arayışı): “Anlam Arayışı” temasında ele alınan metinlerde anlam oluşturabilme"
+    },
+    {
+      "code": "TDE1.2",
+      "text": "9. sınıf, 4. tema (Dilin Zenginliği): “Dilin Zenginliği” temasında ele alınan metinlerde anlam oluşturabilme"
+    },
+    {
+      "code": "TDE1.3",
+      "text": "10. sınıf, 1. tema (Sözün Ezgisi): “Sözün Ezgisi” temasında ele alınan metinleri çözümleyebilme"
+    },
+    {
+      "code": "TDE1.2",
+      "text": "10. sınıf, 3. tema (Dünden Bugüne): “Dünden Bugüne” temasında ele alınan metinlerde anlam oluşturabilme"
+    },
+    {
+      "code": "TDE4.3",
+      "text": "10. sınıf, 3. tema (Dünden Bugüne): Fabl türünün özelliklerine uygun olarak oluşturduğu metinlerde kural uygulayabilme"
+    }
+  ],
+  "basis": "Programın genel İçerik Çerçevesi metinleri edebî, öğretici, çok modlu ve bilgi görseli olarak tanımlar; 9/T3 anahtar kavramları anlatıcı, bakış açısı, olay örgüsü, serim-düğüm-çözüm, şahıs kadrosu, zaman, mekân, nesnellik, öznellik; 9/T2'de hikâye ve anı gerçeklik, yapı ve dil yönünden karşılaştırılır.",
+  "sections": [
+    {
+      "h": "Önce metnin ailesini tanı",
+      "body": "Türü fark etmek, doğru okumanın ilk adımıdır. Programda metinler dört başlıkta ele alınır:\n\n- **Edebî metin:** Sanatsal amaçla yazılır; kurgu, imge ve yan anlam taşır. Farklı okurlarca yeniden yorumlanabilir, okura estetik haz verir. Şiir, hikâye, roman, masal, fabl ve destan bu gruptadır.\n- **Öğretici metin:** Bilgi vermek, ikna etmek ya da sorgulatmak için yazılır. Okurken konu, amaç, bakış açısı ve ana düşünce aranır. Anı, gezi yazısı, deneme, eleştiri ve otobiyografi buna örnektir.\n- **Çok modlu metin:** Yazı, görüntü, ses ve hareket birlikte anlam kurar: belgesel, afiş, görüntülü söyleşi.\n- **Bilgi görseli:** Bilgiyi tablo, grafik, şema ya da infografikle düzenler."
+    },
+    {
+      "h": "Türlerin ayırt edici ipuçları",
+      "body": "Türü tanımak için dört soru sor: **Kim anlatıyor? Gerçek mi, kurgu mu? Amaç ne? Dil nasıl?**\n\n| Tür | Kim anlatır? | Gerçek mi, kurgu mu? | Amaç | Dil özelliği |\n| --- | --- | --- | --- | --- |\n| Şiir | Şiir öznesi | Duygu ve hayal ürünü | Estetik haz uyandırmak | İmge, ritim, yan anlam |\n| Hikâye | Kurgusal anlatıcı | Kurgu | Bir olayı ya da durumu anlatmak | Betimleme, diyalog |\n| Roman | Kurgusal anlatıcı | Kurgu | Geniş bir dünyayı anlatmak | Çok kişi, ayrıntılı betimleme |\n| Anı | Yazarın kendisi | Gerçek, yaşanmış | Yaşadıklarını aktarmak | Birinci kişi, geçmiş zaman |\n| Gezi yazısı | Gezen yazar | Gerçek | Gezilen yeri tanıtmak | Mekân betimlemesi, gözlem |\n| Deneme | Yazar, kendi adına | Kurgu değil; kişisel düşünce | Görüşünü paylaşmak | Samimi; kanıtlama kaygısı yok |\n| Eleştiri | Yazar (eleştirmen) | Gerçek | Bir eseri değerlendirmek | Gerekçeli olumlu-olumsuz yargı |\n| Otobiyografi | Yazarın kendisi | Gerçek | Kendi hayatını bütünüyle anlatmak | Birinci kişi, kronolojik sıra |\n| Mülakat/söyleşi | Soran ve cevaplayan | Gerçek | Birinin görüşünü almak | Soru-cevap düzeni |\n| Belgesel | Anlatıcı ses, görüntü | Gerçek | Bir konuyu belgeleyerek tanıtmak | Görüntü, ses, müzik, yazı |\n| Masal | Anonim anlatıcı | Kurgu, olağanüstü | Eğlendirmek, ders vermek | Kalıp sözler, belirsiz zaman-mekân |\n| Fabl | Anlatıcı | Kurgu | Öğüt vermek | Kişileştirme (çoğu kez hayvanlar) |\n| Destan | Çoğunlukla anonim | Gerçek kökenli, olağanüstü | Ortak hafızayı yaşatmak | Abartma, coşkulu anlatım |\n\n> İpucu: Anı ve deneme edebî bir dil kullanabilir; ama gerçek bir yaşantıyı ya da düşünceyi aktardıkları için çoğunlukla öğretici metin sayılır."
+    },
+    {
+      "h": "Anlatmaya bağlı metinlerin yapı taşları",
+      "body": "Olay anlatan metinlerde şu unsurlar birlikte çalışır:\n\n- **Olay örgüsü:** **Serim** bölümünde kişiler, zaman ve mekân tanıtılır; **düğüm** bölümünde çatışma çıkar, merak artar; **çözüm** bölümünde olay sonuçlanır. Fablda çözümün ardından bir **öğüt** verilir.\n- **Şahıs kadrosu:** Olayları yaşayan kişilerdir; fablda bunlar genellikle kişileştirilmiş hayvanlardır.\n- **Zaman ve mekân:** Olayların ne zaman, nerede geçtiğidir. Masalda ikisi de belirsizdir (“evvel zaman içinde”); bazı parçalarda ise mekân betimlemesi öne çıkar."
+    },
+    {
+      "h": "Anlatıcı ve bakış açısı",
+      "body": "Anlatıcı, olayları aktaran sestir; kurgusal metinde yazarla aynı kişi değildir.\n\n- **Kahraman anlatıcı:** Birinci kişiyle (“ben”) anlatır; yalnızca kendi gördüğünü, yaşadığını ve hissettiğini bilir.\n- **Gözlemci anlatıcı:** Üçüncü kişiyle, kamera gibi dışarıdan görüneni anlatır; kişilerin iç dünyasına giremez.\n- **İlahi bakış açısı (hâkim anlatıcı):** Her şeyi bilir; kişilerin düşüncelerini, geçmişini ve geleceğini aktarır.\n\nMini örnek: “Selim kapıyı kapattı.” gözlemciye uyar; “Selim, kimsenin onu anlamadığını düşünüyordu.” ise iç dünyaya girdiği için ilahi bakış açısıdır."
+    },
+    {
+      "h": "Gerçek mi kurgu mu, öznel mi nesnel mi?",
+      "body": "Hikâye ile anı aynı yapıyı paylaşabilir: İkisinde de olay, kişi, zaman ve mekân vardır; ikisi de birinci kişiyle anlatılabilir. Farkı **gerçeklik** belirler. Anıda olaylar yaşanmıştır, anlatan yazarın kendisidir; gerçek kişi, yer ve tarihler geçer. Hikâyede olaylar ne kadar gerçekçi olursa olsun kurgudur.\n\n**Öznel yargı** kişisel görüştür, kanıtlanamaz: “En güzel mevsim sonbahardır.” **Nesnel yargı** doğrulanabilir: “Türkiye'de sonbaharda gündüzler kısalır.” Denemede ve anıda öznellik, bilgi veren metinlerde nesnellik ağır basar."
+    },
+    {
+      "h": "Okumayı yönet: Türü tahmin et, stratejini seç",
+      "body": "Okumaya başlamadan önce başlıktan, görselden ve ilk cümleden türü tahmin et; okurken tahminini doğrula ya da düzelt. Edebî metinde anlatıcıyı, olay örgüsünü ve yan anlamı; öğretici metinde konuyu, amacı ve ana düşünceyi; çok modlu metinde yazı ile görüntünün birbirini nasıl tamamladığını izle.\n\n> TYT'de nasıl sorulur? “Bu parça hangi türden alınmış olabilir?”, “Anlatıcıyla ilgili hangisi söylenebilir?”, “Parçada hangi unsur ön plandadır?” Seçeneklere bakmadan önce dört soruyu kendin cevapla."
+    }
+  ],
+  "keyPoints": [
+    "Edebî metin sanatsal amaçla yazılır, yeniden yorumlanabilir ve estetik haz verir; şiir, hikâye, roman, masal, fabl, destan bu gruptadır.",
+    "Öğretici metin bilgi verir, ikna eder ya da sorgulatır; okurken konu, amaç, bakış açısı ve ana düşünce aranır.",
+    "Çok modlu metinde yazı, görüntü ve ses birlikte anlam kurar (belgesel gibi); bilgi görseli bilgiyi tablo, grafik, şema ile düzenler.",
+    "Tür belirlemenin dört sorusu: Kim anlatıyor? Gerçek mi, kurgu mu? Amaç ne? Dil nasıl?",
+    "Olay örgüsü: serim (tanıtma), düğüm (çatışma, merak), çözüm (sonuç); fablda çözümün ardından öğüt verilir.",
+    "Kahraman anlatıcı birinci kişiyle, yalnızca kendi bildiğini anlatır; gözlemci anlatıcı dışarıdan görüneni aktarır, iç dünyaya giremez.",
+    "İlahi bakış açısında anlatıcı her şeyi bilir: kişilerin düşüncelerini, geçmişini, geleceğini.",
+    "Anıda olaylar yaşanmıştır ve anlatan yazardır; hikâyede olaylar kurgudur, anlatıcı kurgusal bir sestir.",
+    "Öznel yargı kişisel görüştür, kanıtlanamaz; nesnel yargı doğrulanabilir bilgidir."
+  ],
+  "pitfalls": [
+    "Birinci kişiyle yazılan her metni anı sanmak: Hikâye de kahraman anlatıcıyla yazılabilir; anıyı belirleyen yaşanmışlıktır.",
+    "Kurgusal metinde “ben” diyen anlatıcıyı yazarla aynı kişi saymak.",
+    "Gözlemci anlatıcıyla ilahi bakış açısını karıştırmak: “düşünüyordu, korkuyordu, içinden geçirdi” gibi iç dünya ifadeleri varsa anlatıcı gözlemci değildir.",
+    "Şehirden ya da yolculuktan söz eden her parçayı gezi yazısı sanmak: Yer betimlenmiyor, bir düşünce tartışılıyorsa tür deneme olabilir.",
+    "Anı ile otobiyografiyi karıştırmak: Otobiyografi yazarın hayatını bütünüyle, anı ise belli olayları ve tanık olunanları anlatır.",
+    "Masal ile fablı karıştırmak: Masalda kalıp sözler ve belirsiz zaman-mekân, fablda kişileştirilmiş hayvanlar ve sondaki öğüt öne çıkar."
+  ],
+  "examples": [
+    {
+      "q": "Aşağıdaki parçanın türünü dört soruyla belirle:\n\n“Bence insan bir şehri haritasından değil, kaybolduğu sokaklardan tanır. Belki yanılıyorum ama planlı yolculuklar bize yalnızca görmek istediklerimizi gösteriyor. Siz de hiç yolunuzu kaybedip en güzel köşeyi tesadüfen bulmadınız mı?”",
+      "a": "1. **Kim anlatıyor?** Yazar kendi adına konuşuyor (“bence”, “belki yanılıyorum”); kurgusal bir anlatıcı yok.\n2. **Gerçek mi, kurgu mu?** Anlatılan bir olay yok; kişisel bir düşünce dile getiriliyor.\n3. **Amaç ne?** Görüşünü paylaşmak. “Belki yanılıyorum” ifadesi, yazarın düşüncesini kanıtlama kaygısı taşımadığını gösteriyor.\n4. **Dil nasıl?** Samimi, sohbet havasında; okura soru yöneltiliyor.\n\nSonuç: **Deneme**. Şehirden söz edilmesi seni gezi yazısına yöneltmesin: Gezi yazısında gezilen yer betimlenir, burada ise yalnızca bir düşünce tartışılıyor."
+    },
+    {
+      "q": "Aşağıdaki parçada hangi bakış açısı kullanılmıştır? Parça nasıl değiştirilirse bakış açısı da değişir?\n\n“Kapı açıldı. İçeri uzun boylu bir adam girdi, şapkasını çıkarıp masaya bıraktı. Garsona bir şey söylemeden pencerenin yanındaki boş sandalyeye oturdu.”",
+      "a": "1. **Kişi:** Anlatım üçüncü kişiyle yapılıyor (“girdi”, “bıraktı”, “oturdu”); anlatıcı olayın içinde değil.\n2. **Bilgi sınırı:** Yalnızca dışarıdan görülen hareketler aktarılıyor; adamın ne düşündüğü, neden geldiği söylenmiyor.\n3. **Sonuç:** Anlatıcı, olanları kamera gibi kaydeden **gözlemci anlatıcıdır**.\n4. **Değişim:** Parçaya “Adam, burada kimsenin onu tanımayacağını umuyordu.” cümlesi eklenirse anlatıcı kişinin iç dünyasına girer ve **ilahi bakış açısı** ortaya çıkar. Olay “Kapıyı açıp içeri girdim.” diye anlatılsaydı **kahraman anlatıcı** olurdu."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "“Lise birinci sınıftayken edebiyat öğretmenimiz Nermin Hanım bir gün sınıfa elinde sararmış bir defterle girmişti. Defteri masaya koyup ‘Bunu dedem tutmuş, savaş yıllarında.’ demişti. O gün sayfaları tek tek çevirirken tarihin ders kitabındaki tarihlerden ibaret olmadığını ilk kez anlamıştım. Aradan otuz yıl geçti; o defterin kokusu hâlâ burnumda.”\n\nBu parça aşağıdaki türlerden hangisinden alınmış olabilir?",
+      "choices": [
+        "Mülakat",
+        "Gezi yazısı",
+        "Eleştiri",
+        "Anı",
+        "Fabl"
+      ],
+      "answer": 3,
+      "why": "Yazar kendi yaşadığı bir olayı birinci kişiyle ve geçmiş zamanla anlatıyor; adı verilen öğretmen ve “aradan otuz yıl geçti” ifadesi yaşanmışlığı gösteriyor. Bunlar anının ipuçlarıdır. Parçada soru-cevap düzeni (mülakat), gezilen yerin tanıtımı (gezi yazısı), bir eserin değerlendirilmesi (eleştiri) ya da kişileştirilmiş hayvanlarla öğüt (fabl) yoktur."
+    },
+    {
+      "q": "“Ali kapının önünde durup cebinde anahtarı aradı; annesinin yine kızacağını düşünüyordu. Mutfakta bekleyen annesi ise oğluna kızgın değildi, yalnızca başına bir şey gelmiş olmasından korkuyordu. İkisi de birbirinin ne hissettiğini bilmiyordu.”\n\nBu parçanın anlatıcısıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+      "choices": [
+        "Olayları yaşayan kişilerden biridir, yalnızca kendi duygularını bilir.",
+        "Olaylara dışarıdan bakar, kişilerin iç dünyasına giremez.",
+        "Kişilerin iç dünyasını da bilen, her şeye hâkim bir anlatıcıdır.",
+        "Yazarın kendisidir ve yaşadığı gerçek bir olayı anlatmaktadır.",
+        "Okurla sohbet ederek bir düşünceyi tartışmaktadır."
+      ],
+      "answer": 2,
+      "why": "Anlatıcı hem Ali'nin hem annesinin ne düşündüğünü ve hissettiğini biliyor; üstelik ikisinin birbirinden habersiz olduğunu da söylüyor. Bu, ilahi (hâkim) bakış açısıdır. Anlatım üçüncü kişiyle yapıldığı için kahraman anlatıcı, iç dünyaya girildiği için gözlemci anlatıcı söz konusu değildir."
+    },
+    {
+      "q": "“Arı bütün bahar çiçekten çiçeğe koşarken kelebek, ‘Bu güzel günler hiç bitmeyecek.’ diyerek gölgede dinlendi. Yağmurlar başlayınca kelebek sığınacak bir yer aradı, bulamadı. Arı ise kovanında biriktirdiği balla güvendeydi. Bugünün emeği, yarının sığınağıdır.”\n\nBu metinle ilgili aşağıdakilerden hangisi söylenemez?",
+      "choices": [
+        "Olayların geçtiği zaman ve mekân, ayrıntılı ve gerçek bilgilerle verilmiştir.",
+        "Kişileştirme yoluyla hayvanlara insan özellikleri verilmiştir.",
+        "Metnin sonunda okura bir öğüt verilmiştir.",
+        "Olaylar serim, düğüm ve çözüm aşamalarıyla ilerlemektedir.",
+        "Anlatıcı, olayların dışında kalan bir anlatıcıdır."
+      ],
+      "answer": 0,
+      "why": "Metin bir fabldır: Kelebek konuşturulmuş (kişileştirme), olaylar serimden (arının çalışması, kelebeğin dinlenmesi) düğüme (yağmurun başlaması) ve çözüme (arının güvende olması) ilerliyor, son cümle de öğüt veriyor. Anlatım üçüncü kişiyle yapıldığı için anlatıcı olayların dışındadır. Zaman (“bahar”) ve mekân (“gölge”, “kovan”) ise genel ifadelerle verilmiştir; ayrıntılı ve gerçek tarih ya da yer bilgisi yoktur."
+    },
+    {
+      "q": "“Kasabanın tek kahvesi, meydandaki ulu çınarın gölgesindeydi. Önündeki hasır iskemleler güneşte solmuş, masaların topal ayakları katlanmış gazete kâğıtlarıyla dengelenmişti. İçeride, isten kararmış duvarda çatlak bir ayna ile tozlu bir radyo asılıydı.”\n\nBu hikâye parçasında aşağıdakilerden hangisi ön plandadır?",
+      "choices": [
+        "Olay örgüsü",
+        "Mekân",
+        "Şahıs kadrosu",
+        "Zaman",
+        "Çatışma"
+      ],
+      "answer": 1,
+      "why": "Parçada hiçbir olay yaşanmıyor, hiçbir kişi tanıtılmıyor, belirli bir zaman da verilmiyor; dolayısıyla çatışmadan da söz edilemez. Bütün cümleler kahvenin dışını ve içini betimliyor: çınar, hasır iskemleler, masalar, isli duvar, ayna, radyo. Bu nedenle öne çıkan unsur mekândır."
+    },
+    {
+      "q": "Bir öğrenci, okuduğu bir hikâye ile bir anıyı karşılaştırarak aşağıdaki notları almıştır.\n\nBu notlardan hangisi yanlıştır?",
+      "choices": [
+        "Anıda anlatılanlar yaşanmıştır; hikâyede olaylar kurgudur.",
+        "Anıda anlatıcı ile yazar aynı kişidir.",
+        "Hikâyede “ben” diyen anlatıcı, yazarın kendisi değildir.",
+        "Her ikisinde de olay örgüsü, kişiler, zaman ve mekân bulunabilir.",
+        "Birinci kişi ağzıyla anlatılan her metin anıdır."
+      ],
+      "answer": 4,
+      "why": "Hikâye de kahraman anlatıcıyla, yani birinci kişi ağzıyla yazılabilir. Bir metni anı yapan, anlatım kişisi değil; olayların gerçekten yaşanmış olması ve anlatanın yazarın kendisi olmasıdır. Diğer notların hepsi doğrudur."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Metin Türlerine Göre Okuma",
+      "subtitle": "Edebî, öğretici ve çok modlu metinler",
+      "say": "Merhaba! Sınavda sık karşına çıkan bir soru var: Bu parça hangi türden alınmış olabilir? Bu derste metinleri ailelerine ayırmayı, türün ipuçlarını yakalamayı ve anlatıcıyı tanımayı öğreneceksin. Böylece her parçayı ona uygun bir stratejiyle okuyacaksın."
+    },
+    {
+      "type": "bullets",
+      "title": "Metin aileleri",
+      "items": [
+        "Edebî: sanatsal, yoruma açık, estetik haz",
+        "Öğretici: bilgi verir, ikna eder, sorgulatır",
+        "Çok modlu: yazı, görüntü ve ses birlikte",
+        "Bilgi görseli: tablo, grafik, şema"
+      ],
+      "say": "Metinleri dört başlıkta düşün. Edebî metin sanatsal amaçla yazılır, farklı biçimlerde yorumlanabilir ve sana estetik bir haz verir. Öğretici metin bilgi verir, seni ikna etmeye ya da düşündürmeye çalışır. Çok modlu metinde yazı, görüntü ve ses birlikte anlam kurar; bilgi görseli ise bilgiyi tablo, grafik ya da şemayla düzenler."
+    },
+    {
+      "type": "steps",
+      "title": "Türü bulmak için dört soru",
+      "items": [
+        "Kim anlatıyor: yazar mı, kurgusal anlatıcı mı?",
+        "Gerçek mi, kurgu mu?",
+        "Amaç ne: anlatmak, tanıtmak, öğüt vermek?",
+        "Dil nasıl: betimleme, soru-cevap, samimi ton?"
+      ],
+      "say": "Bir parçanın türünü bulmak için dört soru sor. Önce kimin anlattığına bak, yazar mı yoksa kurgusal bir anlatıcı mı? Sonra anlatılanların yaşanmış mı yoksa kurgu mu olduğunu düşün. Ardından amacı ve dilin özelliklerini incele; betimleme, soru cevap düzeni ya da samimi bir sohbet havası sana çok şey söyler."
+    },
+    {
+      "type": "timeline",
+      "title": "Olay örgüsü: serim, düğüm, çözüm",
+      "items": [
+        {
+          "t": "Serim",
+          "d": "Kişiler, zaman ve mekân tanıtılır"
+        },
+        {
+          "t": "Düğüm",
+          "d": "Çatışma çıkar, merak artar"
+        },
+        {
+          "t": "Çözüm",
+          "d": "Olay sonuçlanır"
+        },
+        {
+          "t": "Fablda",
+          "d": "Sonunda öğüt verilir"
+        }
+      ],
+      "say": "Olay anlatan metinlerde olaylar bir zincir gibi ilerler. Serimde kişiler, zaman ve mekân tanıtılır. Düğümde bir çatışma çıkar ve merakın artar; çözümde ise olay bir sonuca bağlanır. Fablda bu zincirin sonunda sana bir öğüt verilir; kahramanlar da çoğu zaman konuşan hayvanlardır."
+    },
+    {
+      "type": "bullets",
+      "title": "Anlatıcı ve bakış açısı",
+      "items": [
+        "Kahraman anlatıcı: ben der, olayın içindedir",
+        "Gözlemci anlatıcı: dışarıdan, kamera gibi",
+        "İlahi bakış açısı: iç dünyayı da bilir"
+      ],
+      "say": "Anlatıcıyı tanımak için kişiye ve bilgiye bak. Kahraman anlatıcı ben diye anlatır ve yalnızca kendi gördüklerini, yaşadıklarını bilir. Gözlemci anlatıcı olayları dışarıdan, bir kamera gibi aktarır; kimsenin aklından geçeni söyleyemez. İlahi bakış açısında anlatıcı her şeyi bilir; kişilerin düşüncelerini, korkularını, hatta geleceğini bile anlatır."
+    },
+    {
+      "type": "compare",
+      "title": "Hikâye mi, anı mı?",
+      "left": {
+        "label": "Hikâye",
+        "items": [
+          "Olaylar kurgudur",
+          "Anlatıcı kurgusal bir sestir",
+          "Gerçekçi olsa da kurgudur"
+        ]
+      },
+      "right": {
+        "label": "Anı",
+        "items": [
+          "Olaylar yaşanmıştır",
+          "Anlatan yazarın kendisidir",
+          "Gerçek kişi, yer ve tarih geçer"
+        ]
+      },
+      "say": "Hikâye ile anı çok benzer görünebilir; ikisinde de olay, kişi, zaman ve mekân vardır, ikisi de ben diye anlatılabilir. Farkı gerçeklik belirler. Anıda olaylar yaşanmıştır ve anlatan yazarın kendisidir. Hikâyede ise olaylar ne kadar gerçekçi olursa olsun kurgudur ve ben diyen ses yazar değil, anlatıcıdır."
+    },
+    {
+      "type": "example",
+      "title": "Hangi tür?",
+      "q": "“Bence insan bir şehri kaybolduğu sokaklardan tanır.” Bu cümle hangi türe yakışır?",
+      "a": "Deneme: Yazar kendi görüşünü samimi bir dille paylaşıyor.",
+      "say": "Şimdi bir cümleye bakalım: Bence insan bir şehri kaybolduğu sokaklardan tanır. Burada anlatılan bir olay yok, gezilen bir yer de betimlenmiyor. Yazar bence diyerek kişisel bir görüşünü, kanıtlama kaygısı taşımadan paylaşıyor. Bu ipuçları seni denemeye götürür."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Önce metnin ailesini belirle",
+        "Dört soru: kim, gerçeklik, amaç, dil",
+        "Olay örgüsü: serim, düğüm, çözüm",
+        "Bakış açısını iç dünya ipucundan bul",
+        "Ben diye anlatılan her metin anı değildir"
+      ],
+      "say": "Toparlayalım: Önce metnin edebî mi, öğretici mi, çok modlu mu olduğunu belirle. Sonra kim anlatıyor, gerçek mi, amaç ne, dil nasıl diye sor. Olay anlatan metinde serim, düğüm ve çözümü, anlatıcının bakış açısını izle. Unutma, ben diye anlatılan her metin anı değildir; belirleyici olan yaşanmışlıktır."
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "tr-9-t3",
   "id": "tr-paragraf-yapisi",
   "title": "Paragrafın Yapısı: Giriş, Gelişme, Sonuç ve Akış",
   "minutes": 50,
@@ -862,6 +1129,253 @@ TYT.topic({
         "Olabilir: en az bir durumda doğru"
       ],
       "say": "Özetleyelim: Bu sorularda cevap her zaman verilen bilgidedir. Birlikte artan iki değer, neden sonuç ilişkisini kanıtlamaz. Kesinlikle doğru olan şık bütün durumlarda, doğru olabilir denen şık ise en az bir durumda doğrudur. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "tr-9-t3",
+  "id": "tr-cok-modlu-metinler",
+  "title": "Çok Modlu Metinler: Mülakat, Söyleşi, Belgesel ve Haberden Anlam",
+  "minutes": 40,
+  "level": 2,
+  "freq": 1,
+  "summary": "Mülakat, söyleşi, belgesel ve haber gibi çok modlu metinlerin dökümünden asıl görüşü, açık ve örtük iletiyi, öznel ifadeyi ve bilginin güvenilirliğini çıkarmayı öğreneceksin.",
+  "goals": [
+    "Dinleme/izleme metninde amaç belirler, tahminde bulunur, not alır ve tahminini ulaştığı sonuçla karşılaştırır.",
+    "Mülakat ve söyleşi dökümünde soruların içerikle tutarlılığını değerlendirir, konuşmacının asıl görüşünü belirler.",
+    "Belgeselde görsel ve işitsel unsurların iletiye katkısını, anlatıcının amacını, açık ve örtük iletiyi yorumlar.",
+    "Haber metninde 5N1K ögelerini, öznel ve nesnel ifadeleri ayırt eder; bilginin güvenilirliğini kaynak, kanıt, tarih ve uzman görüşüyle sorgular."
+  ],
+  "outcomes": [
+    {
+      "code": "TDE1.1",
+      "text": "9. sınıf, 3. tema (Anlamın Yapı Taşları): “Anlamın Yapı Taşları” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme"
+    },
+    {
+      "code": "TDE1.2",
+      "text": "9. sınıf, 3. tema (Anlamın Yapı Taşları): “Anlamın Yapı Taşları” temasında ele alınan metinlerde anlam oluşturabilme"
+    },
+    {
+      "code": "TDE1.3",
+      "text": "9. sınıf, 3. tema (Anlamın Yapı Taşları): “Anlamın Yapı Taşları” temasında ele alınan metinleri çözümleyebilme"
+    },
+    {
+      "code": "TDE1.2",
+      "text": "9. sınıf, 1. tema (Sözün İnceliği): “Sözün İnceliği” temasında ele alınan metinlerde anlam oluşturabilme"
+    },
+    {
+      "code": "TDE1.2",
+      "text": "10. sınıf, 2. tema (Kelimelerin Ritmi): “Kelimelerin Ritmi” temasında ele alınan metinlerde anlam oluşturabilme"
+    }
+  ],
+  "basis": "Genel İçerik Çerçevesi: çok modlu metinler birden fazla duyuya hitap eder, dinleme/izleme becerisine yöneliktir ve bilgi-medya okuryazarlığını geliştirir; her temada bir dinleme/izleme metni tahlil edilir (9/T1 mülakat, 9/T3 belgesel, 10/T2 söyleşi).",
+  "sections": [
+    {
+      "h": "Çok modlu metin nedir?",
+      "body": "**Çok modlu metin**, iletisini birden fazla anlatım yoluyla, yani söz, yazı, görüntü, ses, müzik ve grafikle birlikte kuran metindir. Bir belgeselde anlatıcının sesi, görüntü ve müzik; bir haber sitesinde başlık, fotoğraf ve video birlikte anlam üretir. Bu metinler birden fazla duyuya hitap eder; dinleme/izleme becerini ve **bilgi ve medya okuryazarlığını** geliştirir.\n\nSınav kâğıt üzerinde yapıldığı için dinleme/izleme metinleri sana **döküm** (konuşmanın yazıya geçirilmiş hâli, transkript) ve kısa **sahne betimi** olarak verilir. Örneğin: [Görüntü: Kurumuş göl yatağı; arka planda ağır bir müzik.] Sahne notları süs değildir; sorunun anahtarı çoğu zaman oradadır.\n\n> TYT'de nasıl sorulur? Senden dökümdeki konuşmacının asıl görüşünü, içerikle tutarsız soruyu, öznel ifadeyi, belgeselin amacını ya da güvenilirliği zayıflatan unsuru bulman istenir."
+    },
+    {
+      "h": "Dinlerken ve izlerken anlamı yönetmek",
+      "body": "Etkin bir dinleyici metne hazırlıksız girmez. Şu dört adımı izle:\n\n1. **Amaç belirle:** Bu metni neyi öğrenmek için dinliyor ya da izliyorum?\n2. **Tahmin et:** Başlıktan, ilk cümleden ya da açılış görüntüsünden içeriği öngör.\n3. **Not al:** Anahtar kavramları, iddiaları ve bunların dayanaklarını kısaca yaz.\n4. **Karşılaştır:** Tahminini metnin sonunda vardığın sonuçla karşılaştır. Tahminin doğrulandı mı, nerede değişti?\n\nNot alırken konuşmacının **kendi görüşünü**, başkasından **aktardığı görüşten** ayır. “Bazıları … diyor ama ben …” kalıbında asıl görüş çoğunlukla “ama”dan sonra gelir. Örnek ve anı ise görüşü destekleyen yan bilgidir."
+    },
+    {
+      "h": "Mülakat ve söyleşi",
+      "body": "**Mülakat** (görüşme), bir kişinin belli bir konudaki görüşlerini öğrenmek için önceden hazırlanmış sorularla yapılan, soru-cevap düzenindeki konuşmadır. **Söyleşi** de karşılıklı bir konuşmadır ama genellikle daha sohbet havasında ilerler: Sorular esnek bir sırayla gelir, konuşmacılar birbirinin sözünü geliştirir; **konuşma dilinin akıcılığı** ve doğallığı öne çıkar.\n\nBir mülakatı ya da söyleşiyi değerlendirirken şu ölçütlere bak:\n\n- Sorular konuyla ve önceki cevaplarla **tutarlı** mı?\n- Sorular ve cevaplar **açık ve anlaşılır** mı?\n- Konuşmacı düşüncesini örnek, gerekçe ya da deneyimle **destekleyip** ikna edici oluyor mu?\n\nÖrneğin bir bilim insanıyla iklim değişikliği üzerine yapılan mülakatta “En sevdiğiniz film hangisi?” sorusu içerikle **tutarsızdır**.\n\n> Dikkat: Edebiyatta “söyleşi (sohbet)”, yazarın okurla konuşur gibi yazdığı bir yazı türünün de adıdır. Burada ele aldığımız ise iki ya da daha çok kişi arasında geçen sözlü söyleşidir."
+    },
+    {
+      "h": "Belgesel: Görüntü, ses ve anlatıcı",
+      "body": "**Belgesel**, gerçek olayları, kişileri, yerleri ya da doğayı görüntülere ve belgelere dayanarak anlatan filmdir. İletiyi yalnızca anlatıcı metni taşımaz; görüntü, müzik, doğal ses, harita, grafik ve alt yazı da anlama katkı sağlar. Anlatıcı “Göl her yaz biraz daha küçülüyor.” derken ekranda çatlamış toprak ve iskeleden uzaklaşmış su gösteriliyorsa görüntü, sözü kanıtlar ve güçlendirir.\n\n- **Açık ileti:** Anlatıcının doğrudan söylediğidir.\n- **Örtük ileti:** Görüntü seçimi, müzik ve vurguyla sezdirilen dolaylı iletidir.\n- **Anlatıcının amacı:** Bilgilendirmek, farkındalık oluşturmak ya da bir değeri korumaya çağırmak olabilir.\n\nAmacı bulmak için kapanış sözüne ve son sahneye özellikle dikkat et. Belgeselin **konusunu** **amacıyla** karıştırma: Konu bir zanaat olabilir; amaç ise o zanaatın kaybolmak üzere olduğuna dikkat çekmek olabilir."
+    },
+    {
+      "h": "Haber metni: 5N1K, nesnellik ve güvenilirlik",
+      "body": "**Haber**, güncel bir olayı **ne, nerede, ne zaman, nasıl, neden, kim** (5N1K) sorularını cevaplayacak biçimde aktarır. En önemli bilgi genellikle başta verilir; buna **ters piramit** düzeni denir. Haber dilinde **nesnellik** esastır:\n\n| Nesnel ifade | Öznel ifade |\n| --- | --- |\n| Fuara 1.200 kişi katıldı. | Fuar muhteşem bir kalabalığı ağırladı. |\n| Doğruluğu kanıtlanabilir. | Kişisel yargı, duygu ya da beğeni içerir. |\n\nBir bilginin **güvenilir** olup olmadığını şu sorularla sına:\n\n- **Kaynak:** Adı ve kurumu belli mi, yoksa “uzmanlar söylüyor” gibi belirsiz mi?\n- **Kanıt:** Veri, belge, ölçüm ya da görüntü var mı?\n- **Tarih:** Bilginin tarihi belirtilmiş mi, güncel mi?\n- **Uzman görüşü:** Görüş, konunun gerçek uzmanından mı geliyor?\n\nSon olarak **gerçek-kurgu ayrımını** yap: Haber ve belgesel gerçeğe dayanır; öykü ve dizi kurgudur. Kaynaksız, abartılı ve duygu yüklü bir “haber” kurguya yaklaştıkça güvenilirliğini yitirir."
+    }
+  ],
+  "keyPoints": [
+    "Çok modlu metin; söz, yazı, görüntü, ses ve müzik gibi birden fazla anlatım yolunu birlikte kullanır ve birden fazla duyuya hitap eder.",
+    "Sınavda dinleme/izleme metinleri döküm ve sahne betimiyle verilir; sahne notları da anlam taşır.",
+    "Etkin dinleme/izleme dört adımdır: amaç belirle, tahmin et, not al, tahminini sonuçla karşılaştır.",
+    "Mülakat: bir kişinin görüşlerini öğrenmek için belli bir konuda, önceden hazırlanmış sorularla yapılan soru-cevap düzenindeki konuşma.",
+    "Söyleşi: genellikle daha sohbet havasında, esnek sırayla ilerleyen karşılıklı konuşma; konuşma dilinin akıcılığı öne çıkar.",
+    "İyi bir soru konuyla tutarlı, açık ve anlaşılırdır; iyi bir cevap düşünceyi örnek ve gerekçeyle destekler.",
+    "Belgeselde açık ileti doğrudan söylenir; örtük ileti görüntü, müzik ve vurguyla sezdirilir.",
+    "Haber 5N1K'ye cevap verir (ne, nerede, ne zaman, nasıl, neden, kim); en önemli bilgi başta verilir (ters piramit).",
+    "Nesnel ifade kanıtlanabilir; öznel ifade kişisel yargı, duygu ya da beğeni içerir.",
+    "Güvenilirlik ölçütleri: belirli kaynak, somut kanıt, belirtilmiş tarih, alanında uzman görüşü. Haber ve belgesel gerçeğe, öykü ve dizi kurguya dayanır."
+  ],
+  "pitfalls": [
+    "Konuşmacının başkasından aktardığı ya da eleştirdiği düşünceyi onun asıl görüşü sanmak.",
+    "Sahne betimini (görüntü, müzik, ses notu) atlayıp yalnızca anlatıcı metnine bakmak; örtük ileti çoğu zaman görüntüdedir.",
+    "Sayı içeren her cümleyi nesnel saymak: “Yalnızca 200 kişinin katılması utanç vericiydi.” cümlesi sayı içerse de öznel bir yargı taşır.",
+    "Haberde kaynağı belirtilerek aktarılan bir görüşü habercinin öznel yargısı sanmak; görüşün kime ait olduğunu aktarmak nesnel bir bilgidir.",
+    "“Uzmanlar uyarıyor”, “araştırmalar gösteriyor” gibi kaynağı belirsiz ifadeleri kanıt saymak.",
+    "Belgeselin konusunu amacıyla karıştırmak: Konu bakırcılık olabilir, amaç ise bu zanaatın kaybolmak üzere olduğuna dikkat çekmektir."
+  ],
+  "examples": [
+    {
+      "q": "Bir şairle yapılmış mülakattan döküm:\n\nMuhabir: Şiire nasıl başladınız?\n\nŞair: Annemin akşamları söylediği ninnilerle. Ama asıl merak ettiğim şu: Şiir bugün neden hâlâ okunuyor?\n\nMuhabir: Sizce neden?\n\nŞair: Bazı arkadaşlarım, sosyal medyada her şey kısaldığı için şiirin öldüğünü söylüyor. Ben tersini düşünüyorum. Kısa bir dize, telefon ekranında bile insanı durdurabiliyor. Geçen ay bir öğrencim, otobüste okuduğu iki dizeyi defterine yazıp bana getirdi. Şiir biçim değiştiriyor ama okurunu kaybetmiyor.\n\nŞairin bu dökümdeki asıl görüşü nedir?",
+      "a": "1. Soru kökü “asıl görüş” istiyor. Konuşmacının savunduğu ve gerekçelendirdiği yargıyı arıyoruz.\n2. “Şiirin öldüğü” düşüncesi şaire ait değil; bunu arkadaşlarından aktarıyor ve “Ben tersini düşünüyorum.” diyerek karşı çıkıyor.\n3. Ninni anısı, şiire nasıl başladığını anlatan yan bilgidir.\n4. “Kısa bir dize insanı durdurabiliyor” gerekçesi ve öğrenci örneği tek bir yargıyı destekliyor.\n5. Sonuç: Şaire göre şiir biçim değiştirse de okurunu kaybetmiyor; sosyal medya şiiri öldürmüyor."
+    },
+    {
+      "q": "Okul gazetesinde çıkan haber:\n\n“Okulumuzun bilim kulübü, 14 Mart'ta konferans salonunda geri dönüşüm sergisi açtı. Sergide öğrencilerin atık malzemeyle yaptığı 35 eser yer aldı. Herkesi büyüleyen sergi, okulun gelmiş geçmiş en iyi etkinliğiydi. Kulüp danışmanı kimya öğretmeni Ayşe Kaya, eserlerin satışından elde edilecek gelirin okul kütüphanesine aktarılacağını söyledi.”\n\nHaberdeki 5N1K ögelerini bul, öznel cümleyi belirle ve haberin güvenilirliğini değerlendir.",
+      "a": "1. 5N1K: Kim? Bilim kulübü. Ne? Geri dönüşüm sergisi açtı. Nerede? Konferans salonunda. Ne zaman? 14 Mart'ta. Nasıl? Öğrencilerin atık malzemeyle yaptığı 35 eser sergilenerek. Neden? Açıkça yazılmamış; bu, haberin eksiği sayılabilir.\n2. Öznel cümle: “Herkesi büyüleyen sergi, okulun gelmiş geçmiş en iyi etkinliğiydi.” Herkesin büyülendiği ve serginin “en iyi” olduğu kanıtlanamaz; bu, yazarın kişisel yargısıdır.\n3. Güvenilirliği destekleyenler: tarih, yer ve eser sayısı gibi somut bilgiler; adı ve görevi belirtilen bir kaynak (kulüp danışmanı).\n4. Sonuç: Haber büyük ölçüde nesneldir. Öznel cümle çıkarılır ve serginin amacı eklenirse haber dili güçlenir."
+    },
+    {
+      "q": "Bir kültür belgeselinden döküm ve sahne notları:\n\n[Görüntü: Bakırcılar çarşısının eski fotoğrafları. Kalabalık bir çekiç sesi duyuluyor.]\n\nAnlatıcı: Bu çarşıda bir zamanlar kırk usta çalışırdı.\n\n[Görüntü: Kepenkleri inik dükkânlar. Müzik yavaşlıyor; çekiç sesi teke iniyor.]\n\nAnlatıcı: Bugün ise yalnızca bir ustanın çekici duyuluyor.\n\n[Görüntü: Ustanın yanındaki boş tabure yakın çekimde gösteriliyor.]\n\nBelgeselin açık ve örtük iletisi nedir? Sahne notları iletiye nasıl katkı sağlıyor?",
+      "a": "1. Açık ileti anlatıcının sözlerindedir: Çarşıdaki usta sayısı kırktan bire düşmüştür.\n2. Sahne notlarına bak: kepenkleri inik dükkânlar, yavaşlayan müzik, teke inen çekiç sesi ve boş tabure. Hiçbiri sözle söylenmiyor ama hepsi azalmayı ve yalnızlığı gösteriyor.\n3. Boş tabure özellikle önemlidir: Ustanın yanında ondan zanaatı öğrenecek bir çırak yoktur.\n4. Örtük ileti: Bakırcılık, aktarılacak kimse kalmadığı için kaybolmak üzeredir.\n5. Katkı: Görüntü ve ses, anlatıcının verdiği sayısal bilgiyi somutlaştırır; izleyicide kayıp duygusu ve farkındalık oluşturur. Belgeselin amacı da bu farkındalığı yaratmaktır."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir radyo programında yayımlanan bilim söyleşisinden döküm:\n\nSunucu: Birkaç gece az uyusak ne olur ki? Hafta sonu telafi ederiz.\n\nBilim insanı: Çoğu kişi böyle düşünüyor, keşke öyle olsa! Uyku, gün içinde öğrendiklerimizin beyinde pekiştiği zaman dilimidir. Öğrencilerle yaptığımız bir çalışmada, sınavdan önceki gece uykusunu kısanlar ertesi gün öğrendiklerinin bir kısmını hatırlamakta zorlandı. Yani uykuyu ertelenebilir bir dinlenme olarak değil, öğrenmenin bir parçası olarak görmeliyiz.\n\nBu dökümde bilim insanının asıl görüşü aşağıdakilerden hangisidir?",
+      "choices": [
+        "Hafta sonu uzun uyumak, hafta içinde biriken uyku açığını kapatmanın etkili bir yoludur.",
+        "Öğrenciler sınavdan önceki gece kesinlikle ders çalışmamalıdır.",
+        "Uyku ertelenebilir bir dinlenme değil, öğrenmenin bir parçasıdır.",
+        "Radyo programları, bilimsel bilgiyi yaymanın en etkili aracıdır.",
+        "Az uyumanın tek olumsuz etkisi gün içinde yorgunluk hissetmektir."
+      ],
+      "answer": 2,
+      "why": "Bilim insanı, sunucunun “hafta sonu telafi ederiz” düşüncesine “keşke öyle olsa” diyerek karşı çıkıyor; ardından çalışma örneğiyle desteklediği yargıyı “Yani…” diye sonuca bağlıyor. Asıl görüş bu sonuç cümlesidir. Hafta sonu telafisi eleştirilen görüştür; sınav gecesi hiç çalışmama, radyonun etkinliği ve yorgunluğun tek etki olması ise metinde yer almaz."
+    },
+    {
+      "q": "Okul dergisi için bir şairle “şiirde doğa imgeleri” konulu bir mülakat hazırlanıyor. Muhabirin soru listesi şöyledir:\n\n(I) Şiirlerinizde en sık hangi doğa imgelerine yer veriyorsunuz?\n\n(II) Çocukluğunuzun geçtiği köy bu imgeleri nasıl etkiledi?\n\n(III) “Kırık söğüt” imgesiyle okura ne duyurmak istediniz?\n\n(IV) Kitaplarınızın satışından elde ettiğiniz geliri nasıl değerlendiriyorsunuz?\n\n(V) Doğa imgelerini kullanırken hangi şairlerden etkilendiniz?\n\nNumaralanmış sorulardan hangisi mülakatın konusuyla tutarsızdır?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 3,
+      "why": "Mülakatın konusu şiirdeki doğa imgeleridir. I, II, III ve V numaralı sorular imgelerin türünü, kaynağını, anlamını ve şairin etkilendiği isimleri sorar. IV numaralı soru ise kitap gelirine yöneliktir; konuyla ilgisi yoktur ve mülakatın tutarlılığını bozar."
+    },
+    {
+      "q": "Okul sitesinde yayımlanan haber:\n\n(I) Okulumuzun voleybol takımı, 22 Nisan'da ilçe spor salonunda oynanan finalde rakibini 3-1 yendi. (II) Coşkulu taraftarların desteğiyle oynanan maç, salonu unutulmaz bir şölene çevirdi. (III) Bu sonuçla takım, il finallerine katılma hakkı kazandı. (IV) Maçı yaklaşık 400 seyirci izledi. (V) Takım kaptanı Elif Demir, maçtan sonra yaptığı açıklamada sezonun en zor maçını oynadıklarını söyledi.\n\nBu haberde habercinin kendi öznel yargısını yansıtan cümle hangisidir?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 1,
+      "why": "II numaralı cümledeki “coşkulu” ve “unutulmaz bir şölen” ifadeleri habercinin kişisel değerlendirmesidir; doğruluğu ölçülemez. V numaralı cümledeki “en zor maç” yargısı kaptana aittir ve kaynağı belirtilerek aktarılmıştır; bu aktarım nesneldir. I, III ve IV ise doğrulanabilir bilgiler içerir."
+    },
+    {
+      "q": "Bir kültür belgeselinin dökümü ve sahne notları:\n\n[Görüntü: Köy evinde, tezgâh başında yaşlı bir kadın kilim dokuyor. Yalnızca tezgâhın ritmik sesi duyuluyor.]\n\nAnlatıcı: Fatma Hanım'ın parmakları altmış yıldır aynı motifleri dokuyor.\n\n[Görüntü: Motiflerin yakın çekimi; ekranda adları yazıyor: elibelinde, koçboynuzu, muska.]\n\nAnlatıcı: Her motifin bir anlamı var; kimi bereketi, kimi gücü, kimi korunmayı anlatıyor.\n\n[Görüntü: Köy okulunda Fatma Hanım, tezgâh başındaki öğrencilere motif dokumayı gösteriyor. Müzik yükseliyor.]\n\nAnlatıcı: Bu motifler ancak öğrenilirse yaşar.\n\nBu belgeselin temel amacı aşağıdakilerden hangisidir?",
+      "choices": [
+        "Kilim dokumanın bütün teknik aşamalarını izleyiciye adım adım öğretmek",
+        "Köy yaşamını şehir yaşamıyla karşılaştırarak köyün üstünlüğünü göstermek",
+        "Kilimlerin piyasa değerini ve satış yollarını izleyiciye tanıtmak",
+        "Dokuma ustasının hayat hikâyesini doğumundan bugüne kadar anlatmak",
+        "Kilim motiflerinde yaşayan kültürel mirasın yeni kuşaklara aktarılmasına dikkat çekmek"
+      ],
+      "answer": 4,
+      "why": "Anlatıcının kapanış cümlesi (“Bu motifler ancak öğrenilirse yaşar.”), Fatma Hanım'ın öğrencilere motif dokumayı gösterdiği son sahne ve yükselen müzik, mirasın aktarılması iletisini öne çıkarır. Dokuma yalnızca gösterilir, teknik aşamalar adım adım anlatılmaz; piyasa değeri, köy-şehir karşılaştırması ve ustanın bütün hayat hikâyesi ise metinde yer almaz."
+    },
+    {
+      "q": "Bir haber sitesinde 12 Ekim tarihiyle yayımlanan haber:\n\n“Yapılan yeni bir araştırma, her gün en az yarım saat kitap okuyan gençlerin kelime dağarcığının okumayanlara göre yüzde 30 daha geniş olduğunu ortaya koydu. Uzmanlar, gençlere günlük okuma alışkanlığı edinmelerini öneriyor.”\n\nBu haberin güvenilirliğini en çok zayıflatan unsur aşağıdakilerden hangisidir?",
+      "choices": [
+        "Araştırmayı kimin yaptığının ve öneren uzmanların kim olduğunun belirtilmemesi",
+        "Haberin yayımlandığı tarihin okura açıkça belirtilmiş olması",
+        "Araştırma bulgusunun yüzde gibi sayısal bir veriyle ifade edilmesi",
+        "Haberin gençlerin ilgisini çekebilecek bir konuyu ele alması",
+        "Haberin kısa cümlelerle ve anlaşılır bir dille yazılmış olması"
+      ],
+      "answer": 0,
+      "why": "Haberde araştırmayı yapan kurum ya da kişi ve öneride bulunan uzmanların kimliği verilmemiştir; kaynak belirsiz olduğu için bilgi doğrulanamaz. Tarihin belirtilmesi güvenilirliği artırır. Sayısal veri tek başına bir zayıflık değildir; sorun, verinin kaynağının gösterilmemesidir. Konunun ilgi çekici olması ve dilin anlaşılırlığı güvenilirliği zayıflatmaz."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Çok Modlu Metinler",
+      "subtitle": "Mülakat, söyleşi, belgesel ve haberden anlam",
+      "say": "Merhaba, bugün çok modlu metinleri konuşacağız. Bir belgesel izlerken ya da bir söyleşi dinlerken anlam yalnızca sözlerden gelmez; görüntü, ses ve müzik de konuşur. Sınavda bu metinler kâğıda döküm ve sahne notu olarak gelir. Hadi, bu dökümleri nasıl okuyacağını birlikte öğrenelim."
+    },
+    {
+      "type": "steps",
+      "title": "Dinlerken ve izlerken dört adım",
+      "items": [
+        "Amaç belirle: Neyi öğrenmek istiyorum?",
+        "Tahmin et: Başlık ve ilk görüntü ne diyor?",
+        "Not al: kavram, iddia ve dayanak",
+        "Karşılaştır: Tahminim sonuçla örtüştü mü?"
+      ],
+      "say": "Bir metni dinlemeden ya da izlemeden önce amacını belirle, sonra başlıktan veya ilk görüntüden yola çıkarak içeriği tahmin et. Dinlerken anahtar kavramları, iddiaları ve dayanakları kısaca not al. En sonda tahminini vardığın sonuçla karşılaştır; nerede yanıldığını görmek de öğrenmenin bir parçasıdır."
+    },
+    {
+      "type": "compare",
+      "title": "Mülakat ve söyleşi",
+      "left": {
+        "label": "Mülakat",
+        "items": [
+          "Belli konu, önceden hazırlanmış sorular",
+          "Soru-cevap düzeni korunur",
+          "Amaç: kişinin görüşünü öğrenmek"
+        ]
+      },
+      "right": {
+        "label": "Söyleşi",
+        "items": [
+          "Sohbet havasında ilerler",
+          "Sorular esnek sırayla gelir",
+          "Konuşma dilinin akıcılığı öne çıkar"
+        ]
+      },
+      "say": "Mülakatta görüşmeci, belli bir konuda önceden hazırladığı soruları sorar ve soru cevap düzeni korunur. Söyleşi ise genellikle daha sohbet havasındadır; sorular esnek bir sırayla gelir, konuşmanın doğallığı ve akıcılığı öne çıkar. İkisinde de soruların konuyla tutarlı, cevapların açık ve gerekçeli olmasına dikkat et."
+    },
+    {
+      "type": "bullets",
+      "title": "Belgeseli çözümle",
+      "items": [
+        "Görüntü sözü kanıtlar ve güçlendirir",
+        "Müzik ve doğal ses duyguyu yönlendirir",
+        "Açık ileti: anlatıcının söyledikleri",
+        "Örtük ileti: görüntü ve vurguyla sezdirilen",
+        "Amaç: bilgilendirmek, farkındalık yaratmak"
+      ],
+      "say": "Belgeselde iletiyi tek başına anlatıcı taşımaz. Görüntü sözü kanıtlar, müzik duyguyu yönlendirir, doğal sesler seni mekâna taşır. Anlatıcının doğrudan söylediği açık iletidir; görüntü seçimi ve vurguyla sezdirilen ise örtük iletidir. Bu yüzden dökümdeki sahne notlarını asla atlama."
+    },
+    {
+      "type": "example",
+      "title": "Sahne notundan örtük ileti",
+      "q": "Anlatıcı: “Bu çarşıda kırk usta çalışırdı, bugün bir usta kaldı.” Görüntü: kepenkleri inik dükkânlar, ustanın yanında boş bir tabure. Örtük ileti nedir?",
+      "a": "Zanaatı devralacak çırak yok; bakırcılık kaybolmak üzere.",
+      "say": "Şu döküme bak. Anlatıcı yalnızca usta sayısının kırktan bire düştüğünü söylüyor; kepenkleri inik dükkânlar ve boş tabure ise başka bir şey anlatıyor: Ustanın yerini alacak bir çırak yok. Yani örtük ileti, bu zanaatın kaybolmak üzere olduğudur."
+    },
+    {
+      "type": "formula",
+      "title": "Haberin iskeleti",
+      "formula": "5N1K: Ne, Nerede, Ne zaman, Nasıl, Neden, Kim",
+      "note": "En önemli bilgi başta: ters piramit düzeni",
+      "say": "Haber metni altı temel soruya cevap verir: ne oldu, nerede oldu, ne zaman oldu, nasıl oldu, neden oldu ve kim yaptı. Bu soruların cevapları genellikle ilk paragrafta toplanır, çünkü haberde en önemli bilgi başa yazılır. Bir haberi okurken önce bu iskeleti çıkar."
+    },
+    {
+      "type": "bullets",
+      "title": "Nesnellik ve güvenilirlik",
+      "items": [
+        "Nesnel: kanıtlanabilir bilgi",
+        "Öznel: kişisel yargı ve duygu",
+        "Kaynak ve kanıt belli mi?",
+        "Tarih ve uzman görüşü var mı?",
+        "Gerçek mi, kurgu mu?"
+      ],
+      "say": "Haberde nesnel ifade, doğruluğu kanıtlanabilen bilgidir; muhteşem ya da unutulmaz gibi yargılar ise öznel ifadedir. Bir bilgiye güvenmeden önce dört şeye bak: kaynak belli mi, kanıt var mı, tarih yazılmış mı ve görüş gerçekten alanın uzmanından mı geliyor? Son olarak gerçekle kurguyu birbirinden ayır."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Anlam: söz, görüntü ve sesin birleşimi",
+        "Amaç, tahmin, not, karşılaştırma",
+        "Mülakat ve söyleşide tutarlı soru",
+        "Belgeselde açık ve örtük ileti",
+        "Haberde 5N1K, nesnellik, güvenilirlik"
+      ],
+      "say": "Toparlayalım: Çok modlu metinde anlam söz, görüntü ve sesin birleşiminden doğar; dinlerken amaç belirle, tahmin et, not al ve karşılaştır. Mülakat ve söyleşide soruların tutarlılığına, belgeselde örtük iletiye, haberde ise nesnelliğe ve kaynağa dikkat et. Şimdi mini testle kendini dene!"
     }
   ]
 });

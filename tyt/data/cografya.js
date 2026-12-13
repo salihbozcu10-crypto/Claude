@@ -1508,6 +1508,271 @@ TYT.topic({
 });
 
 TYT.topic({
+  "unit": "cog-9-u3",
+  "id": "cog-iklim-degisikligi",
+  "title": "İklim Sistemindeki Değişiklikler ve Aşırı Hava Olayları",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Geçmişteki buzul ve buzul arası dönemlerden bugünkü küresel iklim değişikliğine kadar iklimdeki değişimleri, bunların neden ve sonuçlarını, aşırı hava olaylarına karşı alınacak önlemleri ve halk takvimiyle bilimsel tahmin arasındaki farkı öğreneceksin.",
+  "goals": [
+    "Geçmişteki buzul ve buzul arası dönemleri bilimsel kanıtlarıyla açıklar.",
+    "Küresel iklim değişikliğinin neden ve sonuçlarını yorumlar, bunları neden-sonuç zinciri hâlinde sıralar.",
+    "Sıcaklık eğilimi tablosundan kanıta dayalı öngörüde bulunur, azaltım ve uyum önlemlerini ayırt eder.",
+    "Aşırı hava olaylarının günlük hayata etkilerini ilişkilendirir ve uygun bireysel önlemlere ilişkin yargıda bulunur.",
+    "Halk takvimi ile bilimsel hava tahminini karşılaştırır."
+  ],
+  "outcomes": [
+    {
+      "code": "COĞ.9.3.4",
+      "text": "İklim sistemi ve sürecinde meydana gelen değişiklikleri algılayabilme"
+    },
+    {
+      "code": "COĞ.9.3.1",
+      "text": "Hava olaylarının günlük hayata etkisini gözleme dayalı tahmin edebilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Geçmişten günümüze iklim değişimleri",
+      "body": "İklim, bir yerde en az 30 yıl boyunca gözlenen hava koşullarının ortalamasıdır ve hiçbir zaman sabit kalmamıştır. Son yaklaşık 2,6 milyon yılda, buzulların geniş alanları kapladığı **buzul dönemleri** ile daha ılık **buzul arası dönemler** birbirini izledi. Son buzul döneminin en soğuk evresi yaklaşık 20.000 yıl önce yaşandı; içinde bulunduğumuz ılık dönem yaklaşık 11.700 yıl önce başladı.\n\nTermometre kayıtları yalnızca son birkaç yüzyılı kapsar. Daha eski iklimi doğal kayıtlar anlatır:\n\n- **Buz çekirdekleri:** İçlerine hapsolmuş hava kabarcıkları geçmiş atmosferin bileşimini gösterir.\n- **Ağaç halkaları:** Geniş halka büyümeye elverişli (ılık, yağışlı), dar halka kurak ya da soğuk bir yılı gösterir.\n- **Tortul katmanlar:** Göl ve deniz tabanında biriken katmanlar dönemin koşullarını kaydeder.\n- **Fosil ve polenler:** O dönemde yaşayan canlılar ve yetişen bitkiler iklimi yansıtır.\n\nBu doğal değişimlerin başlıca nedenleri Dünya'nın yörüngesi ve eksen eğikliğindeki uzun dönemli değişimler, Güneş etkinliğindeki dalgalanmalar ve büyük volkanik patlamalardır."
+    },
+    {
+      "h": "Küresel iklim değişikliği: nedenler ve sonuçlar",
+      "body": "Bugünkü değişimi geçmiştekilerden ayıran, **çok hızlı** ve **insan kaynaklı** olmasıdır. Sera etkisi doğaldır; o olmasaydı Dünya'nın ortalama sıcaklığı yaklaşık −18 °C olurdu. Sorun, insan faaliyetleriyle bu etkinin güçlenmesidir.\n\n**Nedenler:** kömür, petrol ve doğal gaz gibi fosil yakıtların yakılmasıyla karbondioksit (CO₂) salımının artması; CO₂'yi depolayan ormanların yok edilmesi (ormansızlaşma); tarım, hayvancılık ve kentleşmeyle arazi kullanımının değişmesi.\n\n**Sonuçlar:**\n\n- Sıcaklık artışı: IPCC'ye göre 2011–2020 dönemi, 1850–1900 ortalamasından yaklaşık 1,1 °C daha sıcak geçmiştir.\n- Kriyosferin (buz ve kar örtüsü) küçülmesi: dağ buzulları geri çekilir, deniz buzu azalır, donmuş topraklar çözülür.\n- Deniz seviyesinin yükselmesi: karadaki buzulların erimesi ve ısınan suyun genleşmesiyle 1901–2018 arasında yaklaşık 20 cm.\n- Kuraklık ve diğer aşırı hava olaylarının sıklaşması.\n- Ekosistemlerin bozulması, türlerin yükseklere ya da kutuplara doğru kayması, biyoçeşitlilik kaybı.\n- Tarımda verim ve ürün deseninin değişmesi, su kaynaklarının azalması.\n\nBu değişimleri grafik, harita ve uydu görüntüsü gibi **coğrafi temsillerle** karşılaştırır, neden-sonuç sırasına koyarsın:\n\n`fosil yakıt → sera gazı artışı → ısınma → buzul erimesi ve suyun genleşmesi → deniz seviyesinin yükselmesi`"
+    },
+    {
+      "h": "Kanıta dayalı öngörü ve önlemler",
+      "body": "Aşağıdaki tablo bir istasyonun on yıllık ortalamalarını gösteriyor (**örnek veri**):\n\n| Dönem | Ortalama sıcaklık |\n| --- | --- |\n| 1981–1990 | 12,1 °C |\n| 1991–2000 | 12,4 °C |\n| 2001–2010 | 12,8 °C |\n| 2011–2020 | 13,2 °C |\n\nHer on yılda 0,3–0,4 °C artış var. Eğilim sürerse 2021–2030 ortalaması yaklaşık 13,5–13,6 °C olabilir. Bu kesinlik değil, olasılıktır; istasyonun çevresi kentleştiyse **kentsel ısı adası** da artışta pay sahibi olabilir.\n\nIsınma beşerî faaliyetleri de etkiler: ekim ve hasat zamanları kayar, kayak turizmi zarar görür, yazın soğutma için enerji talebi artar.\n\n- **Azaltım** (sera gazını azaltır): yenilenebilir enerji (güneş, rüzgâr, jeotermal), enerji verimliliği, ağaçlandırma, toplu taşıma.\n- **Uyum** (etkilere hazırlanır): damla sulama, kuraklığa dayanıklı tohum, kıyı koruma yapıları, erken uyarı sistemleri."
+    },
+    {
+      "h": "Aşırı hava olayları ve önlemler",
+      "body": "Aşırı hava olayı, olağan koşulların çok dışına çıkan ve can ile mal kaybına yol açabilen hava olayıdır. Küresel ısınmayla sıcak hava dalgaları sıklaşıyor; daha çok su buharı taşıyan ısınmış atmosfer, kısa sürede daha şiddetli yağışlara yol açabiliyor. Önce tehlikeyi, sonra bireysel önlemi oku:\n\n- **Sıcak hava dalgası:** sıcak çarpması, orman yangını. Öğle saatlerinde güneşten korun, bol su iç.\n- **Soğuk hava dalgası:** don, buzlanma, sobadan karbonmonoksit zehirlenmesi. Kat kat giyin, sobanı kontrol ettir.\n- **Fırtına:** çatı uçması, ağaç devrilmesi. Balkondaki eşyaları sabitle, ağaç ve direk altında durma.\n- **Yıldırım düşmesi:** yaralanma, yangın. Tek başına duran ağacın altına sığınma, bir binaya gir.\n- **Dolu:** ürün ve araç hasarı. Aracını kapalı alana çek.\n- **Kuraklık:** su kıtlığı, verim kaybı. Suyu tasarruflu kullan.\n- **Aşırı yağış:** sel, taşkın, heyelan. Dere yataklarından ve su basmış alt geçitlerden uzak dur."
+    },
+    {
+      "h": "Halk takvimi ve bilimsel tahmin",
+      "body": "**Halk takvimi**, insanların yüzyıllarca doğayı gözleyerek oluşturduğu, tarım ve hayvancılık işlerine yön veren yerel bilgi birikimidir:\n\n- **Zemheri:** Kışın en soğuk dönemi (aralık sonu–ocak).\n- **Cemre:** Şubatın ikinci yarısı ile mart başında sırasıyla havaya, suya ve toprağa düştüğüne inanılan ısınma işareti.\n- **Kocakarı soğuğu:** Mart ayında, havalar ısınmaya başlamışken gelen kısa süreli soğuk.\n- **Pastırma yazı:** Sonbaharda, çoğunlukla ekim sonu ile kasım başında yaşanan ılık ve güneşli günler.\n\nHalk takvimi gözleme dayanır ama ölçüme dayanmaz; her yıl ve her yerde tutmaz. **Bilimsel tahmin** ise sıcaklık, basınç, nem ve rüzgâr ölçümlerini, uydu ve radar verilerini bilgisayar modelleriyle işler ve sonucu olasılıkla verir."
+    }
+  ],
+  "keyPoints": [
+    "İklim en az 30 yıllık ortalamadır; tek bir sıcak yaz ya da soğuk kış iklim değişikliğini tek başına kanıtlamaz ya da çürütmez.",
+    "Geçmiş iklimin kanıtları: buz çekirdekleri, ağaç halkaları, tortul katmanlar, fosil ve polenler.",
+    "İklimin doğal değişim nedenleri: yörünge ve eksen eğikliğindeki değişimler, Güneş etkinliği, büyük volkanik patlamalar.",
+    "Günümüzdeki hızlı ısınmanın ana nedeni; fosil yakıt kullanımı, ormansızlaşma ve arazi kullanımı değişimiyle artan sera gazlarıdır.",
+    "İklim sisteminin bileşenleri atmosfer, hidrosfer, kriyosfer, litosfer ve biyosferdir; bir değişim zincirleme olarak birkaçını etkiler.",
+    "Deniz seviyesini yükselten, karadaki buzulların erimesi ve ısınan suyun genleşmesidir.",
+    "Azaltım sera gazını azaltır (yenilenebilir enerji, enerji verimliliği, ağaçlandırma); uyum etkilere hazırlanır (damla sulama, kıyı koruma, erken uyarı).",
+    "Aşırı hava olayları: sıcak ve soğuk hava dalgası, fırtına, yıldırım, dolu, kuraklık, aşırı yağış; en temel önlem resmî meteorolojik uyarıları takip etmektir.",
+    "Halk takvimi (zemheri, cemre, kocakarı soğuğu, pastırma yazı) gözleme dayanır; bilimsel tahmin ölçüm, uydu, radar ve bilgisayar modellerine dayanır."
+  ],
+  "pitfalls": [
+    "Hava ile iklimi karıştırmak: “Bu kış çok kar yağdı, demek ki küresel ısınma yok.” yargısı yanlıştır; iklim uzun dönemli ortalamaya bakar.",
+    "Ozon tabakasının incelmesini küresel ısınmanın nedeni sanmak: ozon incelmesi, zararlı morötesi ışınlarla ilgili ayrı bir sorundur.",
+    "Denizde yüzen buzun erimesinin deniz seviyesini belirgin biçimde yükselttiğini sanmak: yüzen buz zaten suyun içindedir, eridiğinde seviye neredeyse değişmez. Asıl etki kara buzullarının erimesinden ve suyun ısınıp genleşmesinden gelir.",
+    "Sera etkisini tamamen zararlı sanmak: doğal sera etkisi olmasaydı Dünya'nın ortalama sıcaklığı yaklaşık −18 °C olurdu; sorun, güçlenen sera etkisidir.",
+    "Isınmanın her yerde aynı biçimde yaşandığını sanmak: bazı bölgeler kuraklaşırken bazılarında şiddetli yağışlar artar; Kuzey Kutbu çevresi dünya ortalamasından daha hızlı ısınır.",
+    "Halk takvimindeki tarihleri kesin hava tahmini gibi kullanmak: halk takvimi yerel gözleme dayanır, her yıl ve her yerde tutmaz."
+  ],
+  "examples": [
+    {
+      "q": "Aşağıdaki olayları neden-sonuç ilişkisine göre baştan sona sırala.\n\n- I. Kıyı ovalarında taşkınların artması\n- II. Fosil yakıt tüketiminin artması\n- III. Karalardaki buzulların erimesi\n- IV. Atmosferdeki sera gazı miktarının artması\n- V. Küresel ortalama sıcaklığın yükselmesi",
+      "a": "1. Zincir bir insan faaliyetiyle başlar: fosil yakıt tüketimi artar (II).\n2. Yakıtlar yandıkça atmosferdeki sera gazları artar (IV).\n3. Güçlenen sera etkisi küresel ortalama sıcaklığı yükseltir (V).\n4. Isınma karalardaki buzulları eritir (III).\n5. Eriyen su okyanuslara ulaşır, deniz seviyesi yükselir ve kıyı ovalarında taşkınlar artar (I).\n\nSıralama: **II → IV → V → III → I**"
+    },
+    {
+      "q": "Kurgusal bir haber: “Kentte bir haftadır sıcaklıklar mevsim normallerinin 7–8 °C üzerinde. Hastanelere baş dönmesi ve bulantı şikâyetiyle başvurular arttı, kent dışındaki ormanlık alanda yangın çıktı.” Haberde anlatılan aşırı hava olayı nedir, bu olaya karşı hangi bireysel önlemleri alabilirsin?",
+      "a": "1. İpuçlarını topla: sıcaklıklar günlerce normalin çok üzerinde, sıcağa bağlı sağlık şikâyetleri artmış, orman yangını çıkmış.\n2. Bu ipuçları birlikte **sıcak hava dalgasını** gösterir. Kuraklık uzun süreli yağış eksikliğidir; haberde yağıştan söz edilmiyor.\n3. Tehlikeleri belirle: sıcak çarpması, vücudun su kaybetmesi, orman yangını.\n4. Önlemleri sırala: öğle saatlerinde doğrudan güneşe çıkma; susamayı beklemeden su iç; açık renkli, bol giysiler giy; ormanlık alanda ateş yakma, sigara izmariti atma.\n5. Yaşlı ve hasta yakınlarını kontrol et, resmî uyarıları takip et."
+    },
+    {
+      "q": "Bir belediye iklim eylem planına şu maddeleri yazmış: (I) belediye binalarının çatısına güneş paneli kurmak, (II) sel riskine karşı dere yataklarını yapılaşmadan arındırmak, (III) otobüs filosunu elektrikli araçlarla yenilemek, (IV) sıcak hava dalgaları için erken uyarı sistemi kurmak. Bu maddeleri azaltım ve uyum olarak sınıflandır.",
+      "a": "1. Ölçütü belirle: Sera gazı salımını azaltan önlem **azaltım**, değişen koşullara ve etkilerine hazırlanan önlem **uyum** önlemidir.\n2. I: Fosil yakıtla üretilen elektrik yerine güneş enerjisi kullanılır, salım azalır → azaltım.\n3. II: Şiddetlenen yağışların yol açabileceği sel zararına hazırlanılır → uyum.\n4. III: Otobüslerin egzoz salımı ortadan kalkar → azaltım.\n5. IV: Sıcak hava dalgalarının sağlık etkilerine hazırlanılır → uyum.\n\nSonuç: **Azaltım: I ve III; uyum: II ve IV.**"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir meteoroloji istasyonunun on yıllık sıcaklık ortalamaları aşağıda verilmiştir (örnek veri).\n\n| Dönem | Ortalama sıcaklık (°C) |\n| --- | --- |\n| 1971–1980 | 11,6 |\n| 1981–1990 | 11,8 |\n| 1991–2000 | 12,1 |\n| 2001–2010 | 12,5 |\n| 2011–2020 | 12,9 |\n\nBu verilere dayanarak yapılan aşağıdaki çıkarımlardan hangisi doğrudur?",
+      "choices": [
+        "1971–2020 arasında ortalama sıcaklık yaklaşık 2,3 °C artmıştır.",
+        "Sıcaklık her on yıllık dönemde eşit miktarda artmıştır.",
+        "Eğilim sürerse 2021–2030 ortalamasının 13 °C'nin üzerinde olması beklenir.",
+        "Isınma eğilimi 1990'dan sonra yavaşlamıştır.",
+        "2021–2030 döneminde ortalamanın 1971–1980 düzeyine dönmesi beklenir."
+      ],
+      "answer": 2,
+      "why": "Dönemler arası artışlar sırasıyla 0,2; 0,3; 0,4 ve 0,4 °C'dir. En küçük artış (0,2 °C) bile eklense 12,9 + 0,2 = 13,1 °C olur; bu yüzden eğilim sürerse 13 °C'nin üzerinde bir ortalama beklenir. Toplam artış 12,9 − 11,6 = 1,3 °C'dir (2,3 değil). Artışlar eşit değildir ve 1990'dan sonra yavaşlamamış, büyümüştür."
+    },
+    {
+      "q": "Yerel bir gazetede şu haber yer alıyor: “Dün akşam yalnızca bir saat içinde düşen yağış, ekim ayının uzun yıllar ortalamasını aştı. Kentin içinden geçen dere taştı, alt geçitlerde mahsur kalan sürücüler kurtarıldı.”\n\nHaberde anlatılan aşırı hava olayı ve bu olaya karşı alınması gereken bireysel önlem aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
+      "choices": [
+        "Fırtına – Balkondaki eşyaları sabitlemek",
+        "Kuraklık – Suyu tasarruflu kullanmak",
+        "Dolu – Aracı açık otoparka park etmek",
+        "Aşırı yağış – Aracı dere yatağının kenarına park etmek",
+        "Aşırı yağış – Su basmış alt geçitlere ve yollara araçla girmemek"
+      ],
+      "answer": 4,
+      "why": "Bir saatte aylık ortalamayı aşan yağış, derenin taşması ve alt geçitlerin su basması aşırı yağışa ve sele işaret eder. Akan suyun derinliği ve hızı dışarıdan anlaşılmaz; az derinlikteki akan su bile aracı sürükleyebilir, bu yüzden su basmış yollara girilmez. Aracı dere kenarına park etmek riski artırır; fırtına, kuraklık ve dolu ise haberdeki ipuçlarıyla uyuşmaz."
+    },
+    {
+      "q": "Bir öğrenci, küresel iklim değişikliğinin sonuçlarını anlatan bir bilgi görseli hazırlıyor ve aşağıdaki sonuçları iklim sisteminin doğrudan etkilenen bileşenine göre gruplandırıyor:\n\n- I. Dağ buzullarının geri çekilmesi\n- II. Okyanuslarda deniz seviyesinin yükselmesi\n- III. Bitkilerin çiçek açma zamanının öne kayması\n\nBu sonuçların doğrudan gerçekleştiği bileşenler sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+      "choices": [
+        "Hidrosfer – Kriyosfer – Biyosfer",
+        "Kriyosfer – Hidrosfer – Biyosfer",
+        "Kriyosfer – Litosfer – Atmosfer",
+        "Atmosfer – Hidrosfer – Litosfer",
+        "Biyosfer – Hidrosfer – Kriyosfer"
+      ],
+      "answer": 1,
+      "why": "Dağ buzulları, iklim sisteminin buz ve kar örtüsünden oluşan bileşeni kriyosferin parçasıdır. Deniz seviyesinin yükselmesi okyanus sularındaki, yani hidrosferdeki bir değişimdir. Bitkilerin çiçek açma zamanının değişmesi canlıları ilgilendirdiği için biyosferdedir. Bu sonuçlar birbirine bağlıdır: kriyosferdeki erime hidrosferi de etkiler."
+    },
+    {
+      "q": "Bir araştırma ekibi, Dünya'nın yaklaşık 10.000 yıl önceki iklimini incelemek istiyor. Ekibin bu amaçla kullanabileceği kanıtlar arasında aşağıdakilerden hangisi yer almaz?",
+      "choices": [
+        "Göl tabanında birikmiş tortul katmanlar",
+        "Buz çekirdeklerine hapsolmuş hava kabarcıkları",
+        "Toprak katmanlarında korunmuş polenler",
+        "Meteoroloji istasyonlarının termometre kayıtları",
+        "Fosilleşmiş bitki ve hayvan kalıntıları"
+      ],
+      "answer": 3,
+      "why": "Termometreyle düzenli ölçüm yalnızca son birkaç yüzyıldır yapılmaktadır; 10.000 yıl öncesine ait ölçüm kaydı yoktur. Tortul katmanlar, buz çekirdekleri, polenler ve fosiller ise geçmiş iklimin doğal kayıtlarıdır ve bu amaçla kullanılır."
+    },
+    {
+      "q": "Bir köyde yaşlılar, “Cemre toprağa düştü, artık bahar geliyor.” diyerek tarla hazırlığına başlıyor. Bu söz ve davranışla ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "choices": [
+        "Uzun süreli gözlemlere dayanan yerel bir bilgi birikimini yansıtır.",
+        "Sıcaklık ve basınç ölçümlerine dayanan sayısal bir tahmindir.",
+        "Her yıl ve her bölgede kesin olarak doğru sonuç verir.",
+        "Uydu ve radar görüntüleri incelenerek oluşturulmuştur.",
+        "Kışın en soğuk döneminin başladığını haber verir."
+      ],
+      "answer": 0,
+      "why": "Cemre, halk takviminin bir parçasıdır; insanların yüzyıllarca doğayı gözlemlemesiyle oluşmuş yerel bir bilgidir. Ölçüm, uydu ya da radar verisine dayanmaz ve her yıl, her yerde tutmaz. Kışın en soğuk dönemi cemre değil zemheridir; cemre ısınmanın başlangıcını simgeler."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "İklim Sistemindeki Değişiklikler ve Aşırı Hava Olayları",
+      "subtitle": "Buzul dönemlerinden halk takvimine",
+      "say": "Merhaba! Bugün iklimin geçmişten bugüne nasıl değiştiğini, Dünya'nın neden bu kadar hızlı ısındığını ve bunun sonuçlarını konuşacağız. Ardından sıcak hava dalgasından dolu yağışına kadar aşırı hava olaylarına karşı neler yapabileceğini göreceksin. Son olarak cemre ve zemheri gibi halk takvimi bilgilerini bilimsel tahminle karşılaştıracağız."
+    },
+    {
+      "type": "timeline",
+      "title": "Geçmişten günümüze iklim",
+      "items": [
+        {
+          "t": "Son 2,6 milyon yıl",
+          "d": "Buzul ve buzul arası dönemler birbirini izler"
+        },
+        {
+          "t": "Yaklaşık 20.000 yıl önce",
+          "d": "Son buzul döneminin en soğuk evresi"
+        },
+        {
+          "t": "Yaklaşık 11.700 yıl önce",
+          "d": "İçinde yaşadığımız ılık dönem başlar"
+        },
+        {
+          "t": "Sanayileşmeden bugüne",
+          "d": "Sera gazları artar, hızlı ısınma başlar"
+        }
+      ],
+      "say": "Dünya'nın iklimi hiçbir zaman sabit kalmadı. Son iki buçuk milyon yılı aşkın sürede buzul dönemleriyle daha ılık buzul arası dönemler sırayla yaşandı ve içinde bulunduğumuz ılık dönem yaklaşık on bir bin yedi yüz yıl önce başladı. Bunları buz çekirdekleri, ağaç halkaları, tortul katmanlar, fosiller ve polenler sayesinde biliyoruz. Bugünkü farksa ısınmanın insan kaynaklı ve çok hızlı olması."
+    },
+    {
+      "type": "compare",
+      "title": "Küresel iklim değişikliği: neden ve sonuç",
+      "left": {
+        "label": "Nedenler",
+        "items": [
+          "Fosil yakıt kullanımı",
+          "Ormansızlaşma",
+          "Arazi kullanımının değişmesi",
+          "Sera gazlarının artması"
+        ]
+      },
+      "right": {
+        "label": "Sonuçlar",
+        "items": [
+          "Sıcaklık artışı",
+          "Buzulların ve kar örtüsünün küçülmesi",
+          "Deniz seviyesinin yükselmesi",
+          "Kuraklık ve aşırı hava olayları",
+          "Biyoçeşitlilik, tarım ve suya zarar"
+        ]
+      },
+      "say": "Sol tarafta nedenleri görüyorsun. Kömür, petrol ve doğal gaz yaktıkça, ormanları kestikçe ve doğal alanları tarlaya ya da kente çevirdikçe atmosferdeki sera gazları artıyor. Sağ tarafta sonuçlar var: sıcaklık yükseliyor, buzullar küçülüyor, deniz seviyesi yükseliyor, kuraklık ve aşırı hava olayları sıklaşıyor. Bütün bunlar canlıları, tarımı ve su kaynaklarımızı da etkiliyor."
+    },
+    {
+      "type": "steps",
+      "title": "Neden-sonuç zinciri",
+      "items": [
+        "Fosil yakıtlar yakılır",
+        "Atmosferde karbondioksit artar",
+        "Sera etkisi güçlenir, sıcaklık yükselir",
+        "Kara buzulları erir, ısınan su genleşir",
+        "Deniz seviyesi yükselir, kıyılar taşar"
+      ],
+      "say": "Şimdi bu değişiklikleri sıraya koyalım. Önce fosil yakıtlar yakılır ve atmosferdeki karbondioksit artar; güçlenen sera etkisi sıcaklığı yükseltir. Karalardaki buzullar erir, ısınan okyanus suyu genleşir ve sonunda deniz seviyesi yükselip kıyı ovalarında taşkınlar artar. Dikkat et, denizde yüzen buzun erimesi deniz seviyesini neredeyse hiç değiştirmez."
+    },
+    {
+      "type": "example",
+      "title": "Tablodan öngörü",
+      "q": "Örnek veri: 1981–1990: 12,1 °C; 1991–2000: 12,4 °C; 2001–2010: 12,8 °C; 2011–2020: 13,2 °C. Eğilim sürerse 2021–2030 için ne beklenir?",
+      "a": "Her on yılda 0,3–0,4 °C artış var; 2021–2030 ortalaması yaklaşık 13,5–13,6 °C olabilir. Bu bir olasılıktır; kentsel ısı adası etkisini de düşün.",
+      "say": "Bir istasyonun on yıllık ortalamalarına bakalım: sıcaklık on iki virgül bir dereceden on üç virgül iki dereceye çıkmış, yani her on yılda sıfır virgül üç ile sıfır virgül dört derece arasında artmış. Eğilim sürerse sonraki on yılın ortalaması yaklaşık on üç buçuk derece olur. Ama unutma, bu bir olasılıktır ve istasyonun çevresi kentleştiyse kentsel ısı adası etkisi de işin içindedir."
+    },
+    {
+      "type": "bullets",
+      "title": "Aşırı hava olayları ve önlemler",
+      "items": [
+        "Sıcak hava dalgası: güneşten korun, bol su iç",
+        "Soğuk hava dalgası: kat kat giyin, sobanı kontrol ettir",
+        "Fırtına ve yıldırım: açık alandan uzaklaş, binaya gir",
+        "Dolu: aracını kapalı alana çek",
+        "Aşırı yağış: dere yatağından uzak dur",
+        "Kuraklık: suyu tasarruflu kullan"
+      ],
+      "say": "Aşırı hava olayları, olağan koşulların çok dışına çıkan ve can kaybına yol açabilen olaylardır. Sıcak hava dalgasında öğle güneşinden korun, soğuk hava dalgasında sobanı mutlaka kontrol ettir. Yıldırımda tek başına duran ağacın altına değil bir binaya sığın, sel riskinde dere yataklarından ve su basmış alt geçitlerden uzak dur. Her durumda meteorolojinin uyarılarını takip et."
+    },
+    {
+      "type": "compare",
+      "title": "Halk takvimi ve bilimsel tahmin",
+      "left": {
+        "label": "Halk takvimi",
+        "items": [
+          "Uzun gözlemlere dayalı yerel bilgi",
+          "Zemheri, cemre, kocakarı soğuğu",
+          "Her yıl ve her yerde tutmaz"
+        ]
+      },
+      "right": {
+        "label": "Bilimsel tahmin",
+        "items": [
+          "Sıcaklık, basınç, nem ve rüzgâr ölçümü",
+          "Uydu, radar ve bilgisayar modelleri",
+          "Sonucu olasılıkla verir"
+        ]
+      },
+      "say": "Halk takvimi, atalarımızın yüzyıllarca doğayı gözleyerek biriktirdiği bilgidir. Zemheri kışın en soğuk dönemini, pastırma yazı sonbahardaki ılık günleri anlatır; cemrenin ise şubatın ikinci yarısından başlayarak sırayla havaya, suya ve toprağa düştüğüne inanılır. Ama bu bilgiler ölçüme dayanmaz ve her yıl tutmaz. Bilimsel tahmin ise ölçümleri, uydu ve radar verilerini bilgisayar modelleriyle işler."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "İklim hep değişti: buzul ve buzul arası dönemler",
+        "Bugünkü ısınma hızlı ve insan kaynaklı",
+        "Sonuçlar zincirleme: buzul, deniz, tarım, canlılar",
+        "Azaltım nedene, uyum sonuca yöneliktir",
+        "Aşırı hava olaylarında resmî uyarıları izle",
+        "Halk takvimi gözleme, bilimsel tahmin ölçüme dayanır"
+      ],
+      "say": "Özetleyelim. İklim geçmişte de değişti ama bugünkü ısınma çok hızlı ve insan kaynaklı; sonuçları buzullardan denizlere, tarımdan canlılara kadar zincir gibi uzanıyor. Azaltım sera gazlarını düşürür, uyum ise bizi değişen koşullara hazırlar. Aşırı hava olaylarında uyarıları izle, halk takvimiyle bilimsel tahmini de birbirine karıştırma."
+    }
+  ]
+});
+
+TYT.topic({
   "unit": "cog-9-u4",
   "id": "cog-nufus-ve-yerlesme",
   "title": "Nüfus, Göç ve Yerleşme",
@@ -1721,6 +1986,258 @@ TYT.topic({
         "Su kıtsa toplu, bolsa dağınık"
       ],
       "say": "Özetleyelim: Fizyolojik yoğunluk nüfusun tarım alanına oranıdır. Tabanı dar piramit yaşlanan bir nüfusu gösterir. Demografik dönüşümde önce ölüm, sonra doğum oranı düşer. Su kıtsa yerleşme toplu, bolsa dağınık olur. Şimdi teste geç!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "cog-9-u4",
+  "id": "cog-demografik-donusum",
+  "title": "Demografik Dönüşüm, Nüfus Piramitleri ve Nüfus Politikaları",
+  "minutes": 45,
+  "level": 2,
+  "freq": 3,
+  "summary": "Demografik dönüşümün aşamalarını nüfus piramitleriyle ilişkilendirmeyi, Türkiye'yi farklı ülkelerle karşılaştırmayı ve nüfusla ilgili fırsat ve sorunların nüfus politikalarını nasıl belirlediğini öğreneceksin.",
+  "goals": [
+    "Demografik dönüşüm modelinin aşamalarını doğum ve ölüm oranı ile nüfus yapısı arasındaki ilişkiye göre çözümler.",
+    "Türkiye ve farklı ülkelerin nüfus piramitlerini dönüşüm aşamalarıyla ilişkilendirerek yorumlar ve karşılaştırır.",
+    "Piramitten bağımlı nüfus, ortanca yaş, cinsiyet dengesizliği ve savaş ya da göç izleri gibi sonuçlar çıkarır.",
+    "Nüfusla ilgili fırsat ve sorunların nüfus politikalarının belirlenmesindeki etkisini sorgular.",
+    "Türkiye'nin dönemlere göre izlediği nüfus politikalarını nedenleriyle açıklar."
+  ],
+  "outcomes": [
+    {
+      "code": "COĞ.9.4.3",
+      "text": "Türkiye ve farklı ülkelerin nüfus piramitlerinden yararlanarak demografik dönüşüm sürecini yorumlayabilme"
+    },
+    {
+      "code": "COĞ.9.4.4",
+      "text": "Türkiye ve farklı ülkelerdeki nüfusla ilgili fırsat ve sorunların nüfus politikalarının belirlenmesindeki etkisini sorgulayabilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Demografik dönüşüm modeli",
+      "body": "**Demografik dönüşüm**, bir ülke sanayileşip kentleştikçe doğum ve ölüm oranlarının yüksek düzeyden düşük düzeye inmesi sürecidir. Temel kural: **önce ölüm oranı, sonra doğum oranı düşer.** İkisi arasındaki fark açıldığında nüfus hızla artar. Her aşamanın nüfus yapısı piramidin şekline yansır.\n\n| Aşama | Doğum ve ölüm oranı | Nüfus artışı | Piramit şekli |\n| --- | --- | --- | --- |\n| 1 | İkisi de yüksek | Çok yavaş, dalgalı | Tabanı geniş, kenarları iç bükey |\n| 2 | Doğum yüksek, ölüm hızla düşer | Çok hızlı | Tabanı çok geniş üçgen |\n| 3 | Doğum düşer, ölüm düşmeye devam eder | Yavaşlar | Taban daralmaya başlamış |\n| 4 | İkisi de düşük | Çok yavaş, durağan | Kenarları dike yakın |\n| 5 | Doğum, ölümün altında | Doğal azalma | Tabanı dar, orta ve üst kısmı geniş |\n\nBugün 1. aşamada ülke kalmamıştır; bu aşama sanayi öncesi toplumları anlatır."
+    },
+    {
+      "h": "Nüfus piramidi nasıl okunur?",
+      "body": "**Nüfus piramidi**, nüfusun yaş gruplarına ve cinsiyete göre dağılımını gösteren grafiktir.\n\n- **Tabanın genişliği** doğum oranını, **tepenin genişliği** yaşlı nüfusun payını ve ortalama yaşam süresini gösterir.\n- **Bağımlı nüfus**, 0–14 yaş (genç) ve 65 yaş üstü (yaşlı) gruplardır; 15–64 yaş çalışma çağındaki nüfustur.\n- **Ortanca yaş**, nüfusu yaşça iki eşit parçaya bölen yaştır. Tabanı geniş piramitte düşük, tabanı dar piramitte yüksektir.\n- **Cinsiyet dengesizliği:** Çalışma çağındaki erkek fazlalığı erkek işçi göçü alındığını (Körfez ülkelerinde olduğu gibi), erkek azlığı ise erkek göçü verildiğini ya da savaşı düşündürür. İleri yaşlarda kadınların fazla olması, kadınların daha uzun yaşamasından kaynaklanır.\n- **Girinti ve çıkıntılar:** Bir yaş grubundaki girinti, o kuşağın doğduğu yıllardaki savaş, salgın ya da krizi; çıkıntı ise doğum artışını ya da göç alındığını gösterir."
+    },
+    {
+      "h": "Türkiye ve farklı ülkeleri karşılaştırma",
+      "body": "- **Nijer (2. aşama):** Piramidi tabanı çok geniş, tepesi sivri bir üçgendir. Doğum oranı dünyanın en yükseklerindendir; ortanca yaş 15 dolayındadır.\n- **Hindistan (3. aşama):** Taban daralmaya başlamış, çalışma çağındaki nüfus genişlemektedir.\n- **Almanya ve Japonya (5. aşama):** Tabanı dar, orta ve üst yaş grupları geniştir. Japonya'nın nüfusu azalmaktadır. Almanya'da 1972'den beri ölümler doğumlardan fazladır; nüfus büyük ölçüde göçle korunur.\n- **Türkiye (4. aşamaya geçişte):** 1970'lerde tabanı geniş bir üçgendi; bugün taban daralmış, orta yaş grupları genişlemiştir. TÜİK verilerine göre toplam doğurganlık hızı 2010'ların sonundan beri yenilenme düzeyinin (kadın başına yaklaşık 2,1 çocuk) altındadır; ortanca yaş ve yaşlı nüfus oranı yükselmektedir."
+    },
+    {
+      "h": "Nüfusla ilgili fırsat ve sorunlar",
+      "body": "- **Demografik fırsat penceresi:** Doğum oranı düşerken çalışma çağındaki nüfusun payı en yüksek düzeye ulaşır, bağımlı nüfus oranı azalır. Bu genç iş gücü iyi eğitilir ve istihdam edilirse ekonomik büyüme hızlanır. Türkiye bu dönemi yaşamaktadır; nüfus yaşlandıkça pencere kapanacaktır.\n- **Genç nüfusun sorunları:** Okul, sağlık ve konut ihtiyacı, işsizlik ve kentlere yoğun göçle oluşan **kentleşme baskısı** (altyapı yetersizliği, düzensiz yapılaşma).\n- **Yaşlanmanın sorunları:** Emeklilik ve sağlık harcamalarının artması, iş gücü açığı.\n- **Bağımlılık yükü:** Çalışanların geçindirmek zorunda olduğu bağımlı nüfusun ağırlığıdır.\n- **Beyin göçü:** Nitelikli kişilerin yurt dışına gitmesi, eğitime yapılan yatırımın kaybı demektir.\n\n`Bağımlılık oranı = (0–14 yaş + 65 yaş üstü) / (15–64 yaş) × 100`"
+    },
+    {
+      "h": "Nüfus politikaları ve Türkiye",
+      "body": "**Nüfus politikası**, devletin nüfusun miktarını ve niteliğini etkilemek için aldığı önlemlerdir. Politikayı ülkenin yaşadığı fırsat ve sorunlar belirler:\n\n- **Artırıcı:** Doğurganlığı düşük, yaşlanan ülkelerde doğum yardımı, uzun doğum izni, kreş desteği ve göçmen kabulü gibi önlemler alınır (Japonya, Almanya, Fransa).\n- **Azaltıcı (sınırlayıcı):** Nüfusu ekonomisinden hızlı büyüyen ülkelerde aile planlaması yaygınlaştırılır. Çin, 1979'da başlattığı tek çocuk politikasını 2015'te sona erdirmiştir.\n- **Niteliği artırıcı:** Eğitim, sağlık ve mesleki beceriyi geliştirmeye yöneliktir; her ülke uygular.\n\n**Türkiye'nin dönemlere göre politikası:**\n\n1. **1923–1965:** Savaşlardaki kayıplar ve iş gücü ihtiyacı nedeniyle artırıcı politika izlendi.\n2. **1965 sonrası:** Hızlı nüfus artışı kalkınmayı, eğitim ve sağlık hizmetlerini zorlayınca 557 sayılı Nüfus Planlaması Hakkında Kanun ile sınırlayıcı politikaya geçildi.\n3. **Günümüz:** Doğurganlık düşüp nüfus yaşlandığı için aileyi ve doğumu destekleyen, nüfusun niteliğini artırmayı amaçlayan politikalar uygulanıyor (2025'in Aile Yılı ilan edilmesi gibi)."
+    },
+    {
+      "h": "Coğrafi sorgulama adımları",
+      "body": "Nüfus politikalarını sorgularken şu yolu izlersin:\n\n1. **Soru sor:** “Yaşlanma, Japonya'nın nüfus politikasını nasıl etkiledi?”\n2. **Bilgi topla:** TÜİK, BM Nüfus Fonu (UNFPA) ve Dünya Bankası verileri.\n3. **Düzenle:** Verileri tablo, grafik ve piramide dönüştür.\n4. **Çözümle:** Fırsat ve sorunlarla politika arasında neden-sonuç ilişkisi kur.\n5. **Paylaş:** Sonuçlarını rapor ya da sunumla aktar.\n\n> TYT ipucu: Piramit, yaş grubu yüzdeleriyle tablo olarak da verilebilir. Genç payı yüksekse eğitim ve istihdam sorunu ile sınırlayıcı politika, yaşlı payı yüksekse sağlık ve emeklilik yükü ile artırıcı politika düşünülür."
+    }
+  ],
+  "keyPoints": [
+    "Demografik dönüşümde önce ölüm oranı, sonra doğum oranı düşer; aradaki fark açıkken nüfus hızla artar.",
+    "2. aşamada doğum yüksek kalır, ölüm hızla düşer; nüfus en hızlı bu aşamada artar ve piramidin tabanı çok geniştir.",
+    "5. aşamada doğum oranı ölüm oranının altına iner; doğal artış eksiye döner (Japonya, Almanya).",
+    "Tabanın genişliği doğum oranını, tepenin genişliği yaşlı nüfusu ve ortalama yaşam süresini gösterir.",
+    "Bağımlı nüfus 0–14 ve 65 yaş üstüdür; 15–64 yaş çalışma çağıdır.",
+    "Bağımlılık oranı = (0–14 yaş + 65 yaş üstü) / (15–64 yaş) × 100",
+    "Ortanca yaş, nüfusu yaşça ikiye bölen yaştır; genç nüfuslu ülkelerde düşük, yaşlı nüfuslu ülkelerde yüksektir.",
+    "Türkiye'de toplam doğurganlık hızı yenilenme düzeyinin (yaklaşık 2,1) altındadır; nüfus yaşlanmaktadır.",
+    "Nüfus politikaları artırıcı, azaltıcı ve niteliği artırıcı olabilir; politikayı ülkenin fırsat ve sorunları belirler.",
+    "Türkiye: 1923–1965 artırıcı, 1965 sonrası sınırlayıcı, günümüzde aileyi destekleyen ve niteliği artırıcı politika."
+  ],
+  "pitfalls": [
+    "Doğum ve ölüm oranının aynı anda düştüğünü sanmak. Önce ölüm oranı düşer, doğum oranı onu gecikmeli izler; bu arada nüfus hızla artar.",
+    "Son aşamada ölüm oranının biraz yükselmesini sağlık koşullarının kötüleşmesine bağlamak. Asıl neden nüfusun yaşlanmasıdır.",
+    "Doğurganlık 2,1'in altına indi diye nüfusun hemen azaldığını düşünmek. Doğurganlık çağındaki kalabalık kuşaklar sayesinde doğumlar bir süre daha ölümleri aşabilir; Türkiye'de doğumlar hâlâ ölümlerden fazladır.",
+    "Çalışma çağındaki erkek fazlalığını savaşa bağlamak. Savaş erkek nüfusu azaltır; erkek fazlalığı çoğunlukla dışarıdan erkek işçi göçü alındığını gösterir.",
+    "Nüfus politikasını yalnızca artırmak ya da azaltmak sanmak. Eğitim ve sağlık yoluyla nüfusun niteliğini artıran politikalar her ülkede uygulanır.",
+    "Türkiye'de sınırlayıcı politikaya geçiş tarihini karıştırmak. Kırılma noktası 1965'teki Nüfus Planlaması Hakkında Kanun'dur; günümüzün sorunu ise düşük doğurganlıktır."
+  ],
+  "examples": [
+    {
+      "q": "Aşağıdaki tabloda iki ülkenin yaş gruplarına göre nüfus payları verilmiştir.\n\n| Ülke | 0–14 yaş (%) | 15–64 yaş (%) | 65 yaş üstü (%) |\n| --- | --- | --- | --- |\n| A | 16 | 62 | 22 |\n| B | 41 | 56 | 3 |\n\nİki ülkenin bağımlılık oranını hesapla; hangi dönüşüm aşamasına yakın olduklarını ve nasıl bir nüfus politikasına ihtiyaç duyabileceklerini yorumla.",
+      "a": "1. Bağımlı nüfusu bul: A'da 16 + 22 = %38, B'de 41 + 3 = %44.\n2. Bağımlılık oranını hesapla: A → 38 / 62 × 100 ≈ **61,3**; B → 44 / 56 × 100 ≈ **78,6**. Yani 100 çalışma çağındaki kişiye A'da yaklaşık 61, B'de yaklaşık 79 bağımlı kişi düşer.\n3. Yükün kaynağına bak: A'da yük **yaşlı** nüfustan (%22), B'de **genç** nüfustan (%41) gelir.\n4. Aşamayı belirle: A'nın piramidi tabanı dar, üst kısmı geniştir; ileri aşamadadır (4–5). B'nin tabanı çok geniştir; erken aşamadadır (2).\n5. Politikayı yorumla: A'da emeklilik ve sağlık yükü ile iş gücü açığı vardır → **artırıcı** politika ve göçmen kabulü. B'de okul, sağlık ve iş ihtiyacı büyüktür → **sınırlayıcı** politika. İkisi de **niteliği artırıcı** politikaya ihtiyaç duyar.\n\n> Bağımlılık oranının yüksekliği tek başına yetmez; yükün genç mi yaşlı mı olduğu politikayı belirler."
+    },
+    {
+      "q": "Bir ülkenin 1935 yılına ait nüfus piramidinde iki cinsiyette de 15–19 yaş grubunda belirgin bir girinti vardır. Ayrıca 35–54 yaş gruplarında erkek nüfus, kadın nüfustan belirgin biçimde azdır. Bu izleri yorumla.",
+      "a": "1. Girintideki kuşağın doğum yıllarını bul: 1935 − 19 = 1916, 1935 − 15 = 1920. Bu kişiler yaklaşık 1916–1920 arasında doğmuştur.\n2. Girinti iki cinsiyette de olduğuna göre o yıllarda doğanların sayısı azdır. Bu durum o yıllarda savaş, salgın ya da kriz yaşandığını düşündürür.\n3. 35–54 yaştaki erkekler yaklaşık 1881–1900 arasında doğmuştur; 1916–1920 döneminde askerlik çağındaydılar. Bu gruptaki erkek azlığı **savaş kayıplarını** gösterir ve 2. adımdaki girintinin nedeninin savaş olduğunu destekler.\n4. Sonuç: Piramitteki girintiler ülkenin geçmişinin izidir. Nüfus ve iş gücü kaybını telafi etmek isteyen böyle bir ülkede **artırıcı** politika beklenir; Türkiye'nin 1923–1965 arasındaki politikası da bu gerekçeye dayanır."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Aşağıdaki tabloda X ülkesinin yaş gruplarının toplam nüfus içindeki payları verilmiştir.\n\n| Yaş grubu | Pay (%) |\n| --- | --- |\n| 0–14 | 45 |\n| 15–64 | 52 |\n| 65 ve üzeri | 3 |\n\nBu verilere göre X ülkesi için aşağıdakilerden hangisi söylenebilir?",
+      "choices": [
+        "Ortanca yaşı yüksektir ve emeklilik giderleri ekonomiyi zorlamaktadır.",
+        "Doğal nüfus artışı eksidir; nüfus azalmaktadır.",
+        "Demografik dönüşümün erken aşamasındadır; eğitim, sağlık ve istihdam ihtiyacı hızla artmaktadır.",
+        "Nüfus piramidinin tabanı dar, orta ve üst kısmı geniştir.",
+        "Bağımlı nüfusun büyük bölümünü yaşlılar oluşturur."
+      ],
+      "answer": 2,
+      "why": "0–14 yaş payı %45 ile çok yüksek, 65 yaş üstü payı yalnızca %3'tür. Piramidin tabanı çok geniştir ve doğum oranı yüksektir; bu, dönüşümün erken (2.) aşamasına uyar ve okul, sağlık ve iş ihtiyacını büyütür. Ortanca yaş düşüktür, nüfus hızla artar ve bağımlı nüfusun neredeyse tamamı gençtir; bu yüzden diğer seçenekler yanlıştır."
+    },
+    {
+      "q": "Aşağıdaki tabloda beş ülkenin kaba doğum ve ölüm oranları verilmiştir.\n\n| Ülke | Doğum oranı (‰) | Ölüm oranı (‰) |\n| --- | --- | --- |\n| K | 42 | 38 |\n| L | 41 | 11 |\n| M | 23 | 8 |\n| N | 10 | 9 |\n| P | 7 | 12 |\n\nBuna göre aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "choices": [
+        "K – Doğum oranı düşmeye başladığı için nüfus artışı yavaşlamıştır.",
+        "L – Ölüm oranı hızla düşmüş, doğum oranı yüksek kaldığı için nüfus hızla artmaktadır.",
+        "M – Doğal nüfus artışı eksiye dönmüştür.",
+        "N – Nüfus piramidinin tabanı çok geniş, kenarları iç bükeydir.",
+        "P – Genç nüfus oranı yükselmekte, nüfus hızla artmaktadır."
+      ],
+      "answer": 1,
+      "why": "L'de doğum oranı binde 41 ile yüksek, ölüm oranı binde 11 ile düşüktür; doğal artış binde 30 ile tablodaki en yüksek değerdir. Bu, ölümün hızla düştüğü 2. aşamadır. K'de iki oran da yüksektir (1. aşama). M'de doğal artış binde 15 ile hâlâ artıdır. N'de doğum oranı düşük olduğundan taban dardır. P'de doğum ölümün altındadır, nüfus azalır (5. aşama)."
+    },
+    {
+      "q": "Bir ülkeye ait bilgiler şunlardır:\n\n- Toplam doğurganlık hızı 1,3'e inmiştir.\n- 65 yaş üstü nüfusun payı %24'tür.\n- Sanayi ve hizmet sektörlerinde iş gücü açığı vardır.\n- Emeklilik ve sağlık harcamaları her yıl artmaktadır.\n\nBu ülkenin sorunlarına en uygun nüfus politikası aşağıdakilerden hangisidir?",
+      "choices": [
+        "Aile planlaması hizmetlerini yaygınlaştırmak ve çok çocuklu ailelere ek vergi koymak",
+        "Tek çocuk politikası uygulamak ve evlilik yaşını yükseltmek",
+        "Nitelikli gençlerin yurt dışında çalışmasını teşvik etmek",
+        "Doğum yardımı ve kreş desteği vermek, doğum iznini uzatmak, nitelikli göçmen kabul etmek",
+        "Kentlere göçü yasaklayarak kırsal nüfusu artırmak"
+      ],
+      "answer": 3,
+      "why": "Düşük doğurganlık, yaşlanma ve iş gücü açığı nüfus artırıcı politika gerektirir: Doğumu kolaylaştıran destekler ve göçmen kabulü (Almanya ve Japonya örneği). Aile planlamasını yaygınlaştırmak, çok çocuklu ailelere vergi koymak ve tek çocuk politikası doğumları azaltarak sorunu büyütür. Gençlerin yurt dışına gitmesini teşvik etmek beyin göçüyle iş gücü açığını derinleştirir; kentlere göçü yasaklamak ise bu sorunlarla ilgisizdir."
+    },
+    {
+      "q": "Türkiye'de 1965 yılında Nüfus Planlaması Hakkında Kanun çıkarılmış ve nüfus politikası değiştirilmiştir.\n\nBu değişikliğin temel nedeni aşağıdakilerden hangisidir?",
+      "choices": [
+        "Hızlı nüfus artışının ekonomik kalkınmayı, eğitim ve sağlık hizmetlerini zorlaması",
+        "Toplam doğurganlık hızının yenilenme düzeyinin altına inmesi",
+        "Savaşlarda kaybedilen nüfusun yerine konma ihtiyacı",
+        "Yaşlı nüfus oranının hızla artması",
+        "Nitelikli iş gücünün yurt dışına göç etmesi"
+      ],
+      "answer": 0,
+      "why": "1950'li ve 1960'lı yıllarda nüfus çok hızlı artıyordu; bu artış kalkınmanın, okul ve sağlık hizmetlerinin önüne geçince 1965'te sınırlayıcı politikaya geçildi. Doğurganlığın 2,1'in altına inmesi ve yaşlanma günümüzün sorunlarıdır; savaş kayıplarını telafi etmek ise 1923–1965 arasındaki artırıcı politikanın gerekçesidir."
+    },
+    {
+      "q": "Bir ülkenin nüfus piramidi incelendiğinde şu özellikler görülmektedir:\n\n- 0–14 yaş gruplarında erkek ve kadın nüfus birbirine yakındır.\n- 20–49 yaş gruplarında erkek nüfus, kadın nüfusun yaklaşık iki katıdır.\n- 65 yaş üstü nüfusun payı düşüktür.\n\nBu piramide sahip ülke için aşağıdakilerden hangisi en olası açıklamadır?",
+      "choices": [
+        "Yakın zamanda uzun süreli bir savaş yaşamıştır.",
+        "Doğum oranı ölüm oranının altına inmiştir.",
+        "Yaşlı nüfusun bakımı en önemli sorunudur.",
+        "Çalışma çağındaki erkek nüfus yoğun biçimde başka ülkelere göç etmektedir.",
+        "Dışarıdan yoğun erkek işçi göçü almaktadır."
+      ],
+      "answer": 4,
+      "why": "Çocuk yaş gruplarında cinsiyet dengelidir; erkek fazlalığı yalnızca çalışma çağında görülür. Bu fazlalık doğumdan değil, dışarıdan gelen erkek işçilerden kaynaklanır (Katar, Birleşik Arap Emirlikleri gibi Körfez ülkeleri). Savaş ve erkek göçü vermek erkek nüfusu azaltır; yaşlı payı düşük olduğundan bakım yükü ana sorun değildir; verilen bilgiler doğal azalmayı da göstermez."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Demografik Dönüşüm ve Nüfus Politikaları",
+      "subtitle": "Piramitler, aşamalar, fırsatlar ve sorunlar",
+      "say": "Merhaba! Bu derste bir ülkenin nüfusunun zamanla nasıl değiştiğini ve bunun nüfus piramidine nasıl yansıdığını göreceğiz. Sonra Türkiye'yi Nijer, Hindistan, Almanya ve Japonya ile karşılaştıracak, devletlerin nüfus politikalarını neden değiştirdiğini birlikte sorgulayacağız."
+    },
+    {
+      "type": "steps",
+      "title": "Demografik dönüşümün beş aşaması",
+      "items": [
+        "Doğum ve ölüm yüksek, artış yavaş",
+        "Ölüm hızla düşer, nüfus hızla artar",
+        "Doğum da düşer, artış yavaşlar",
+        "İkisi de düşük, nüfus durağan",
+        "Doğum ölümün altında, nüfus azalır"
+      ],
+      "say": "Demografik dönüşümün altın kuralı şu: Önce ölüm oranı düşer, doğum oranı onu geriden takip eder. İlk aşamada ikisi de yüksektir, ikinci aşamada sağlık hizmetleri gelişince ölümler azalır ve nüfus hızla artar. Üçüncü aşamada kentleşme ve eğitimle doğumlar da düşer, dördüncü aşamada ikisi de düşük kalır. Beşinci aşamada ise doğumlar ölümlerin altına iner ve nüfus azalmaya başlar."
+    },
+    {
+      "type": "bullets",
+      "title": "Piramit nasıl okunur?",
+      "items": [
+        "Taban: doğum oranı",
+        "Tepe: yaşlı nüfus ve yaşam süresi",
+        "Bağımlı: 0–14 ve 65 yaş üstü",
+        "Ortanca yaş: nüfusu ikiye bölen yaş",
+        "Girinti: savaş, salgın ya da kriz izi",
+        "Erkek fazlalığı: işçi göçü"
+      ],
+      "say": "Piramidin tabanı ne kadar genişse doğum oranı o kadar yüksektir; tepesi genişse yaşlı nüfus fazladır ve insanlar uzun yaşar. On dört yaşına kadar olan çocuklarla altmış beş yaş üstü kişiler bağımlı nüfusu oluşturur. Ortanca yaş ise nüfusu yaşça iki eşit parçaya bölen yaştır. Bir yaş grubundaki girinti o kuşağın doğduğu yıllardaki savaş ya da krizi, çalışma çağındaki erkek fazlalığı ise dışarıdan gelen işçi göçünü düşündürür."
+    },
+    {
+      "type": "compare",
+      "title": "Genç ve yaşlı nüfuslu ülkeler",
+      "left": {
+        "label": "Nijer (genç nüfus)",
+        "items": [
+          "Tabanı çok geniş üçgen",
+          "Doğum oranı çok yüksek",
+          "Ortanca yaş 15 dolayında",
+          "Sorun: okul, sağlık, istihdam"
+        ]
+      },
+      "right": {
+        "label": "Japonya (yaşlı nüfus)",
+        "items": [
+          "Tabanı dar, üst kısmı geniş",
+          "Doğum ölümün altında",
+          "Ortanca yaş 45'in üzerinde",
+          "Sorun: emeklilik, iş gücü açığı"
+        ]
+      },
+      "say": "Şimdi iki uç örneğe bakalım. Nijer'de piramit tabanı çok geniş bir üçgendir; nüfusun yaklaşık yarısı on beş yaşın altındadır ve okul, sağlık, iş ihtiyacı hızla büyür. Japonya'da ise taban daralmış, üst kısım genişlemiştir; doğumlar ölümlerin altında kaldığı için nüfus azalır, emeklilik ve sağlık harcamaları artar."
+    },
+    {
+      "type": "bullets",
+      "title": "Türkiye: fırsat ve sorunlar",
+      "items": [
+        "Taban daralıyor, nüfus yaşlanıyor",
+        "Doğurganlık 2,1'in altında",
+        "Fırsat penceresi: geniş genç iş gücü",
+        "Riskler: işsizlik, beyin göçü",
+        "Kentleşme baskısı: altyapı, konut"
+      ],
+      "say": "Türkiye yetmişli yıllarda tabanı geniş bir piramide sahipti; bugün taban daralıyor ve ortanca yaş her yıl yükseliyor. Türkiye İstatistik Kurumu verilerine göre doğurganlık, nüfusun kendini yenilemesi için gereken kadın başına yaklaşık iki virgül bir çocuğun altına indi. Çalışma çağındaki nüfusun kalabalık olduğu bu dönem bir fırsat penceresidir; ancak gençler iyi eğitilip istihdam edilmezse işsizlik ve beyin göçü bu fırsatı soruna dönüştürebilir."
+    },
+    {
+      "type": "timeline",
+      "title": "Türkiye'nin nüfus politikaları",
+      "items": [
+        {
+          "t": "1923–1965",
+          "d": "Artırıcı: savaş kayıpları, iş gücü ihtiyacı"
+        },
+        {
+          "t": "1965 sonrası",
+          "d": "Nüfus Planlaması Hakkında Kanun: sınırlayıcı"
+        },
+        {
+          "t": "Günümüz",
+          "d": "Aileyi destekleyen, niteliği artırıcı politika"
+        }
+      ],
+      "say": "Cumhuriyetin ilk yıllarından 1965'e kadar, savaşlarda çok nüfus kaybedildiği ve iş gücüne ihtiyaç duyulduğu için nüfusu artırıcı politika izlendi. 1965'te çıkan Nüfus Planlaması Hakkında Kanun ile sınırlayıcı politikaya geçildi, çünkü hızlı artış kalkınmayı zorluyordu. Bugün doğurganlık düştüğü ve nüfus yaşlandığı için aileyi destekleyen ve nüfusun niteliğini artıran politikalar öne çıkıyor."
+    },
+    {
+      "type": "example",
+      "title": "Oranlardan aşamaya",
+      "q": "Doğum oranı binde 35, ölüm oranı binde 7 olan ülke hangi aşamada, hangi politikaya ihtiyaç duyar?",
+      "a": "Ölüm düşmüş, doğum yüksek: 2. aşama. Doğal artış binde 28, taban çok geniş. Sınırlayıcı ve niteliği artırıcı politika uygun.",
+      "say": "Bir örnek çözelim. Doğum oranı binde otuz beş, ölüm oranı binde yedi olan bir ülkede ölümler düşmüş ama doğumlar hâlâ yüksek; bu, ikinci aşamanın işaretidir ve nüfus doğal yoldan her yıl binde yirmi sekiz artar. Piramidin tabanı çok geniştir, bu yüzden okul ve iş baskısını azaltmak için sınırlayıcı ve niteliği artırıcı politikalar öne çıkar."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Önce ölüm, sonra doğum oranı düşer",
+        "Taban doğumu, tepe yaşlanmayı gösterir",
+        "Genç nüfus: eğitim ve istihdam baskısı",
+        "Yaşlı nüfus: emeklilik ve iş gücü açığı",
+        "Türkiye: 1923–1965 artırıcı, 1965 sonrası sınırlayıcı",
+        "Sorgula: soru, veri, düzenle, çözümle, paylaş"
+      ],
+      "say": "Özetleyelim: Demografik dönüşümde önce ölüm, sonra doğum oranı düşer ve her aşama piramidin şekline yansır. Genç nüfuslu ülkeler eğitim ve istihdamla, yaşlı nüfuslu ülkeler emeklilik ve iş gücü açığıyla uğraşır; nüfus politikasını da bu fırsat ve sorunlar belirler. Bir ülkeyi incelerken soru sor, güvenilir verileri topla, düzenle, çözümle ve sonucunu paylaş."
     }
   ]
 });

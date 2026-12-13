@@ -767,6 +767,260 @@ TYT.topic({
 
 TYT.topic({
   "unit": "tar-9-u3",
+  "id": "tar-orta-cag-gocler-ticaret",
+  "title": "Orta Çağ'da Kitlesel Göçler, Devletler ve Ticaret Yolları",
+  "minutes": 55,
+  "level": 2,
+  "freq": 2,
+  "summary": "Orta Çağ'daki kitlesel göçlerin neden ve sonuçlarını, Göktürk, Uygur, Doğu Roma, Çin, Sâsânî ve feodal Avrupa'nın yönetim ve ordu yapılarını, İpek, Baharat ve Kürk yollarının etkilerini öğreneceksin.",
+  "goals": [
+    "Orta Çağ'daki kitlesel göçlerin nedenlerini ve Avrupa ile Asya'daki sonuçlarını siyasi, sosyal, ekonomik ve kültürel boyutlarıyla yorumlar.",
+    "Göktürk, Uygur, Doğu Roma, Çin, Sâsânî ve feodal Batı Avrupa'nın yönetim ve ordu yapılarındaki benzerlik ve farklılıkları karşılaştırır.",
+    "İpek, Baharat ve Kürk yollarının güzergâhlarını ve taşınan malları tablo ve harita betimlemelerinden ayırt eder.",
+    "Ticaret yollarının devlet ve toplumların siyasi, ekonomik ve kültürel ilişkilerine etkisiyle ilgili çıkarımlarda bulunur."
+  ],
+  "outcomes": [
+    {
+      "code": "TAR.9.3.1",
+      "text": "Orta Çağ'da yaşanan kitlesel göçlerin Avrupa ve Asya'da oluşturduğu değişimi neden ve sonuçlarıyla birlikte yorumlayabilme"
+    },
+    {
+      "code": "TAR.9.3.2",
+      "text": "Orta Çağ'daki başlıca devletlerin yönetim ve ordu yapılarını karşılaştırabilme"
+    },
+    {
+      "code": "TAR.9.3.3",
+      "text": "Orta Çağ'daki ticaret yollarının kendi çevresinde meydana getirdiği etkiyi sorgulayabilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Göçlerin nedenleri ve Kavimler Göçü",
+      "body": "Kitlesel göç, kalabalık insan topluluklarının yurtlarını bırakıp yeni bölgelere yerleşmesidir. IV. yüzyılda Avrupa'nın büyük kısmı Roma İmparatorluğu'nun elindeydi; Ren ve Tuna'nın kuzeyinde Germen kavimleri yaşıyordu. Batı Asya'da Sâsânîler hüküm sürüyordu; Çin ise bozkırdaki atlı göçebelerle sık sık mücadele ediyordu.\n\nGöçlerin başlıca nedenleri **iklim değişikliği ve kuraklık**, **nüfus artışı ve otlakların yetmemesi**, **siyasi baskı** (Çin baskısı, boylar arası mücadeleler) ve **salgın hastalıklardır**.\n\n**375'te** Balamir önderliğindeki Hunlar İtil (Volga) Irmağı'nı geçip Ostrogotları yendi. Hunlardan kaçan Germen kavimleri Roma topraklarına girdi; bu zincirleme yer değiştirmeye **Kavimler Göçü** denir. Avrupa Hunları, Attila döneminde (434–453) Doğu Roma'yı vergiye bağlayacak kadar güçlendi."
+    },
+    {
+      "h": "Göçlerin sonuçları: değişim ve süreklilik",
+      "body": "Kavimler Göçü'nün sonuçları:\n\n- **Siyasi:** Batı Roma **476'da** yıkıldı, Germen krallıkları kuruldu; merkezî otorite zayıflayınca **feodalite** doğdu.\n- **Sosyal:** Avrupa'nın etnik yapısı değişti; bugünkü Avrupa halklarının yerleşimi büyük ölçüde şekillendi.\n- **Ekonomik:** Güvenlik azalınca ticaret ve şehir hayatı geriledi, toprağa dayalı kapalı ekonomi öne çıktı.\n- **Kültürel:** Germenler Hristiyanlığı benimsedi, Kilise'nin etkisi arttı.\n\nOrta Çağ'ın başlangıcı olarak 375 ya da 476 kabul edilir.\n\nXI. yüzyıla kadar **Avar, Bulgar, Hazar, Peçenek, Oğuz ve Kuman-Kıpçak** gibi Türk toplulukları da batıya göç etti:\n\n- **Siyasi:** Avarlar Orta Avrupa'da, Bulgarlar Tuna ve İtil boylarında, Hazarlar Hazar Denizi'nin kuzeyinde devlet kurdu.\n- **Ekonomik:** Hazarlar ve İtil Bulgarları Kürk Yolu ticaretinden gelir elde etti.\n- **Sosyal ve kültürel:** Tuna Bulgarları Hristiyanlığı kabul edip Slavlaştı, İtil Bulgarları Müslüman oldu, Hazar yöneticileri Yahudiliği benimsedi.\n\nYurt ve inanç **değişti**; atlı savaş geleneği gibi bozkır unsurları ise bir süre daha **sürdü**. Asya ile Avrupa arasındaki etkileşime bir örnek: Avarların üzengiyi Avrupa'ya taşıdığı düşünülür."
+    },
+    {
+      "h": "Göktürkler ve Uygurlar",
+      "body": "**Göktürkler (552–744):** Bumin Kağan, Asya Avarlarına (Juan-juanlar) karşı ayaklanarak devleti kurdu. **Türk adını devlet adı olarak kullanan ilk Türk devletidir.** **İkili teşkilat** uygulandı: Doğuyu kağan, batıyı onun akrabası olan **yabgu** yönetti; batının ilk yabgusu **İstemi**'dir. Yönetme yetkisinin (kut) Gök Tanrı'dan geldiğine inanılırdı; kurultay danışma meclisiydi. **Orhun Yazıtları**'nda Bilge Kağan halka hesap verir: “Aç milleti doyurdum, çıplak milleti giydirdim.” Bu sözler, yönetimin meşruluğunun halkın refahına ve adalete bağlandığını gösterir.\n\n**Uygurlar (744–840):** Bögü Kağan döneminde **Mani dini** kabul edildi. Bu dinin et yemeyi ve savaşmayı hoş görmemesi Uygurları **yerleşik hayata** yöneltti, savaşçılıklarını zayıflattı; tarım, mimari ve şehircilik gelişti. Soğd yazısından türetilen **Uygur alfabesi** kullanıldı. Devlet 840'ta Kırgızlarca yıkıldı."
+    },
+    {
+      "h": "Yönetim ve ordu yapılarını karşılaştırma",
+      "body": "| Devlet | Yönetim | Ordu |\n| --- | --- | --- |\n| Göktürk | Kut, kurultay, ikili teşkilat | Atlı, onlu sistem |\n| Doğu Roma (Bizans) | Mutlak yetkili imparator, kilise üzerinde de etkili | Tema sistemi (toprak karşılığı askerlik) |\n| Çin | “Göğün oğlu” sayılan imparator, sınavla seçilen memurlar | Piyade ağırlıklı, Çin Seddi |\n| Sâsânî | Güçlü merkezî yönetim, Zerdüştlük resmî din | Ağır zırhlı süvari |\n| Batı Avrupa | Feodalite: yetki senyörlere dağılmış | Şövalyeler, kaleler |\n\n**Benzerlik:** Hepsinde hükümdarın yetkisi kutsal bir temele dayandırıldı. **Farklılık:** Doğu Roma, Çin ve Sâsânîlerde merkezî otorite güçlüydü; Batı Avrupa'da ise yetki senyörler arasında bölündü. Feodal düzende **senyör** toprağın sahibi, **vassal** toprak karşılığında ona askerlik yapan soylu, **serf** toprağa bağlı köylüydü; savunma **kalelere** dayanırdı."
+    },
+    {
+      "h": "Ticaret yolları ve etkileri",
+      "body": "| Yol | Yaklaşık güzergâh | Başlıca mallar | Bugün geçtiği bazı ülkeler |\n| --- | --- | --- | --- |\n| İpek Yolu | Çin → Orta Asya → İran → Akdeniz kıyıları | İpek, porselen | Çin, Özbekistan, İran, Türkiye |\n| Baharat Yolu | Hindistan ve Güneydoğu Asya → Hint Okyanusu → Kızıldeniz ya da Basra Körfezi → Akdeniz | Karabiber, tarçın, karanfil | Hindistan, Endonezya, Mısır |\n| Kürk Yolu | Sibirya → İtil (Volga) boyu → Karadeniz'in kuzeyi → Doğu Avrupa | Kürk, deri, bal | Rusya, Ukrayna |\n\nTüccarlar güvenlik için **kervan** hâlinde yolculuk eder, yol üstündeki **kervansaraylarda** konaklayıp mallarını korurdu.\n\n- **Siyasi:** Yolları denetleme isteği savaşlara ve ittifaklara yol açtı. Sâsânîler Göktürklerin ipek ticaretini engelleyince İstemi Yabgu Doğu Roma'ya elçi gönderdi; iki devlet Sâsânîlere karşı yakınlaştı.\n- **Ekonomik:** Semerkant ve Buhara gibi yol üstündeki şehirler ticaret ve vergi gelirleriyle zenginleşti.\n- **Kültürel:** Budizm, Mani dini ve İslam yollar boyunca yayıldı; kâğıt yapımı Çin'den Semerkant'a, oradan batıya ulaştı.\n\n> Bağlantı: Türkiye'den geçen **Orta Koridor**, bugün Çin'i Avrupa'ya demir yolu, kara yolu ve deniz bağlantılarıyla bağlayarak İpek Yolu'nun izini sürdürüyor."
+    }
+  ],
+  "keyPoints": [
+    "Göç nedenleri: iklim değişikliği ve kuraklık, nüfus artışı, otlak yetersizliği, siyasi baskı, salgın hastalıklar.",
+    "375: Balamir önderliğindeki Hunlar İtil'i geçti, Kavimler Göçü başladı; 476: Batı Roma yıkıldı. Orta Çağ'ın başlangıcı olarak 375 ya da 476 kabul edilir.",
+    "Kavimler Göçü sonuçları: Batı Roma'nın yıkılması ve feodalite (siyasi), Avrupa halklarının yerleşimi (sosyal), ticaretin gerilemesi (ekonomik), Hristiyanlığın yayılması (kültürel).",
+    "XI. yüzyıla kadar Avar, Bulgar, Hazar, Peçenek, Oğuz ve Kuman-Kıpçak toplulukları batıya göç etti.",
+    "Göktürkler (552–744): Türk adını devlet adı olarak ilk kullanan Türk devleti; ikili teşkilat (doğuda kağan, batıda yabgu); Orhun Yazıtları.",
+    "Uygurlar (744–840): Mani dinini kabul edip yerleşik hayata geçti; Soğd kökenli Uygur alfabesini kullandı.",
+    "Feodalite: senyör toprak sahibi, vassal toprak karşılığı askerlik yapan soylu, serf toprağa bağlı köylü; savunma kalelere dayanır.",
+    "İpek Yolu Çin'den, Baharat Yolu Hindistan ve Güneydoğu Asya'dan, Kürk Yolu Sibirya'dan başlar.",
+    "Kervan: birlikte yolculuk eden tüccar topluluğu; kervansaray: yol üstündeki konaklama ve korunma yapısı.",
+    "Ticaret yollarının etkileri: denetim mücadelesi (siyasi), şehirlerin zenginleşmesi (ekonomik), din ve teknoloji aktarımı (kültürel)."
+  ],
+  "pitfalls": [
+    "Kavimler Göçü'nü Hunlar başlattı ama Batı Roma'yı yıkanlar Germenlerdir; “Hunlar Batı Roma'yı yıktı” ifadesi yanlıştır.",
+    "476'da yıkılan Batı Roma'dır; Doğu Roma (Bizans) varlığını sürdürdü.",
+    "Sonuçları sınıflarken alanı sor: devlet ve yönetim siyasi, toplum yapısı sosyal, üretim ve ticaret ekonomik, din ve düşünce kültürel sonuçtur.",
+    "Türk adını devlet adı olarak ilk kullanan Göktürklerdir; Mani dini etkisiyle yerleşik hayata geçen ise Uygurlardır. İkisini karıştırma.",
+    "İkili teşkilatta batıyı yöneten yabgudur; İstemi bir kağan değil, yabgudur.",
+    "Rotası Hint Okyanusu ve Kızıldeniz'den geçen yol İpek Yolu değil, Baharat Yolu'dur."
+  ],
+  "examples": [
+    {
+      "q": "Aşağıdaki gelişmeleri Kavimler Göçü'nün siyasi, sosyal, ekonomik ve kültürel sonuçları olarak sınıflandır:\n\n- I. Batı Roma'nın yıkılması\n- II. Avrupa'da ticaret ve şehir hayatının gerilemesi\n- III. Germenlerin Hristiyanlığı benimsemesi\n- IV. Bugünkü Avrupa halklarının yerleşiminin şekillenmesi",
+      "a": "1. Önce her gelişmenin neyi değiştirdiğini sor: devleti ve yönetimi mi, toplumun yapısını mı, üretim ve ticareti mi, din ve düşünceyi mi?\n\n2. I: Bir devlet yıkıldı, yerine Germen krallıkları kuruldu → **siyasi**.\n\n3. II: Mal alışverişi ve şehirlerdeki üretim azaldı → **ekonomik**.\n\n4. III: İnanç değişti, Kilise güçlendi → **kültürel**.\n\n5. IV: Halkların yerleşim düzeni ve etnik yapı değişti → **sosyal**.\n\n> Dikkat: Feodalite hem siyasi hem sosyal bir düzendir; soruda hangi yönünün vurgulandığına bak."
+    },
+    {
+      "q": "Bilge Kağan Yazıtı'nda şu ifadeler yer alır: “Türk milleti için gece uyumadım, gündüz oturmadım. Aç milleti doyurdum, çıplak milleti giydirdim, fakir milleti zengin kıldım, az milleti çok kıldım.” Bu ifadelerden Göktürk devlet anlayışına dair hangi sonuçlar çıkarılabilir?",
+      "a": "1. Kağan, halkın beslenmesinden, giyiminden ve refahından kendini **sorumlu** tutuyor.\n\n2. Kağan yaptıklarını halka anlatarak bir bakıma **hesap veriyor**.\n\n3. Buna göre yönetimin meşruluğu halkın refahına ve adalete bağlanmıştır. Bu, kut anlayışıyla da uyumludur: Halkını aç ve yoksul bırakan kağanın kutunu kaybedeceğine inanılırdı.\n\n> Dikkat: Metin kurultayın yetkileri ya da ordunun yapısı hakkında bilgi vermez; yalnızca metinden çıkarılabilen yargıyı seç."
+    },
+    {
+      "q": "VI. yüzyılda Sâsânîler, Göktürklerin ipeği İran üzerinden satmasına izin vermedi. Bunun üzerine İstemi Yabgu Doğu Roma'ya elçi gönderdi ve iki devlet Sâsânîlere karşı yakınlaştı. Bu gelişme, ticaret yollarının hangi etkisine örnektir?",
+      "a": "1. Olayın çıkış noktası ipek ticaretidir; yani ortada **ekonomik bir çıkar** vardır.\n\n2. Bu çıkar uğruna elçi gönderilmiş ve devletler arasında yakınlaşma olmuştur; bunlar **siyasi ilişkilerdir**.\n\n3. Sonuç: Ticaret yolunu denetleme isteği, devletlerin dostluk ve düşmanlık ilişkilerini biçimlendirmiştir. Bu, ticaret yollarının **siyasi etkisine** örnektir.\n\n> İpucu: TYT'de “ekonomik neden, siyasi sonuç” ilişkisi sık sorulur; olayın nedenini ve sonucunu ayrı ayrı belirle."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir öğrenci, Orta Çağ ticaret yollarından birini gösteren bir haritayı şöyle betimliyor: “Yol, Hindistan ve Güneydoğu Asya adalarından başlıyor. Gemiler Hint Okyanusu'nu geçip bir kolda Kızıldeniz'e, öteki kolda Basra Körfezi'ne ulaşıyor. Mallar oradan Kahire ve Bağdat gibi merkezler üzerinden Akdeniz limanlarına taşınıyor.”\n\nBu haritada gösterilen yol ve bu yolla taşınan başlıca mallar aşağıdakilerin hangisinde doğru verilmiştir?",
+      "choices": [
+        "İpek Yolu – ipek ve porselen",
+        "Kürk Yolu – kürk ve bal",
+        "Baharat Yolu – karabiber ve tarçın",
+        "İpek Yolu – karabiber ve karanfil",
+        "Kürk Yolu – ipek ve deri"
+      ],
+      "answer": 2,
+      "why": "Hindistan ve Güneydoğu Asya'dan başlayıp Hint Okyanusu, Kızıldeniz ve Basra Körfezi üzerinden Akdeniz'e ulaşan yol Baharat Yolu'dur; başlıca malları karabiber, tarçın, karanfil gibi baharatlardır. İpek Yolu Çin'den kara yoluyla Orta Asya ve İran'a, Kürk Yolu ise Sibirya'dan Karadeniz'in kuzeyine uzanır. Baharatları İpek Yolu ile eşleştiren seçenek de yol adı yanlış olduğu için doğru değildir."
+    },
+    {
+      "q": "Bir öğrenci, Kavimler Göçü'nün sonuçlarını siyasi, sosyal, ekonomik ve kültürel olarak sınıflandırdığı bir değişim ve süreklilik formu hazırlıyor.\n\nÖğrencinin yaptığı aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "choices": [
+        "Batı Roma'nın yıkılması – siyasi",
+        "Germenlerin Hristiyanlığı benimsemesi – kültürel",
+        "Ticaret ve şehir hayatının gerilemesi – ekonomik",
+        "Bugünkü Avrupa halklarının yerleşiminin şekillenmesi – sosyal",
+        "Germen krallıklarının kurulması – ekonomik"
+      ],
+      "answer": 4,
+      "why": "Germen krallıklarının kurulması devlet ve yönetim alanındaki bir değişikliktir; bu yüzden ekonomik değil siyasi bir sonuçtur. Diğer eşleştirmeler doğrudur: Batı Roma'nın yıkılması siyasi, Hristiyanlığın benimsenmesi kültürel, ticaretin gerilemesi ekonomik, Avrupa halklarının yerleşiminin şekillenmesi sosyal sonuçtur."
+    },
+    {
+      "q": "Bir öğrenci iki Türk devleti hakkında şu bilgi kartlarını hazırlamıştır:\n\n- **Göktürkler:** Bumin Kağan kurdu. Türk adını devlet adı olarak kullandılar. Orhun alfabesiyle yazıtlar diktiler. Ekonomileri büyük ölçüde konargöçer hayvancılığa dayanıyordu.\n- **Uygurlar:** Bögü Kağan döneminde Mani dinini kabul ettiler. Bu dinin et yemeyi ve savaşmayı hoş görmemesi tarımı ve şehirleşmeyi öne çıkardı. Soğd yazısından türetilen bir alfabe kullandılar.\n\nBu bilgilere göre Göktürkler ile Uygurlar arasındaki farkı en doğru ifade eden seçenek hangisidir?",
+      "choices": [
+        "Uygurlarda din değişikliği, Göktürklerden farklı olarak tarımı ve şehirleşmeyi öne çıkarmıştır.",
+        "Göktürkler yazı kullanmamış, ilk alfabeyi Uygurlar kullanmıştır.",
+        "Her iki devletin ekonomisi de tarım ve şehir hayatına dayanmıştır.",
+        "Türk adını devlet adı olarak ilk kullanan devlet Uygurlardır.",
+        "Mani dinini kabul eden ve savaşçılığı zayıflayan devlet Göktürklerdir."
+      ],
+      "answer": 0,
+      "why": "Kartlara göre Uygurlarda Mani dininin kabulü tarımı ve şehirleşmeyi öne çıkarmıştır; Göktürk ekonomisi ise konargöçer hayvancılığa dayanır. Göktürkler Orhun alfabesini kullandığı için yazı kullanmamış denemez; Türk adını devlet adı olarak ilk kullanan Göktürklerdir; Mani dinini kabul eden de Göktürkler değil, Uygurlardır."
+    },
+    {
+      "q": "Bir tarih öğretmeni, Orta Çağ'da İpek Yolu üzerindeki Semerkant'ı anlatmak için şu metni hazırlamıştır:\n\n“Şehrin çarşılarında Çin'den gelen ipek, Hindistan'dan gelen baharat ve kuzeyden getirilen kürk satılıyordu. Semerkant'ta üretilen kâğıt kervanlarla uzak ülkelere gönderiliyordu. Farklı inançlardan tüccarlar aynı kervansaraylarda konaklıyor, şehirde çeşitli dinlerin mensupları bir arada yaşıyordu.”\n\nBu metne göre aşağıdaki yargılardan hangisine ulaşılabilir?",
+      "choices": [
+        "Semerkant'ın zenginliği yalnızca tarım üretimine dayanıyordu.",
+        "Şehirde yalnızca tek bir dinin mensupları yaşıyordu.",
+        "Semerkant, ticaret yollarını denetlemek için sürekli savaş hâlindeydi.",
+        "Ticaret, şehirde ekonomik canlılığın yanı sıra kültürel etkileşimi de artırmıştı.",
+        "Kâğıt yapımı Semerkant'ta icat edilmiş ve Çin'e buradan geçmişti."
+      ],
+      "answer": 3,
+      "why": "Uzak bölgelerden gelen malların çarşılarda satılması ve kâğıdın uzak ülkelere gönderilmesi ekonomik canlılığı, farklı inançlardan insanların bir arada yaşaması ise kültürel etkileşimi gösterir. Metinde tarımdan ya da savaştan söz edilmez; tek bir dinden değil, çeşitli dinlerden bahsedilir. Kâğıt yapımı Çin'de ortaya çıkmış, Semerkant'a oradan geçmiştir."
+    },
+    {
+      "q": "Bir öğrencinin ders notunda bir Orta Çağ toplumu şöyle anlatılıyor:\n\n“Kral vardır ama gücü sınırlıdır; topraklar büyük toprak sahiplerinin elindedir. Toprak sahibi, kendisine bağlı soylulara toprak verir; onlar da karşılığında atlı asker olarak savaşa katılır. Toprağı işleyen köylüler topraktan ayrılamaz, toprakla birlikte el değiştirir. Saldırı olduğunda halk yüksek surlu yapılara sığınır.”\n\nBu notta anlatılan düzen ve toprakla birlikte el değiştiren köylüler için kullanılan kavram aşağıdakilerin hangisinde doğru verilmiştir?",
+      "choices": [
+        "İkili teşkilat – vassal",
+        "Feodalite – serf",
+        "Feodalite – senyör",
+        "Tema sistemi – serf",
+        "Merkeziyetçi imparatorluk – vassal"
+      ],
+      "answer": 1,
+      "why": "Kralın gücünün sınırlı olması, toprağın büyük toprak sahiplerinde toplanması, toprak karşılığı askerlik ve kaleler feodaliteyi gösterir. Toprağa bağlı olup toprakla birlikte el değiştiren köylüye serf denir. Senyör toprak sahibi, vassal ise toprak karşılığı askerlik yapan soyludur. Tema sistemi merkezî gücü güçlü Doğu Roma'ya, ikili teşkilat ise Göktürklere aittir."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Orta Çağ'da Göçler, Devletler ve Ticaret Yolları",
+      "subtitle": "Göçler, yönetim ve ordu, ticaret yolları",
+      "say": "Merhaba! Bu derste Orta Çağ'ı üç büyük başlıkla inceleyeceğiz: kitlesel göçler, devletlerin yönetim ve ordu yapıları ve ticaret yolları. Göçlerin Avrupa ile Asya'yı nasıl değiştirdiğini, devletlerin nerede benzeşip nerede ayrıldığını ve ticaretin şehirleri nasıl zenginleştirdiğini birlikte göreceğiz. Hazırsan başlayalım."
+    },
+    {
+      "type": "bullets",
+      "title": "Göçlerin nedenleri",
+      "items": [
+        "İklim değişikliği ve kuraklık",
+        "Nüfus artışı ve otlak yetersizliği",
+        "Siyasi baskı ve boy mücadeleleri",
+        "Salgın hastalıklar"
+      ],
+      "say": "Bozkırdaki topluluklar hayvancılıkla geçindiği için otlak onlar için hayati önemdeydi. Kuraklık otlakları kurutunca ya da nüfus artıp otlaklar yetmeyince göç kaçınılmaz hâle geldi. Çin baskısı, boylar arasındaki mücadeleler ve salgın hastalıklar da insanları yeni yurtlar aramaya itti."
+    },
+    {
+      "type": "timeline",
+      "title": "Dönüm noktaları",
+      "items": [
+        {
+          "t": "375",
+          "d": "Hunlar İtil'i geçti, Kavimler Göçü başladı"
+        },
+        {
+          "t": "476",
+          "d": "Batı Roma yıkıldı"
+        },
+        {
+          "t": "552",
+          "d": "Bumin Kağan Göktürk Devleti'ni kurdu"
+        },
+        {
+          "t": "744",
+          "d": "Göktürk Devleti yıkıldı, Uygurlar devlet kurdu"
+        }
+      ],
+      "say": "Üç yüz yetmiş beş yılında Balamir önderliğindeki Hunlar İtil Irmağı'nı geçti ve Germen kavimlerini yerinden etti; Kavimler Göçü böyle başladı. Dört yüz yetmiş altı yılında Batı Roma yıkıldı. Asya'da ise beş yüz elli iki yılında Bumin Kağan Göktürk Devleti'ni kurdu; yedi yüz kırk dört yılında bu devlet yıkıldı ve Uygurlar kendi devletlerini kurdu."
+    },
+    {
+      "type": "bullets",
+      "title": "Kavimler Göçü'nün sonuçları",
+      "items": [
+        "Siyasi: Batı Roma yıkıldı, feodalite doğdu",
+        "Sosyal: Avrupa halklarının yerleşimi şekillendi",
+        "Ekonomik: Ticaret ve şehir hayatı geriledi",
+        "Kültürel: Germenler Hristiyanlığı benimsedi"
+      ],
+      "say": "Kavimler Göçü'nün sonuçlarını dört başlıkta düşün. Siyasi olarak Batı Roma yıkıldı, merkezî otorite zayıflayınca feodalite ortaya çıktı. Sosyal olarak bugünkü Avrupa halklarının yerleşimi şekillendi, ekonomik olarak ticaret ve şehir hayatı geriledi. Kültürel olarak da Germenler Hristiyanlığı benimsedi ve Kilise'nin etkisi arttı."
+    },
+    {
+      "type": "compare",
+      "title": "Göktürk ve Doğu Roma",
+      "left": {
+        "label": "Göktürk",
+        "items": [
+          "Yetki (kut) Gök Tanrı'dan gelir",
+          "Kurultay danışma meclisidir",
+          "İkili teşkilat: kağan ve yabgu",
+          "Atlı ordu, onlu sistem"
+        ]
+      },
+      "right": {
+        "label": "Doğu Roma",
+        "items": [
+          "Mutlak yetkili imparator",
+          "Kilise üzerinde de etkili",
+          "Güçlü merkezî yönetim",
+          "Tema sistemi: toprak karşılığı askerlik"
+        ]
+      },
+      "say": "Şimdi Göktürkler ile Doğu Roma'yı yan yana koyalım. İkisinde de hükümdarın yetkisi kutsal bir kaynağa dayanır; bu bir benzerliktir. Göktürklerde kağan kurultaya danışır, ülkenin doğusunu kağan, batısını yabgu yönetir ve ordu atlı birliklerden oluşur. Doğu Roma'da ise imparator ülkeyi merkezden yönetir, kilise üzerinde de söz sahibidir ve ordu, toprak karşılığında askerlik yapanlarla güçlenir."
+    },
+    {
+      "type": "bullets",
+      "title": "Üç büyük ticaret yolu",
+      "items": [
+        "İpek Yolu: Çin'den Akdeniz'e; ipek, porselen",
+        "Baharat Yolu: Hindistan'dan deniz yoluyla",
+        "Kürk Yolu: Sibirya'dan Karadeniz'in kuzeyine",
+        "Kervan ve kervansaray: güvenli yolculuk"
+      ],
+      "say": "İpek Yolu Çin'den başlayıp Orta Asya ve İran üzerinden Akdeniz'e uzanır. Baharat Yolu Hindistan ile Güneydoğu Asya'dan çıkar ve büyük bölümü deniz yoludur. Kürk Yolu ise Sibirya'dan İtil boyunca Karadeniz'in kuzeyine iner. Tüccarlar güvenlik için kervan hâlinde yolculuk eder, geceyi yol üstündeki kervansaraylarda geçirirdi."
+    },
+    {
+      "type": "example",
+      "title": "Ticaret yolu bir şehri nasıl değiştirir?",
+      "q": "Semerkant ve Buhara Orta Çağ'da neden zenginleşti?",
+      "a": "İpek Yolu üzerindeydiler: ticaret ve vergi gelirleri arttı; din ve kâğıt yapımı gibi teknikler buralardan yayıldı.",
+      "say": "Semerkant ve Buhara İpek Yolu üzerinde oldukları için çarşıları doldu, ticaret ve vergi gelirleri arttı; bu ekonomik etkidir. Farklı dinler ve kâğıt yapımı gibi teknikler buralardan batıya taşındı; bu da kültürel etkidir. Siyasi etkiye örnek olarak, Sâsânîler ipek ticaretini engelleyince İstemi Yabgu'nun Doğu Roma'ya elçi göndermesini hatırla."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Göç nedenleri: iklim, nüfus, otlak, siyasi baskı",
+        "375 Kavimler Göçü, 476 Batı Roma'nın yıkılışı",
+        "Göktürk: ikili teşkilat; Uygur: yerleşik hayat",
+        "Feodalite: senyör, vassal, serf, kale",
+        "Ticaret yolları: siyasi, ekonomik, kültürel etki"
+      ],
+      "say": "Toparlayalım: Göçlerin ardında iklim, nüfus, otlak ve siyasi baskı vardı; Kavimler Göçü Batı Roma'nın yıkılmasına giden süreci başlattı. Göktürkler ikili teşkilatla, Uygurlar yerleşik hayatla öne çıktı; Batı Avrupa'da ise feodalite kuruldu. Ticaret yolları şehirleri zenginleştirip kültürleri birbirine bağladı. Şimdi mini teste geçebilirsin."
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "tar-9-u3",
   "id": "tar-islamiyet-ilk-islam-devletleri",
   "title": "İslamiyet'in Doğuşu ve İlk İslam Devletleri",
   "minutes": 50,

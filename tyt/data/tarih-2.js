@@ -490,6 +490,274 @@ TYT.topic({
 });
 
 TYT.topic({
+  "unit": "tar-11-u2",
+  "id": "tar-sanayi-devrimi-osmanli",
+  "title": "Sanayi Devrimi ve Osmanlı'da Bilim, Teknoloji ve Sanayileşme Çabaları",
+  "minutes": 60,
+  "level": 2,
+  "freq": 2,
+  "summary": "Sanayi Devrimi'nin neden İngiltere'de başladığını ve dünyayı nasıl değiştirdiğini, Balta Limanı Antlaşması'nın Osmanlı ekonomisine etkisini, 1789-1908 arasındaki bilim ve teknoloji uygulamalarını ve sanayileşme çabalarını öğreneceksin.",
+  "goals": [
+    "Sanayi Devrimi'nin İngiltere'de başlamasının nedenlerini açıklar; siyasi, sosyal ve ekonomik sonuçlarını sınıflandırır.",
+    "Sanayi Devrimi'nin olumlu ve olumsuz sonuçlarını sorgular.",
+    "1838 Balta Limanı Ticaret Antlaşması'nın Osmanlı ekonomisine etkilerini yorumlar.",
+    "1789-1908 arasında bilim, sanat ve teknoloji alanındaki uygulamaları işlevleriyle ilişkilendirir.",
+    "Osmanlı'nın sanayileşmede geri kalma nedenlerini Japonya ve Rusya ile karşılaştırır, alternatif çözüm önerileri geliştirip değerlendirir."
+  ],
+  "outcomes": [
+    {
+      "code": "TAR.11.1.4",
+      "text": "Sanayi Devrimi'nin meydana getirdiği siyasi, sosyal ve ekonomik değişimi neden ve sonuçlarıyla birlikte yorumlayabilme"
+    },
+    {
+      "code": "TAR.11.2.3",
+      "text": "1789-1908 yılları arasında Osmanlı Devleti'nde bilim, sanat ve teknoloji alanlarında yapılan uygulamaları yorumlayabilme"
+    },
+    {
+      "code": "TAR.11.2.4",
+      "text": "Osmanlı Devleti'nin sanayileşmede geri kalmasına neden olan etmenleri ortadan kaldırmaya yönelik alternatif fikirler üretebilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Sanayi Devrimi neden İngiltere'de başladı?",
+      "body": "**Sanayi Devrimi**, 18. yüzyılın ikinci yarısında İngiltere'de başlayan, el emeğinden makineli fabrika üretimine geçiş sürecidir. Coğrafi Keşifler sonrasında sömürgelerden akan zenginlik Avrupa'da **sermaye birikimi** sağlamış, Rönesans ve Reform'la güçlenen bilimsel düşünce icatların önünü açmıştı.\n\nİngiltere'nin öne çıkma nedenleri:\n\n- Sömürge ve ticaretten gelen **sermaye**, geniş pazar\n- Zengin **kömür ve demir** yatakları\n- James Watt'ın geliştirdiği **buhar makinesi**\n- Tarımdaki çitleme hareketiyle topraksız kalıp kente göçen köylülerin oluşturduğu **ucuz iş gücü**\n\n> İpucu: Balık kılçığı şemasında başa sonucu (Sanayi Devrimi'nin İngiltere'de başlaması), kılçıklara bu nedenleri yazarsın."
+    },
+    {
+      "h": "Sonuçlar: ekonomik, siyasi, sosyal",
+      "body": "| Alan | Sonuçlar |\n| --- | --- |\n| Ekonomik | Fabrika ve **seri üretim**, buharlı gemi ve demir yolu, dünya ticaretinin büyümesi |\n| Siyasi | Ham madde ve pazar için **sömürge yarışı**, büyük devletler arasında gerginlik |\n| Sosyal | **İşçi sınıfı**, güçlenen burjuvazi, hızlı **kentleşme**, uzun mesai, çocuk işçiliği |\n| Çevre | Kömür dumanı, kirlenen sular, sağlıksız kent mahalleleri |\n\n**Kapitalizm** üretim araçlarının özel mülkiyette olduğu, kâr amaçlı düzendir; **liberalizm** devletin ekonomiye karışmamasını savundu. Ağır çalışma koşullarına tepkiyle doğan **sosyalizm** üretim araçlarının toplumun ortak malı olmasını, Karl Marx'ın fikirlerine dayanan **komünizm** ise sınıfsız bir toplumu hedefledi.\n\n> Değerlendir: Üretim arttı ve mallar ucuzladı (olumlu); ama sömürgecilik, işçi sömürüsü ve çevre kirliliği de büyüdü (olumsuz)."
+    },
+    {
+      "h": "Osmanlı ekonomisine etkisi: Balta Limanı (1838)",
+      "body": "Osmanlı Devleti, Mısır Valisi Mehmet Ali Paşa'ya karşı İngiltere'nin desteğini almak için **1838 Balta Limanı Ticaret Antlaşması'nı** imzaladı:\n\n- **Tekel (yed-i vahit) usulü** kaldırıldı; İngiliz tüccarları ülkenin her yerinde serbestçe alım satım yapabildi.\n- İngiliz tüccarlarının getirdiği mallardan %5 gibi düşük bir gümrük vergisi alındı.\n\nUcuz İngiliz fabrika malları el tezgâhlarını rekabette yendi; **loncalar ve yerli üretim geriledi**. Osmanlı ham madde satıp mamul mal alan bir **açık pazar** hâline geldi, dışa bağımlılık arttı. Benzer haklar kısa sürede diğer Avrupa devletlerine de tanındı."
+    },
+    {
+      "h": "Bilim, sanat ve teknoloji (1789-1908)",
+      "body": "| Tarih | Uygulama | İşlevi |\n| --- | --- | --- |\n| 1795 | Mühendishane-i Berri-i Hümayun | Orduya mühendis ve subay yetiştirmek |\n| 1827 | Mekteb-i Tıbbiye | Orduya modern hekim yetiştirmek |\n| 1831 | Takvim-i Vekayi | İlk resmî gazete; kararları duyurmak |\n| 1855 | Telgraf | Kırım Savaşı'nda haberleşme; taşranın hızlı denetimi |\n| 1856'dan itibaren | İzmir-Aydın hattı | Anadolu'nun ilk demir yolu; İngiliz şirketi yaptı, ürünü limana taşıdı |\n| 1860 | Tercüman-ı Ahval | İlk özel Türk gazetesi; kamuoyu oluşumu |\n| 1882 | Sanayi-i Nefise Mektebi | Osman Hamdi Bey öncülüğünde güzel sanatlar okulu |\n| 1900-1908 | Hicaz Demiryolu (Şam-Medine) | Hac yolu, asker sevkiyatı, İslam birliği |\n\nFotoğraf da yayıldı: II. Abdülhamit okul, kışla ve fabrikaları fotoğraflatıp albümler hazırlattı. Ressam, arkeolog ve müzeci **Osman Hamdi Bey**, \"Kaplumbağa Terbiyecisi\" tablosuyla tanınır.\n\nBu uygulamaların çoğu **askerî ihtiyaçtan** doğdu ve **merkezî yönetimi güçlendirdi**. Uygulamada yabancı hocalara bağımlılık ve para sıkıntısı gibi zorluklar yaşandı; yine de Hicaz Demiryolu çöl sıcağına ve su kıtlığına rağmen yabancı sermaye kullanılmadan, bağışlar ve iç kaynaklarla tamamlandı."
+    },
+    {
+      "h": "Sanayileşme çabaları ve geri kalma nedenleri",
+      "body": "Devlet fabrikaları daha çok ordu ve saray için kurdu: II. Mahmut döneminde **Feshane** (fes ve askerî kumaş), Abdülmecit döneminde **Hereke** (ipekli dokuma). Abdülaziz döneminde kurulan **Islah-ı Sanayi Komisyonu** esnafı ortaklıklarda birleştirmeyi ve **sanayi mektepleri** açmayı hedefledi; Mithat Paşa'nın açtığı ıslahhaneler de kimsesiz çocuklara meslek öğretti.\n\nSanayileşmenin sınırlı kalma nedenleri:\n\n- Sermaye ve **teknik eleman** yetersizliği\n- Kapitülasyonlar ve **düşük gümrükler**\n- Ucuz Avrupa malıyla **rekabet** edememe\n- Uzun **savaşlar** ve 1854'te başlayan **dış borçlanma**\n\nTaraflar soruna farklı baktı: **Devlet** ordunun ihtiyacını ve Avrupa'nın desteğini öncelikledi; **esnaf ve loncalar** yabancı mala karşı korunmak istedi; **yabancı tüccar** düşük gümrüğün sürmesini istedi."
+    },
+    {
+      "h": "Karşılaştırma ve problem çözme",
+      "body": "| Ölçüt | Osmanlı | Japonya | Rusya |\n| --- | --- | --- | --- |\n| Gümrük | Antlaşmalarla düşük | Önce düşük, sonra antlaşmaları yeniledi | Koruyucu gümrük |\n| Bilgi ve sermaye | Sınırlı teknik okul, yetersiz sermaye | Zorunlu eğitim, yurt dışına öğrenci | Yabancı uzman ve yabancı sermaye |\n| Devletin rolü | Ordu ve saray için fabrika | Fabrika kurup özel girişime devretti | Demir yolu ve ağır sanayiye yatırım |\n\nJaponya Meiji Restorasyonu (1868), Rusya ise serfliğin kaldırılması (1861) sonrasında hızla sanayileşti.\n\n> Problem çözme: Öneri: \"Dış borç yerine yerli bir sanayi bankası kurulsun.\" Olası sonuç: Sermaye yurt içinde kalır, esnaf makineye geçebilir. Ama savaşlar ve düşük gümrükler sürdükçe öneri tek başına yetmez. Devletin kurduğu fabrikalar da bu engellere takılmıştı; kalıcı çözüm eğitimi ve gümrük bağımsızlığını birlikte gerektirir."
+    }
+  ],
+  "keyPoints": [
+    "Sanayi Devrimi 18. yüzyılın ikinci yarısında İngiltere'de başladı; nedenleri: sermaye, kömür ve demir, buhar makinesi, ucuz iş gücü.",
+    "Ekonomik sonuçlar: fabrika, seri üretim, buharlı ulaşım. Siyasi sonuçlar: ham madde ve pazar için sömürge yarışı.",
+    "Sosyal sonuçlar: işçi sınıfı, kentleşme, ağır çalışma koşulları; kapitalizm, liberalizm, sosyalizm ve komünizm öne çıktı.",
+    "1838 Balta Limanı: tekel usulü kalktı, gümrükler düşük tutuldu; loncalar ve yerli üretim geriledi, Osmanlı açık pazar oldu.",
+    "Mühendishane-i Berri-i Hümayun (1795) ve Tıbbiye (1827) askerî ihtiyaçla açılan modern okullardır.",
+    "Takvim-i Vekayi (1831) ilk resmî gazete, Tercüman-ı Ahval (1860) ilk özel Türk gazetesidir.",
+    "Telgraf (1855) ve demir yolları merkezî yönetimi güçlendirdi; Anadolu'nun ilk demir yolu İzmir-Aydın hattıdır.",
+    "Sanayi-i Nefise Mektebi (1882) Osman Hamdi Bey öncülüğünde kuruldu; Hicaz Demiryolu (1900-1908) yabancı sermaye kullanılmadan yapıldı.",
+    "Feshane ve Hereke gibi devlet fabrikaları ordu ve saray için kuruldu; Islah-ı Sanayi Komisyonu esnafı ortaklıklarda birleştirmek istedi.",
+    "Geri kalma nedenleri: sermaye ve teknik eleman eksikliği, kapitülasyonlar ve düşük gümrükler, rekabet, savaşlar ve borçlanma."
+  ],
+  "pitfalls": [
+    "Sanayi Devrimi'ni kısa süreli siyasi bir olay sanmak: \"Devrim\" köklü değişimi anlatır; bu, onlarca yıl süren ekonomik ve teknik bir dönüşümdür.",
+    "Sonuçları karıştırmak: Seri üretim ve fabrika ekonomik, sömürge yarışı siyasi, işçi sınıfı ve kentleşme sosyal sonuçtur.",
+    "Balta Limanı'nı ekonomik kazanç için imzalanmış sanmak: Osmanlı onu Mehmet Ali Paşa'ya karşı İngiliz desteği için imzaladı; ekonomik sonuçları yerli üretimin aleyhine oldu.",
+    "Takvim-i Vekayi'yi ilk özel gazete sanmak: İlk resmî gazetedir; ilk özel Türk gazetesi Tercüman-ı Ahval'dir.",
+    "Osmanlı fabrikalarını kâr amaçlı özel girişim sanmak: Çoğu ordu ve saray ihtiyacı için kurulan devlet fabrikasıydı.",
+    "Japonya'nın dış baskı görmeden sanayileştiğini sanmak: O da düşük gümrüklü antlaşmalar imzalamıştı; farkı eğitim ve kararlı devlet politikasıydı."
+  ],
+  "examples": [
+    {
+      "q": "Aşağıdaki gelişmeleri balık kılçığı şemasına yerleştir. Her birinin Sanayi Devrimi'nin nedeni mi, yoksa siyasi, sosyal ya da ekonomik sonucu mu olduğunu belirle.\n\n- I. Çitleme hareketiyle köylülerin topraksız kalması\n- II. Fabrikalarda seri üretime geçilmesi\n- III. Kentlerde nüfusun hızla artması\n- IV. Avrupa devletlerinin Afrika ve Asya'da sömürge yarışına girmesi\n- V. Kömür ve demir yataklarının zenginliği",
+      "a": "1. **Nedenleri ayır:** Bir gelişme devrimden önce var olup onu mümkün kılıyorsa nedendir. I (iş gücü sağladı) ve V (enerji ve ham madde sağladı) nedenlerdir; bunlar kılçıklara yazılır.\n2. **Ekonomik sonucu bul:** II, üretim biçiminin değişmesidir.\n3. **Sosyal sonucu bul:** III, köyden kente göç ve kentleşmedir; toplum yapısı değişmiştir.\n4. **Siyasi sonucu bul:** IV, ham madde ve pazar ihtiyacının devletler arası rekabete dönüşmesidir.\n\nSonuç: Neden: I ve V · Ekonomik: II · Sosyal: III · Siyasi: IV."
+    },
+    {
+      "q": "Bir öğrenci, Osmanlı'nın sanayileşmede geri kalması sorununa şu öneriyi getiriyor: \"Sanayi mektepleri çoğaltılsın, Avrupa'ya teknik eğitim için öğrenci gönderilsin.\" Bu öneriyi sorun çözme adımlarıyla değerlendir.",
+      "a": "1. **Sorunu tanımla:** Fabrika kurulsa bile onu işletecek teknik eleman yetersizdi; makine ve uzman dışarıdan getiriliyordu.\n2. **Olası olumlu sonuç:** Yerli mühendis ve usta yetişir, yabancı uzmana bağımlılık azalır. Japonya da eğitime yatırım yaparak başarılı oldu.\n3. **Uygulanabilirlik:** Savaşlar ve dış borçlar yüzünden bütçe darken okulların masrafı zorlayıcıdır. Yetişen eleman, düşük gümrükler yüzünden ucuz Avrupa malıyla rekabet edemeyen fabrikalarda iş bulmakta da zorlanabilir.\n4. **Gerçek uygulamayla karşılaştır:** Osmanlı, Islah-ı Sanayi Komisyonu ve sanayi mektepleriyle bu yolu denedi; ancak sermaye ve gümrük sorunları çözülemediği için sonuç sınırlı kaldı.\n\nSonuç: Öneri doğru bir yöne işaret eder ama tek başına yetmez; sermaye ve gümrük sorunlarının çözümüyle birlikte uygulanmalıdır."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "1838 Balta Limanı Ticaret Antlaşması'nın bazı maddeleri şunlardır:\n\n- İngiliz tüccarları Osmanlı ülkesinin her yerinde, tekel usulüne bağlı kalmadan alım satım yapabilecektir.\n- İngiliz tüccarlarının getirdiği mallardan düşük gümrük vergisi alınacaktır.\n\nBu maddelerin uygulanmasının Osmanlı ekonomisinde aşağıdakilerden hangisine yol açması beklenir?",
+      "choices": [
+        "Osmanlı'nın sanayi ürünü ihraç eden bir ülke hâline gelmesi",
+        "Yerli üreticilerin ve loncaların ucuz yabancı mallar karşısında zayıflaması",
+        "Kapitülasyonların tamamen kaldırılması",
+        "Yabancı malların Osmanlı pazarında pahalanması",
+        "Osmanlı'nın dış ticarette İngiltere'den bağımsızlaşması"
+      ],
+      "answer": 1,
+      "why": "Tekel usulünün kalkması ve düşük gümrük, ucuz İngiliz fabrika mallarının Osmanlı pazarına kolayca girmesini sağladı. El tezgâhlarına dayanan yerli üretim bu rekabete dayanamadı, loncalar geriledi. Diğer seçenekler antlaşmanın sonuçlarının tersidir: Osmanlı ham madde satan bir açık pazar oldu ve dışa bağımlılığı arttı."
+    },
+    {
+      "q": "Bir öğrenci, Sanayi Devrimi'nin sonuçları için hazırladığı balık kılçığı şemasına şu eşleştirmeleri yazmıştır:\n\n- I. Fabrikalarda seri üretime geçilmesi → Ekonomik\n- II. Ham madde ve pazar için sömürge yarışının kızışması → Siyasi\n- III. İşçi sınıfının ortaya çıkması → Siyasi\n- IV. Kentlerde nüfusun hızla artması → Sosyal\n\nÖğrencinin yaptığı eşleştirmelerden hangileri doğrudur?",
+      "choices": [
+        "Yalnız I",
+        "I ve III",
+        "II ve IV",
+        "I, II ve IV",
+        "I, III ve IV"
+      ],
+      "answer": 3,
+      "why": "Seri üretim üretim biçimini değiştirdiği için ekonomik, sömürge yarışı devletler arası ilişkileri etkilediği için siyasi, kentleşme toplum yapısını değiştirdiği için sosyal sonuçtur. İşçi sınıfının ortaya çıkması ise toplumsal yapıdaki bir değişimdir; siyasi değil sosyal sonuçtur, bu yüzden III yanlıştır."
+    },
+    {
+      "q": "Aşağıdaki tabloda Osmanlı Devleti ile Japonya'nın 19. yüzyıldaki sanayileşme süreçleri karşılaştırılmıştır.\n\n| Ölçüt | Osmanlı Devleti | Japonya |\n| --- | --- | --- |\n| Dış ticaret | Düşük gümrüklü antlaşmalar imzaladı | Düşük gümrüklü antlaşmalar imzalamak zorunda kaldı |\n| Eğitim | Sınırlı sayıda teknik okul açtı | Zorunlu ilköğretim getirdi, yurt dışına çok sayıda öğrenci gönderdi |\n| Devletin rolü | Daha çok ordu ve saray için fabrika kurdu | Fabrikalar kurup sonra özel girişimcilere devretti |\n| 20. yüzyıl başı | Sanayi sınırlı, dışa bağımlı | Sanayileşmiş bir güç |\n\nTablodaki bilgilere dayanarak aşağıdaki yargılardan hangisine ulaşılabilir?",
+      "choices": [
+        "Japonya sanayileşme sürecinde dış ticaret baskısıyla hiç karşılaşmamıştır.",
+        "Osmanlı Devleti sanayileşme için hiçbir girişimde bulunmamıştır.",
+        "İki devletin sanayileşme sonuçları birbirine benzer olmuştur.",
+        "Sanayileşmede devlet desteğinin hiçbir etkisi yoktur.",
+        "Benzer dış ticaret koşullarında eğitim ve devlet politikalarındaki farklar sonuçları farklılaştırmıştır."
+      ],
+      "answer": 4,
+      "why": "Tabloya göre iki devlet de düşük gümrüklü antlaşmalar imzalamıştır, buna rağmen sonuçlar farklıdır. Farklı olan ölçütler eğitim ve devletin rolüdür. Japonya'nın baskı görmediği ve Osmanlı'nın hiç girişimde bulunmadığı yargıları tabloyla çelişir; sonuçların benzer olduğu ve devlet desteğinin etkisiz olduğu yargıları da son iki satırla çürür."
+    },
+    {
+      "q": "\"1855'te Kırım Savaşı sırasında kurulan ilk hattın ardından telgraf, kısa sürede imparatorluğun dört bir yanına yayıldı. Artık İstanbul'dan gönderilen bir emir, haberciyle günler hatta haftalar sürecek yolculuk yerine çok kısa sürede valiye ulaşıyordu. Taşradaki bir isyan, salgın ya da vergi sorunu da aynı hızla başkente bildirilebiliyordu.\"\n\nBu metne göre telgrafın yaygınlaşması Osmanlı yönetimine en çok hangi katkıyı sağlamıştır?",
+      "choices": [
+        "Merkezî yönetimin taşra üzerindeki denetiminin güçlenmesi",
+        "Valilerin merkezden bağımsız karar alma yetkisinin artması",
+        "Basın özgürlüğünün genişlemesi",
+        "Dış borçlanma ihtiyacının ortadan kalkması",
+        "Kapitülasyonların kaldırılması"
+      ],
+      "answer": 0,
+      "why": "Metin, emirlerin taşraya ve taşradaki gelişmelerin başkente hızla ulaştığını anlatıyor; bu da merkezin taşrayı daha yakından izleyip denetlemesini sağlar. Valilerin bağımsızlaşması bunun tersidir. Basın, dış borç ve kapitülasyonlarla ilgili bir bilgi metinde yoktur."
+    },
+    {
+      "q": "Bir öğrenci, 1840'larda Osmanlı'nın sanayileşmesi için şu öneriyi getiriyor: \"Yabancı mallara yüksek gümrük vergisi konulsun, böylece yerli üretim korunsun.\"\n\nBu önerinin dönemin koşullarında hemen uygulanmasını en çok zorlaştıran etken aşağıdakilerden hangisidir?",
+      "choices": [
+        "Avrupa'da sanayileşmenin henüz başlamamış olması",
+        "Osmanlı topraklarında hiç ham madde bulunmaması",
+        "Gümrük oranlarının kapitülasyonlar ve Balta Limanı gibi antlaşmalarla bağlanmış olması",
+        "Osmanlı'da hiç esnaf ve zanaatkâr bulunmaması",
+        "Osmanlı'nın deniz ticaretine tamamen kapalı olması"
+      ],
+      "answer": 2,
+      "why": "1838 Balta Limanı ve benzeri antlaşmalar düşük gümrüğü bir yükümlülük hâline getirmişti; Avrupa'nın siyasi desteğine ihtiyaç duyan Osmanlı bu oranları tek başına yükseltemezdi. Diğer seçenekler gerçeğe aykırıdır: Avrupa sanayileşmişti, Osmanlı ham madde ihraç ediyordu, esnaf ve loncalar vardı, deniz ticareti açıktı."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Sanayi Devrimi ve Osmanlı",
+      "subtitle": "Bilim, teknoloji ve sanayileşme çabaları (1789-1908)",
+      "say": "Merhaba! Bugün dünyayı kökten değiştiren Sanayi Devrimi'ni ve bu büyük dönüşümün Osmanlı'ya nasıl yansıdığını konuşacağız. Önce devrimin neden İngiltere'de başladığını göreceğiz, sonra Osmanlı'daki okulları, telgrafı, demir yollarını ve fabrikaları inceleyeceğiz. Sonunda da şu soruya cevap arayacağız: Osmanlı sanayileşmede neden geride kaldı?"
+    },
+    {
+      "type": "bullets",
+      "title": "Neden İngiltere?",
+      "items": [
+        "Sömürge ve ticaretten gelen sermaye",
+        "Zengin kömür ve demir yatakları",
+        "James Watt'ın geliştirdiği buhar makinesi",
+        "Çitleme hareketiyle oluşan ucuz iş gücü"
+      ],
+      "say": "Sanayi Devrimi on sekizinci yüzyılın ikinci yarısında İngiltere'de başladı. İngiltere'nin sömürgelerden ve ticaretten biriktirdiği büyük bir sermayesi vardı. Toprağının altında kömür ve demir boldu. Buhar makinesi fabrikalara güç verdi. Tarımdaki çitleme hareketiyle toprağını kaybeden köylüler de kentlere göçüp fabrikalara ucuz iş gücü sağladı."
+    },
+    {
+      "type": "bullets",
+      "title": "Sonuçlar: üç alan ve çevre",
+      "items": [
+        "Ekonomik: fabrika, seri üretim, buharlı ulaşım",
+        "Siyasi: ham madde ve pazar için sömürge yarışı",
+        "Sosyal: işçi sınıfı, kentleşme, ağır çalışma",
+        "Çevre: kömür dumanı ve kirlenen sular",
+        "Fikirler: liberalizm, sosyalizm, komünizm"
+      ],
+      "say": "Devrimin sonuçlarını üç kutuya ayırabilirsin. Ekonomide fabrikalar ve seri üretim geldi, buharlı gemiler ve trenler ticareti hızlandırdı. Siyasette devletler ham madde ve pazar için sömürge yarışına girdi. Toplumda işçi sınıfı doğdu, kentler hızla büyüdü, çalışma koşulları çok ağırdı. Bu duruma tepki olarak sosyalizm gibi yeni fikirler ortaya çıktı, çevre kirliliği de büyüdü."
+    },
+    {
+      "type": "compare",
+      "title": "Balta Limanı Antlaşması (1838)",
+      "left": {
+        "label": "Antlaşma ne getirdi?",
+        "items": [
+          "Tekel usulü kaldırıldı",
+          "İngiliz tüccarına serbest ticaret",
+          "Düşük gümrük vergisi"
+        ]
+      },
+      "right": {
+        "label": "Osmanlı'ya etkisi",
+        "items": [
+          "Ucuz yabancı mal pazara doldu",
+          "Loncalar ve yerli üretim geriledi",
+          "Osmanlı açık pazar oldu",
+          "Dışa bağımlılık arttı"
+        ]
+      },
+      "say": "Osmanlı, Mısır Valisi Mehmet Ali Paşa'ya karşı İngiltere'nin desteğini almak için Balta Limanı Ticaret Antlaşması'nı imzaladı. Tekel usulü kalktı, İngiliz tüccarı ülkenin her yerinde düşük gümrükle ticaret yapabildi. Sonuç ağır oldu: Ucuz fabrika malları el tezgâhlarını yendi, loncalar geriledi ve Osmanlı ham madde satıp mamul mal alan bir açık pazara dönüştü."
+    },
+    {
+      "type": "timeline",
+      "title": "Bilim ve teknoloji şeridi",
+      "items": [
+        {
+          "t": "1795",
+          "d": "Mühendishane-i Berri-i Hümayun"
+        },
+        {
+          "t": "1827",
+          "d": "Tıbbiye açıldı"
+        },
+        {
+          "t": "1831",
+          "d": "Takvim-i Vekayi: ilk resmî gazete"
+        },
+        {
+          "t": "1855",
+          "d": "İlk telgraf hattı"
+        },
+        {
+          "t": "1882",
+          "d": "Sanayi-i Nefise Mektebi"
+        },
+        {
+          "t": "1900-1908",
+          "d": "Hicaz Demiryolu"
+        }
+      ],
+      "say": "Şimdi zaman şeridine bakalım. Mühendishane ve Tıbbiye, ordunun mühendis ve hekim ihtiyacı için açıldı. Takvim-i Vekayi devletin kararlarını duyurdu. Telgraf Kırım Savaşı sırasında kuruldu ve merkezin taşrayı hızla denetlemesini sağladı. Osman Hamdi Bey'in öncülüğünde Sanayi-i Nefise Mektebi açıldı. Hicaz Demiryolu ise yabancı sermaye kullanılmadan, bağışlar ve iç kaynaklarla tamamlandı."
+    },
+    {
+      "type": "compare",
+      "title": "Osmanlı ve Japonya",
+      "left": {
+        "label": "Osmanlı",
+        "items": [
+          "Düşük gümrüklü antlaşmalar",
+          "Sınırlı teknik okul",
+          "Feshane, Hereke: ordu ve saray için",
+          "Sermaye eksikliği, savaş, borç"
+        ]
+      },
+      "right": {
+        "label": "Japonya",
+        "items": [
+          "O da düşük gümrüğe bağlıydı",
+          "Zorunlu eğitim, yurt dışına öğrenci",
+          "Fabrikaları özel girişime devretti",
+          "Hızla sanayileşti"
+        ]
+      },
+      "say": "Osmanlı'nın geri kalma nedenleri sermaye ve teknik eleman eksikliği, düşük gümrükler, ucuz Avrupa malıyla rekabet, savaşlar ve borçlardı. Japonya'ya bakınca ilginç bir şey görüyorsun: O da düşük gümrüklü antlaşmalar imzalamıştı. Ama eğitime büyük yatırım yaptı ve kararlı bir devlet politikası izledi. Rusya ise koruyucu gümrük ve demir yolu yatırımlarıyla hızlandı."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Devrim İngiltere'de: sermaye, kömür, buhar, iş gücü",
+        "Sonuçlar: ekonomik, siyasi, sosyal ve çevresel",
+        "Balta Limanı: yerli üretim geriledi",
+        "Okul, gazete, telgraf ve tren merkezî yönetimi güçlendirdi",
+        "Geri kalış: sermaye, eleman, gümrük, savaş, borç"
+      ],
+      "say": "Özetleyelim. Sanayi Devrimi İngiltere'de sermaye, kömür, buhar makinesi ve ucuz iş gücüyle başladı; ekonomiyi, siyaseti, toplumu ve çevreyi değiştirdi. Balta Limanı Antlaşması Osmanlı'yı açık pazara çevirdi. Okullar, gazeteler, telgraf ve demir yolu merkezî yönetimi güçlendirdi. Sanayileşme çabaları ise sermaye, eleman ve gümrük sorunları yüzünden sınırlı kaldı. Şimdi mini teste geç!"
+    }
+  ]
+});
+
+TYT.topic({
   "unit": "tar-11-u3",
   "id": "tar-ikinci-mesrutiyet-balkan",
   "title": "II. Meşrutiyet, Trablusgarp ve Balkan Savaşları",
@@ -1452,6 +1720,282 @@ TYT.topic({
         "Lozan: bağımsızlığın tescili"
       ],
       "say": "Özetleyelim: Gümrü meclisin ilk antlaşmasıdır. Ankara Antlaşması ile Fransa meclisi tanıdı. Sakarya'da savunmadan taarruza geçildi. Mudanya'da Doğu Trakya savaşsız kurtarıldı. Lozan ise yeni Türk devletinin bağımsızlığını bütün dünyaya kabul ettirdi. Şimdi mini teste geç!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "tar-12-u1",
+  "id": "tar-ataturk-donemi-ic-dis-siyaset",
+  "title": "Atatürk Dönemi'nde İç ve Dış Siyaset",
+  "minutes": 55,
+  "level": 2,
+  "freq": 2,
+  "summary": "Atatürk Dönemi'nde meclis, parti ve başkentle kurumsallaşan yeni devletin iç gelişmelerini ve Lozan'dan kalan sorunlardan Montrö ile Hatay'a uzanan dış politikasını, yeni devletin öncelikleri açısından karşılaştırmayı öğreneceksin.",
+  "goals": [
+    "Atatürk Dönemi'ndeki iç siyasi gelişmeleri kronolojik olarak inceler.",
+    "İç siyasi gelişmelerle yeni Türk devletinin kurumsallaşması arasında ilişki kurar.",
+    "Çok partili hayata geçiş denemelerinin gerekçelerini ve sonuçlarını yorumlar.",
+    "Dış siyasi gelişmeleri yeni devletin öncelikleri açısından benzer ve farklı yönleriyle karşılaştırır.",
+    "\"Yurtta sulh, cihanda sulh\" ilkesinin barışçıl dış politikadaki yerini değerlendirir."
+  ],
+  "outcomes": [
+    {
+      "code": "İTA.12.1.4",
+      "text": "Atatürk Dönemi'nde meydana gelen iç siyasi gelişmelerin yeni Türk devletinin kurumsallaşmasındaki rolüne ilişkin özgün ürün üretebilme"
+    },
+    {
+      "code": "İTA.12.1.5",
+      "text": "Atatürk Dönemi'nde meydana gelen dış siyasi gelişmeleri yeni devletin öncelikleri açısından karşılaştırabilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "İç siyasi gelişmeler ve kurumsallaşma",
+      "body": "**Kurumsallaşma**, yeni devletin meclis, parti, başkent ve rejimi koruyan hukuk düzeniyle kalıcı hâle gelmesidir.\n\n| Tarih | Gelişme | Kurumsallaşmaya katkısı |\n| --- | --- | --- |\n| 11 Ağustos 1923 | II. TBMM açıldı | Lozan'ı onayladı, Cumhuriyet'i ilan etti |\n| 9 Eylül 1923 | Halk Fırkası kuruldu | İlk siyasi parti; inkılapların örgütlü taşıyıcısı |\n| 13 Ekim 1923 | Ankara başkent oldu | Millî Mücadele'yi yöneten şehir, yeni devletin merkezi oldu |\n| 17 Kasım 1924 | Terakkiperver Cumhuriyet Fırkası kuruldu | İlk muhalefet partisi |\n| Mart 1925 | Şeyh Said İsyanı; Takrir-i Sükûn Kanunu ve İstiklal Mahkemelerinin yeniden kurulması | Rejimin ve ülke bütünlüğünün korunması |\n| Haziran 1926 | İzmir'de Mustafa Kemal'e suikast planı ortaya çıktı | Cumhuriyet'in ve liderinin güvenliği |\n| 12 Ağustos 1930 | Serbest Cumhuriyet Fırkası kuruldu | İkinci çok partili hayat denemesi |\n| 23 Aralık 1930 | Menemen Olayı | İnkılapları halka benimsetme ihtiyacı |"
+    },
+    {
+      "h": "Çok partili hayat denemeleri",
+      "body": "Kâzım Karabekir, Rauf (Orbay) ve Ali Fuat (Cebesoy) gibi Millî Mücadele komutanlarının kurduğu **Terakkiperver Cumhuriyet Fırkası**, programındaki dinî inançlara saygı maddesinin Şeyh Said İsyanı'nda istismar edildiği gerekçesiyle Haziran 1925'te kapatıldı. Takrir-i Sükûn Kanunu hükümete olağanüstü yetkiler verdi ve 1929'a kadar yürürlükte kaldı.\n\nİkinci deneme olan **Serbest Cumhuriyet Fırkası**, Mustafa Kemal'in isteğiyle Ali Fethi (Okyar) Bey tarafından kuruldu. Gerekçeleri:\n\n- Tek parti yönetimini mecliste denetleyecek bir muhalefet oluşturmak,\n- 1929 Dünya Ekonomik Bunalımı'nın yarattığı hoşnutsuzluğun meşru yoldan dile getirilmesini sağlamak,\n- Demokrasi kültürünü geliştirmek.\n\nİnkılap karşıtları partinin çevresinde toplanınca parti, 17 Kasım 1930'da kendini feshetti. Ardından yaşanan Menemen Olayı'nda Asteğmen Kubilay şehit edildi. Bu deneyimler, inkılapların halka henüz yeterince benimsetilmediğini gösterdi; 1932'de **Halkevleri** açıldı. Çok partili hayata kalıcı geçiş 1946'da gerçekleşti."
+    },
+    {
+      "h": "Lozan'dan kalan sorunların çözümü",
+      "body": "- **Nüfus mübadelesi:** Lozan'da imzalanan sözleşmeyle (30 Ocak 1923) Türkiye'deki Rum Ortodokslar ile Yunanistan'daki Müslüman Türkler yer değiştirdi; İstanbul Rumları ve Batı Trakya Türkleri bunun dışında tutuldu. Kimlerin \"yerleşik\" (etabli) sayılacağı tartışması 1930 Türk-Yunan antlaşmalarıyla çözüldü ve iki ülke yakınlaştı.\n- **Yabancı okullar:** Türk kanunlarına ve Maarif Vekâletinin denetimine bağlandı; okullarda dinî propaganda yasaklandı.\n- **Dış borçlar:** Osmanlı borçlarından Türkiye'ye düşen payın ödeme şekli belirsizdi. 1928'de Paris'te alacaklılarla anlaşıldı; son taksit 1954'te ödendi.\n- **Musul (Irak sınırı):** Lozan'da İngiltere ile ikili görüşmeye bırakıldı; uzlaşma olmayınca sorun Milletler Cemiyetine taşındı. Şeyh Said İsyanı Türkiye'nin elini zayıflattı. Türkiye, İngiltere ve Irak arasındaki **Ankara Antlaşması (5 Haziran 1926)** ile Musul Irak'a bırakıldı; Türkiye'ye 25 yıl boyunca Musul petrol gelirinin %10'u verilecekti."
+    },
+    {
+      "h": "1930'larda barış ve güvenlik arayışı",
+      "body": "İtalya ve Almanya'nın yayılmacı politikaları savaş tehlikesini artırınca Türkiye bölgesel iş birliğine yöneldi. **Antant**, devletlerin ortak bir amaç için uzlaşmasıdır; **pakt** ise güvenlik ve iş birliği için yapılan antlaşmadır.\n\n- **Milletler Cemiyetine üyelik (18 Temmuz 1932):** Türkiye davet üzerine üye oldu.\n- **Balkan Antantı (9 Şubat 1934):** Türkiye, Yunanistan, Yugoslavya ve Romanya Balkan sınırlarını karşılıklı güvenceye aldı; Bulgaristan ve Arnavutluk katılmadı.\n- **Montrö Boğazlar Sözleşmesi (20 Temmuz 1936):** Uluslararası Boğazlar Komisyonu kaldırıldı, yetkileri Türkiye'ye geçti; Türkiye Boğazlara asker yerleştirme ve tahkim hakkı kazandı. Ticaret gemileri barışta serbestçe geçer; savaş gemilerinin geçişi sınırlandırıldı, Türkiye savaştaysa bu geçişe kendisi karar verir.\n- **Sadabad Paktı (8 Temmuz 1937):** Türkiye, İran, Irak ve Afganistan sınırlara saygı, iç işlerine karışmama ve saldırmazlık konusunda anlaştı.\n- **Hatay:** 1921 Ankara Antlaşması'yla özel bir yönetimle Fransız mandasındaki Suriye'ye bırakılmıştı. Fransa 1936'da Suriye'ye bağımsızlık vermeyi kabul edince Türkiye konuyu Milletler Cemiyetine taşıdı. 1937'de Hatay iç işlerinde bağımsız sayıldı, 1938'de Hatay Devleti kuruldu, 29 Haziran 1939'da Hatay Meclisi Türkiye'ye katılma kararı aldı. Süreci Atatürk başlattı ama sonucu göremedi."
+    },
+    {
+      "h": "Öncelikler açısından T tablosu",
+      "body": "Atatürk Dönemi dış politikasının ilkesi **\"Yurtta sulh, cihanda sulh.\"** sözüdür. Millî egemenlikten ve tam bağımsızlıktan taviz vermeyen bu barışçıl politika, bölgesel paktlarla evrensel barışa da katkı sundu.\n\n| Benzer yönler | Farklı yönler |\n| --- | --- |\n| Savaş yerine diplomasi ve antlaşma seçildi. | Mübadele, okullar, borçlar ve Musul Lozan'dan kalan sorunlardır; paktlar ve Montrö 1930'ların savaş tehlikesine yanıttır. |\n| Tam bağımsızlık ve millî egemenlik gözetildi. | Borçlar ekonomik, okullar kültürel bağımsızlığa; paktlar güvenliğe; Montrö ve Hatay egemenliğe yöneliktir. |\n| Uluslararası hukuka bağlı kalındı. | Musul'da taviz verildi; Montrö ve Hatay kazanımdır. |\n| Komşularla barış hedeflendi. | Mübadele Yunanistan ile ikili bir sorundu; Balkan Antantı ve Sadabad Paktı dörder devletli bölgesel paktlardır. |"
+    }
+  ],
+  "keyPoints": [
+    "II. TBMM 11 Ağustos 1923'te açıldı; Halk Fırkası 9 Eylül 1923'te kuruldu; Ankara 13 Ekim 1923'te başkent oldu.",
+    "Terakkiperver Cumhuriyet Fırkası (1924) ilk muhalefet partisidir; Şeyh Said İsyanı'ndan sonra Haziran 1925'te kapatıldı.",
+    "Takrir-i Sükûn Kanunu ve yeniden kurulan İstiklal Mahkemeleri (1925) rejimi korumaya yönelikti.",
+    "Serbest Cumhuriyet Fırkası (1930) Mustafa Kemal'in isteğiyle kuruldu, aynı yıl kendini feshetti; ardından Menemen Olayı yaşandı.",
+    "Lozan'dan kalan sorunlar: nüfus mübadelesi, yabancı okullar, dış borçlar ve Musul; hepsi barışçı yolla çözüldü.",
+    "Musul, 1926 Ankara Antlaşması ile Irak'a bırakıldı; Türkiye'ye 25 yıl petrol gelirinden %10 pay verilmesi kararlaştırıldı.",
+    "Sıra: Milletler Cemiyeti 1932 → Balkan Antantı 1934 → Montrö 1936 → Sadabad Paktı 1937 → Hatay'ın katılması 1939.",
+    "Montrö ile Boğazlar Komisyonu kaldırıldı; Türkiye Boğazları tahkim etme hakkı kazandı ve tam egemenlik sağlandı.",
+    "Antant: devletlerin ortak amaç için uzlaşması; pakt: güvenlik ve iş birliği antlaşması; millî egemenlik: egemenliğin millete ait olması.",
+    "Dış politikanın ilkesi: \"Yurtta sulh, cihanda sulh.\""
+  ],
+  "pitfalls": [
+    "Hatay 1939'da Türkiye'ye katıldı; Atatürk 10 Kasım 1938'de hayatını kaybettiği için bu sonucu göremedi. Süreç onun döneminde başladı.",
+    "1921 Ankara Antlaşması'nı (Fransa, güney sınırı) 1926 Ankara Antlaşması (Türkiye, İngiltere ve Irak, Musul) ile karıştırma.",
+    "Boğazlarda tam egemenlik Lozan'la değil, 1936 Montrö Boğazlar Sözleşmesi ile sağlandı.",
+    "Terakkiperver Cumhuriyet Fırkası hükümet kararıyla kapatıldı; Serbest Cumhuriyet Fırkası ise kendini feshetti.",
+    "Balkan Antantı'na Bulgaristan ve Arnavutluk katılmadı; Sadabad Paktı'nın üyeleri Türkiye, İran, Irak ve Afganistan'dır.",
+    "Çok partili hayata kalıcı geçiş Atatürk Dönemi'nde değil, 1946'da gerçekleşti."
+  ],
+  "examples": [
+    {
+      "q": "Bir öğrenci, \"İç siyasi gelişmeler yeni devletin kurumsallaşmasına nasıl katkı sağladı?\" sorusu için iki sütunlu bir infografik hazırlıyor. Şu gelişmeleri \"Kurum oluşturma\" ve \"Rejimi koruma\" sütunlarına yerleştir ve ortak amacı yaz: II. TBMM'nin açılması, Halk Fırkasının kurulması, Ankara'nın başkent olması, Takrir-i Sükûn Kanunu, İzmir suikast planının yargılanması.",
+      "a": "1. **Ölçütü belirle:** Yeni ve kalıcı bir yapı kuran gelişme \"kurum oluşturma\", cumhuriyete ve inkılaplara yönelik bir tehdide verilen yanıt \"rejimi koruma\" sütununa girer.\n\n2. **Kurum oluşturma:** II. TBMM'nin açılması (meclis), Halk Fırkasının kurulması (parti), Ankara'nın başkent olması (yönetim merkezi).\n\n3. **Rejimi koruma:** Takrir-i Sükûn Kanunu (Şeyh Said İsyanı'na karşı), İzmir suikast planının İstiklal Mahkemesinde yargılanması (lider ve rejim güvenliği).\n\n4. **Ortak amaç:** Millî egemenliğe dayanan yeni devleti kalıcı kılmak ve inkılapları güvenceye almak.\n\n> İpucu: Özgün ürün hazırlarken her gelişmenin yanına tarihini ve kurumsallaşmaya katkısını tek cümleyle yaz."
+    },
+    {
+      "q": "Montrö Boğazlar Sözleşmesi ile Sadabad Paktı'nı yeni devletin öncelikleri açısından T tablosunda karşılaştır.",
+      "a": "1. **Gelişmeleri tanı:** Montrö (1936), Boğazlar rejimini değiştiren çok taraflı bir sözleşmedir. Sadabad (1937), Türkiye, İran, Irak ve Afganistan arasında imzalanan bir saldırmazlık paktıdır.\n\n2. **Benzer yönler:**\n\n- İkisi de 1930'larda İtalya ve Almanya'nın yayılmacı politikalarıyla artan savaş tehlikesine karşı bir güvenlik arayışıdır.\n- İkisi de savaş yerine diplomasiyle, barışçı yolla gerçekleşti.\n- İkisi de \"Yurtta sulh, cihanda sulh.\" ilkesine uygundur.\n\n3. **Farklı yönler:**\n\n- Montrö doğrudan egemenlik kazanımıdır (Boğazlar Komisyonu kaldırıldı, Türkiye Boğazları tahkim edebildi); Sadabad var olan sınırların korunmasına yöneliktir.\n- Montrö Lozan'daki bir eksikliği giderdi; Sadabad yeni bir bölgesel iş birliği kurdu.\n- Montrö Boğazlarla, Sadabad ise Türkiye'nin doğusundaki bölge devletleriyle ilgilidir.\n\n4. **Sonuç:** İkisi de güvenliğe hizmet eder; Montrö buna egemenliği, Sadabad ise bölgesel barışı ekler."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "\"Millî Mücadele'yi yöneten Ankara, 13 Ekim 1923'te kabul edilen kanunla yeni devletin yönetim merkezi oldu. Böylece saltanat ve halifeliğin yüzyıllardır merkezi olan İstanbul'un yerine, Türkiye Büyük Millet Meclisinin bulunduğu şehir devletin kalbi hâline geldi.\"\n\nBu metne göre Ankara'nın başkent olmasının yeni Türk devletinin kurumsallaşmasına katkısı aşağıdakilerden hangisidir?",
+      "choices": [
+        "Çok partili siyasi hayata geçişi başlatmıştır.",
+        "Yeni devletin eski yönetim anlayışından ayrıldığını gösteren kalıcı bir yönetim merkezi oluşturmuştur.",
+        "Lozan'da çözülemeyen sınır sorunlarını sona erdirmiştir.",
+        "Osmanlı Devleti'nden kalan dış borçların ödenmesini kolaylaştırmıştır.",
+        "Halifeliğin kaldırılmasını doğrudan sağlamıştır."
+      ],
+      "answer": 1,
+      "why": "Metin, millî iradeyi temsil eden meclisin bulunduğu Ankara'nın İstanbul'un yerini aldığını vurgular; bu, yeni devletin kalıcı merkezini kurarak eski yönetimden kopuşunu simgeler. Çok partili hayat, sınır sorunları ve borçlar metinde geçmez; halifelik ise ayrı bir kanunla 1924'te kaldırılmıştır."
+    },
+    {
+      "q": "Bir öğrenci aşağıdaki dış siyasi gelişmeleri bir T tablosunda iki öncelik başlığı altında toplayacaktır: \"Bölgesel güvenlik için iş birliği\" ve \"Toprak ve Boğazlar üzerinde egemenlik kazanımı\".\n\nI. Balkan Antantı\nII. Montrö Boğazlar Sözleşmesi\nIII. Sadabad Paktı\nIV. Hatay'ın ana vatana katılma süreci\n\nAşağıdaki gruplamalardan hangisi doğrudur?",
+      "choices": [
+        "Güvenlik: I ve II; Egemenlik: III ve IV",
+        "Güvenlik: II ve IV; Egemenlik: I ve III",
+        "Güvenlik: I ve IV; Egemenlik: II ve III",
+        "Güvenlik: I ve III; Egemenlik: II ve IV",
+        "Güvenlik: III ve IV; Egemenlik: I ve II"
+      ],
+      "answer": 3,
+      "why": "Balkan Antantı ve Sadabad Paktı, sınırları karşılıklı güvenceye alan bölgesel paktlardır. Montrö ile Boğazlarda tam egemenlik sağlanmış, Hatay süreciyle Hatay ana vatana katılmıştır; bu ikisi egemenlik kazanımıdır. Diğer seçeneklerde paktlardan en az biri yanlış biçimde egemenlik sütununa yazılmıştır."
+    },
+    {
+      "q": "Aşağıdaki tabloda Boğazlar rejimi iki dönemde karşılaştırılmıştır.\n\n| Ölçüt | Lozan (1923) | Montrö (1936) |\n| --- | --- | --- |\n| Boğazların yönetimi | Başkanı Türk olan uluslararası komisyon | Komisyon kaldırıldı, yetkiler Türkiye'de |\n| Boğazların iki yakası | Silahsızlandırılmış bölge | Türkiye asker bulundurabilir ve tahkim edebilir |\n| Barışta ticaret gemileri | Serbestçe geçer | Serbestçe geçer |\n\nTabloya göre aşağıdakilerden hangisi söylenebilir?",
+      "choices": [
+        "Montrö ile Türkiye, Boğazlarda egemenlik ve güvenlik bakımından kazanım elde etmiştir.",
+        "Montrö ile ticaret gemilerinin Boğazlardan geçişi yasaklanmıştır.",
+        "Lozan'da Boğazlar tamamen Türkiye'nin denetimine bırakılmıştır.",
+        "Montrö ile Boğazların yönetimi uluslararası bir komisyona devredilmiştir.",
+        "Boğazlar sorunu Türkiye'nin bir savaşı kazanmasıyla çözülmüştür."
+      ],
+      "answer": 0,
+      "why": "Tabloda komisyonun kaldırıldığı ve Türkiye'nin Boğazlara asker yerleştirip tahkim edebildiği görülür; bu, egemenlik ve güvenlik kazanımıdır. Ticaret gemileri iki dönemde de serbestçe geçer, Lozan'da yönetim uluslararası komisyondadır. Montrö bir savaşla değil, diplomasiyle imzalanmıştır."
+    },
+    {
+      "q": "Bir öğrenci, Hatay'ın ana vatana katılma sürecini anlatan bir zaman şeridi hazırlıyor. Elindeki kartlar şunlardır:\n\nI. Hatay Devleti'nin kurulması\nII. Ankara Antlaşması ile Hatay'ın özel bir yönetimle sınır dışında kalması\nIII. Hatay Meclisinin Türkiye'ye katılma kararı alması\nIV. Milletler Cemiyetinin Hatay'ı iç işlerinde bağımsız sayması\n\nKartların doğru kronolojik sırası aşağıdakilerden hangisidir?",
+      "choices": [
+        "II, I, IV, III",
+        "IV, II, I, III",
+        "II, IV, III, I",
+        "I, II, IV, III",
+        "II, IV, I, III"
+      ],
+      "answer": 4,
+      "why": "Doğru sıra: Ankara Antlaşması (1921), Milletler Cemiyeti kararı (1937), Hatay Devleti'nin kurulması (1938), Hatay Meclisinin katılma kararı (29 Haziran 1939). Son adım Atatürk'ün ölümünden sonra gerçekleşmiştir."
+    },
+    {
+      "q": "\"1930'da Mustafa Kemal'in isteğiyle Ali Fethi (Okyar) Bey, Serbest Cumhuriyet Fırkasını kurdu. Parti kısa sürede büyük ilgi gördü; ancak mitinglerinde Cumhuriyet ve inkılap karşıtı gruplar da partinin çevresinde toplandı. Ali Fethi Bey, Mustafa Kemal ile karşı karşıya gelmek istemedi ve parti yaklaşık üç ay sonra kendini feshetti.\"\n\nBu deneyimden aşağıdaki sonuçlardan hangisine ulaşılabilir?",
+      "choices": [
+        "Mustafa Kemal, muhalefet partilerinin kurulmasına her zaman karşı çıkmıştır.",
+        "Parti, Şeyh Said İsyanı'nı desteklediği gerekçesiyle kapatılmıştır.",
+        "Çok partili hayatın sağlıklı işlemesi için inkılapların toplumda yeterince benimsenmesi gerekmektedir.",
+        "Türkiye bu deneyimle çok partili hayata kalıcı olarak geçmiştir.",
+        "Parti, Milletler Cemiyetinin baskısıyla kapatılmıştır."
+      ],
+      "answer": 2,
+      "why": "İnkılap karşıtlarının partide toplanması, inkılapların toplumda henüz yerleşmediğini ve bunun çok partili hayatı zorlaştırdığını gösterir. Partiyi Mustafa Kemal'in kendisi istediği için ilk seçenek yanlıştır; Şeyh Said İsyanı 1925'te Terakkiperver Cumhuriyet Fırkasıyla ilgilidir; kalıcı geçiş 1946'dadır; Milletler Cemiyetinin bir rolü yoktur."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Atatürk Dönemi'nde İç ve Dış Siyaset",
+      "subtitle": "Kurumsallaşma, barış ve tam bağımsızlık",
+      "say": "Merhaba! Bu derste Cumhuriyet'in ilk on beş yılına bakacağız. Önce meclis, parti ve başkent gibi kurumların yeni devleti nasıl kalıcı hâle getirdiğini göreceksin. Sonra Lozan'dan kalan sorunları ve 1930'lardaki barış arayışını, yeni devletin öncelikleriyle karşılaştıracağız."
+    },
+    {
+      "type": "timeline",
+      "title": "İç siyasette kurumsallaşma",
+      "items": [
+        {
+          "t": "Ağustos 1923",
+          "d": "İkinci Meclis açıldı"
+        },
+        {
+          "t": "Eylül 1923",
+          "d": "Halk Fırkası kuruldu"
+        },
+        {
+          "t": "Ekim 1923",
+          "d": "Ankara başkent oldu"
+        },
+        {
+          "t": "Kasım 1924",
+          "d": "Terakkiperver Cumhuriyet Fırkası kuruldu"
+        },
+        {
+          "t": "Mart 1925",
+          "d": "Takrir-i Sükûn, İstiklal Mahkemeleri"
+        },
+        {
+          "t": "Haziran 1926",
+          "d": "İzmir suikast planı ortaya çıktı"
+        }
+      ],
+      "say": "Zaman şeridine bak. 1923'te İkinci Meclis açıldı, Halk Fırkası kuruldu ve Ankara başkent oldu; böylece meclis, parti ve başkent kurumlaştı. 1924'te ilk muhalefet partisi kuruldu, 1925'te Şeyh Said İsyanı üzerine Takrir-i Sükûn Kanunu çıkarıldı ve İstiklal Mahkemeleri yeniden kuruldu. 1926'da İzmir'de ortaya çıkan suikast planı da rejimin korunması gerektiğini gösterdi."
+    },
+    {
+      "type": "bullets",
+      "title": "Çok partili hayat denemeleri",
+      "items": [
+        "1924: Terakkiperver Cumhuriyet Fırkası, ilk muhalefet",
+        "1925: isyan gerekçesiyle kapatıldı",
+        "1930: Serbest Cumhuriyet Fırkası, Mustafa Kemal'in isteğiyle",
+        "Amaç: denetim ve demokrasi kültürü",
+        "Parti kendini feshetti, ardından Menemen Olayı",
+        "1932: inkılapları yaymak için Halkevleri"
+      ],
+      "say": "Bu dönemde iki kez muhalefet partisi denendi; birincisi isyan ortamında kapatıldı. İkincisini Mustafa Kemal bizzat istedi, çünkü hükümeti denetleyecek bir muhalefet ve demokrasi kültürü gerekiyordu. İnkılap karşıtları bu partinin çevresinde toplanınca parti kendini feshetti. Menemen Olayı da inkılapların halka daha iyi anlatılması gerektiğini gösterdi ve Halkevleri açıldı."
+    },
+    {
+      "type": "bullets",
+      "title": "Lozan'dan kalan sorunlar",
+      "items": [
+        "Nüfus mübadelesi: 1930 Türk-Yunan antlaşmaları",
+        "Yabancı okullar: Türk kanunlarına bağlandı",
+        "Dış borçlar: 1928 Paris anlaşması, son taksit 1954",
+        "Musul: 1926 Ankara Antlaşması ile Irak'a bırakıldı"
+      ],
+      "say": "Lozan bağımsızlığı tescil etti ama bazı konuları sonraya bıraktı. Nüfus mübadelesindeki anlaşmazlıklar 1930'da çözüldü, yabancı okullar Türk kanunlarına bağlandı ve Osmanlı borçlarının ödenmesi için alacaklılarla anlaşıldı. Musul ise Milletler Cemiyetine kadar giden tartışmalardan sonra 1926'da Irak'a bırakıldı. Bu sorunların hiçbirinde savaşa başvurulmadı."
+    },
+    {
+      "type": "compare",
+      "title": "Boğazlar: Lozan ve Montrö",
+      "left": {
+        "label": "Lozan (1923)",
+        "items": [
+          "Uluslararası Boğazlar Komisyonu",
+          "İki yaka silahsızlandırıldı",
+          "Egemenlik sınırlı kaldı"
+        ]
+      },
+      "right": {
+        "label": "Montrö (1936)",
+        "items": [
+          "Komisyon kaldırıldı, yetki Türkiye'de",
+          "Asker bulundurma ve tahkim hakkı",
+          "Türkiye savaştaysa geçişe kendisi karar verir"
+        ]
+      },
+      "say": "Lozan'da Boğazlar, başkanı Türk olan uluslararası bir komisyona bırakılmış ve iki yakası silahsızlandırılmıştı. 1930'larda savaş tehlikesi artınca Türkiye, sözleşmeyi imzalayan devletlere değişiklik için başvurdu. 1936'da imzalanan Montrö Sözleşmesi ile komisyon kaldırıldı ve Türkiye Boğazlara asker yerleştirme hakkı kazandı. Böylece Boğazlarda tam egemenlik barışçı yolla sağlandı."
+    },
+    {
+      "type": "timeline",
+      "title": "1930'larda barış ve güvenlik",
+      "items": [
+        {
+          "t": "1932",
+          "d": "Milletler Cemiyetine üyelik"
+        },
+        {
+          "t": "1934",
+          "d": "Balkan Antantı"
+        },
+        {
+          "t": "1936",
+          "d": "Montrö Boğazlar Sözleşmesi"
+        },
+        {
+          "t": "1937",
+          "d": "Sadabad Paktı"
+        },
+        {
+          "t": "1938",
+          "d": "Hatay Devleti kuruldu"
+        },
+        {
+          "t": "1939",
+          "d": "Hatay Türkiye'ye katıldı"
+        }
+      ],
+      "say": "İtalya ve Almanya'nın yayılmacı politikaları savaş tehlikesini artırınca Türkiye bölgesel iş birliğine yöneldi. 1932'de Milletler Cemiyetine girdi, 1934'te Balkan devletleriyle Balkan Antantı'nı, 1937'de İran, Irak ve Afganistan ile Sadabad Paktı'nı imzaladı. Hatay meselesi de Milletler Cemiyeti aracılığıyla barışçı yolla yürütüldü ve 1939'da Hatay ana vatana katıldı. Bu son adımı Atatürk göremedi."
+    },
+    {
+      "type": "example",
+      "title": "T tablosunda karşılaştır",
+      "q": "Musul sorunu ile Montrö'yü yeni devletin öncelikleri açısından karşılaştır.",
+      "a": "Benzer: İkisi de Lozan'da istenen şekilde çözülemedi ve diplomasiyle sonuçlandı. Farklı: Musul'da taviz verildi; Montrö'de Boğazlarda tam egemenlik kazanıldı.",
+      "say": "Şimdi küçük bir T tablosu kuralım. Musul ve Montrö'nün benzer yönü şu: İkisi de Lozan'da Türkiye'nin istediği gibi çözülemeyen konulardı ve ikisinde de savaş yerine diplomasi seçildi. Farklı yönü ise sonuçta: Musul'da Irak lehine taviz verildi, Montrö'de ise Boğazlarda tam egemenlik kazanıldı."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "İç siyaset: meclis, parti, başkent, rejimin korunması",
+        "Çok partili denemeler: 1924 ve 1930; kalıcı geçiş 1946",
+        "Lozan'dan kalanlar: mübadele, okullar, borçlar, Musul",
+        "Barış: Milletler Cemiyeti, Balkan Antantı, Sadabad Paktı",
+        "Egemenlik: Montrö 1936, Hatay 1939",
+        "İlke: Yurtta sulh, cihanda sulh"
+      ],
+      "say": "Özetleyelim. İç siyasi gelişmeler yeni devleti kurumlaştırdı ve rejimi korudu; dış siyasette ise Lozan'dan kalan sorunlar barışçı yolla çözüldü, bölgesel paktlarla güvenlik sağlandı, Montrö ve Hatay ile egemenlik güçlendi. Hepsinin ortak ilkesi Atatürk'ün yurtta sulh, cihanda sulh sözüdür ve sorularda tarihleri önceliklerle birlikte düşünmelisin."
     }
   ]
 });

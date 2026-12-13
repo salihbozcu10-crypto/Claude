@@ -2,9 +2,13 @@
 TYT.unit({"subject":"din","id":"din-11-u1","order":110,"title":"Kader, İrade ve Sorumluluk","grade":11,"maarif":"Din Kültürü ve Ahlak Bilgisi 11. sınıf · 1. Ünite: Kader, İrade ve Sorumluluk"});
 TYT.unit({"subject":"din","id":"din-11-u2","order":111,"title":"Din, Felsefe, Bilim ve Sanat","grade":11,"maarif":"Din Kültürü ve Ahlak Bilgisi 11. sınıf · 2. Ünite: Din, Felsefe, Bilim ve Sanat"});
 TYT.unit({"subject":"din","id":"din-11-u3","order":112,"title":"İslam Medeniyeti ve Gönül Coğrafyamız","grade":11,"maarif":"Din Kültürü ve Ahlak Bilgisi 11. sınıf · 3. Ünite: İslam Medeniyeti ve Gönül Coğrafyamız"});
+TYT.unit({"subject":"din","id":"din-11-u4","order":113,"title":"İnançla İlgili Meseleler","grade":11,"maarif":"Din Kültürü ve Ahlak Bilgisi 11. sınıf · 4. Ünite: İnançla İlgili Meseleler"});
 TYT.unit({"subject":"din","id":"din-11-u5","order":114,"title":"Yahudilik ve Hristiyanlık","grade":11,"maarif":"Din Kültürü ve Ahlak Bilgisi 11. sınıf · 5. Ünite: Yahudilik ve Hristiyanlık"});
 TYT.unit({"subject":"din","id":"din-12-u1","order":115,"title":"Kur'an-ı Kerim","grade":12,"maarif":"Din Kültürü ve Ahlak Bilgisi 12. sınıf · 1. Ünite: Kur'an-ı Kerim"});
+TYT.unit({"subject":"din","id":"din-12-u2","order":116,"title":"Din ve Aile","grade":12,"maarif":"Din Kültürü ve Ahlak Bilgisi 12. sınıf · 2. Ünite: Din ve Aile"});
+TYT.unit({"subject":"din","id":"din-12-u3","order":117,"title":"Güncel Dinî Meseleler","grade":12,"maarif":"Din Kültürü ve Ahlak Bilgisi 12. sınıf · 3. Ünite: Güncel Dinî Meseleler"});
 TYT.unit({"subject":"din","id":"din-12-u4","order":118,"title":"İslam Düşüncesinde Tasavvufi Yorumlar","grade":12,"maarif":"Din Kültürü ve Ahlak Bilgisi 12. sınıf · 4. Ünite: İslam Düşüncesinde Tasavvufi Yorumlar"});
+TYT.unit({"subject":"din","id":"din-12-u5","order":119,"title":"Hint ve Çin Dinleri","grade":12,"maarif":"Din Kültürü ve Ahlak Bilgisi 12. sınıf · 5. Ünite: Hint ve Çin Dinleri"});
 
 TYT.topic({
   "unit": "din-11-u1",
@@ -745,6 +749,257 @@ TYT.topic({
 });
 
 TYT.topic({
+  "unit": "din-11-u4",
+  "id": "din-inancla-ilgili-meseleler",
+  "title": "İnançla İlgili Meseleler",
+  "minutes": 40,
+  "level": 2,
+  "freq": 1,
+  "summary": "Teizm, deizm, ateizm gibi inançla ilgili felsefi yaklaşımları, kötülük problemini, din istismarı ve yeni dinî hareketleri, Hadid suresinin ilk beş ayetindeki mesajları öğreneceksin.",
+  "goals": [
+    "İnançla ilgili felsefi yaklaşımları temel iddialarına göre ayırt eder ve İslam'ın temel kaynakları açısından değerlendirir.",
+    "Kötülük problemini sorgular; kötülüğün ortaya çıkışında insan iradesi ve sorumluluğu hakkında akıl yürütür.",
+    "Din istismarı ve yeni dinî hareketlerin ortaya çıkış sebeplerini ve sonuçlarını sorgular.",
+    "Hadid suresi 1-5. ayetlerdeki kavram, değer ve hükümleri tespit eder."
+  ],
+  "outcomes": [
+    {
+      "code": "DKAB.11.4.1",
+      "text": "İnançla ilgili felsefi yaklaşımları sorgulayabilme"
+    },
+    {
+      "code": "DKAB.11.4.2",
+      "text": "Kötülük problemi hakkında eleştirel düşünebilme"
+    },
+    {
+      "code": "DKAB.11.4.3",
+      "text": "Din istismarının ve yeni dinî hareketlerin ortaya çıkış sebeplerini-sonuçlarını sorgulayabilme"
+    },
+    {
+      "code": "DKAB.11.4.4",
+      "text": "Hadid suresi 1-5. ayetlerin mesajlarını tahlil edebilme"
+    }
+  ],
+  "basis": "11. sınıf 4. Ünite 'Köprü Kurma': felsefe dersinde öğrenilen tanrının varlığına ilişkin görüşlerden hareket edilir; Felsefe 10/11 ile disiplinler arası bağlantı.",
+  "sections": [
+    {
+      "h": "İnançla İlgili Felsefi Yaklaşımlar",
+      "body": "Felsefe dersinden hatırladığın bu yaklaşımların temel iddiaları şöyledir:\n\n| Yaklaşım | Temel iddiası |\n| --- | --- |\n| Teizm | Âlemi yaratan, yöneten, peygamber ve vahiy gönderen bir Tanrı vardır. |\n| Deizm | Tanrı âlemi yaratmış ama işleyişine karışmaz; vahyi ve peygamberliği reddeder. |\n| Ateizm | Tanrı'nın varlığını inkâr eder. |\n| Agnostisizm (bilinemezcilik) | Tanrı'nın varlığı da yokluğu da bilinemez; ne kabul ne inkâr eder. |\n| Materyalizm (maddecilik) | Yalnızca madde vardır; ruh ve Tanrı gibi maddi olmayan varlıkları reddeder. |\n| Pozitivizm (olguculuk) | Geçerli bilgi yalnızca deney ve gözleme dayanır; metafiziği bilgi alanı dışında tutar. |\n| Sekülarizm | Dünyevileşme; dinin bireysel ve toplumsal hayattaki etkisinin azalması. |\n| Nihilizm (hiççilik) | Hayatın ve değerlerin bir anlamı yoktur. |\n| Transhümanizm | Teknolojiyle insanın biyolojik sınırları, hatta ölüm aşılabilir. |"
+    },
+    {
+      "h": "Yaklaşımlara İslam'ın Bakışı",
+      "body": "Kur'an ve sünnete göre:\n\n- Allah âlemi yaratmakla kalmaz, her an yönetir; insanlara peygamber ve vahiy göndermiştir.\n- Bilgi yalnızca deney ve gözlemle sınırlı değildir; akıl ve vahiy de bilgi kaynağıdır.\n- İnsan yalnızca maddeden ibaret değildir; ruh ve bedenden oluşur.\n- Hayat anlamsız değildir: Allah ölümü ve hayatı, hangimizin daha güzel iş yapacağını sınamak için yaratmıştır (Mülk, 2).\n- Ölüm yok oluş değil, ahiret hayatına geçiştir: \"Her canlı ölümü tadacaktır.\" (Âl-i İmrân, 185) İslam tedaviyi teşvik eder; ancak ölümü ortadan kaldırma iddiası ahiret inancıyla bağdaşmaz.\n\nAhiret inancı, insana hesap verme bilinci kazandırarak hayatı anlamlı ve sorumlu kılar."
+    },
+    {
+      "h": "Kötülük Problemi",
+      "body": "Kelamda iyilik **hayır** ve **hüsün**, kötülük **şer** ve **kubuh** kavramlarıyla ifade edilir. **Kötülük problemi**, \"Her şeye gücü yeten, her şeyi bilen ve mutlak iyi bir Tanrı varsa kötülük neden var?\" sorusudur. Bazı düşünürler bunu Tanrı inancına karşı delil olarak kullanır.\n\nKötülükler genellikle **doğal** (deprem, sel, hastalık) ve **ahlaki** (haksızlık, hırsızlık, şiddet) olarak ikiye ayrılır. İslam düşüncesinde şu cevaplar öne çıkar:\n\n- Dünya bir imtihan yeridir; sıkıntılar da bu imtihanın parçasıdır.\n- Kelamcıların çoğuna göre hayrı da şerri de Allah yaratır ama O kötülükten razı olmaz. Kötülüğü seçen insan, iradesini kötüye kullandığı için sorumludur (kader ve irade konusunu hatırla).\n- Hoşlanmadığın bir şey senin için hayırlı olabilir (Bakara, 216).\n- Adalet, ahirette tam olarak gerçekleşir.\n\n> Bağlam: Deprem doğal bir olaydır; ancak yıkımın büyüklüğünde dayanıksız binalar gibi insan ihmalleri de belirleyicidir."
+    },
+    {
+      "h": "Yeni Dinî Hareketler ve Din İstismarı",
+      "body": "**Din istismarı**, dinin ve dinî duyguların kişisel, siyasi ya da ekonomik çıkarlar için kötüye kullanılmasıdır. **Yeni dinî hareketler** ise son yüzyıllarda ortaya çıkan, köklü geleneklerden farklı inanç ve yorumlar öne süren gruplardır. FETÖ ve DAEŞ gibi terörist, illegal ve çıkarcı yapılar dini istismar eden oluşumlardır.\n\n- **Ortaya çıkma ve yaygınlaşma sebepleri:** dinî bilgi eksikliği, ekonomik ve sosyal sorunlar, aidiyet ve anlam arayışı, kolay kurtuluş vaatleri, sosyal medyada hızlı propaganda.\n- **Ortak yönleri:** lideri kutsallaştırıp sorgusuz itaat istemek, ayetleri bağlamından koparmak, kendini tek kurtuluş yolu sayıp farklı düşüneni ötekileştirmek, maddi çıkar gözetmek, bazılarında şiddeti meşru göstermek.\n- **Zararları:** Ülkemizde FETÖ'nün 15 Temmuz 2016 darbe girişimi ve DAEŞ'in terör saldırıları can kayıplarına yol açmış, toplumsal güveni zedelemiştir. Bu yapılar İslam'ın yanlış tanınmasına neden olur; **İslamofobiyi**, yani İslam'a ve Müslümanlara yönelik temelsiz korku, ön yargı ve düşmanlığı besler. İslamofobi de ayrımcılığa ve nefret saldırılarına dönüşebilir.\n- **Bireysel ve toplumsal sorumluluklar:** Dinî bilgiyi Kur'an, sünnet ve uzman âlimler gibi güvenilir kaynaklardan öğrenmek; uzman olmayan kişilerin dinî bilgilerine şüpheyle yaklaşmak; doğrulanmamış içerik paylaşmamak; doğru bilgiyi yaymak."
+    },
+    {
+      "h": "Kur'an'dan Mesajlar: Hadid Suresi 1-5",
+      "body": "- **1. ayet:** Göklerde ve yerde bulunanlar Allah'ı tespih etmiştir; O, mutlak güç, hüküm ve hikmet sahibidir.\n- **2. ayet:** Göklerin ve yerin hükümranlığı O'nundur; diriltir, öldürür ve her şeye gücü yeter.\n- **3. ayet:** O, Evvel, Âhir, Zâhir ve Bâtın'dır; her şeyi hakkıyla bilir.\n- **4. ayet:** Gökleri ve yeri altı günde yaratmıştır; nerede olursanız olun sizinle beraberdir.\n- **5. ayet:** Göklerin ve yerin hükümranlığı O'nundur; bütün işler O'na döndürülür.\n\nÜçüncü ayetteki isimlerden **Evvel** varlığının başlangıcı olmayan, **Âhir** varlığının sonu olmayan, **Zâhir** varlığı yarattıklarıyla apaçık bilinen, **Bâtın** zatının mahiyeti akılla kavranamayan demektir.\n\n**Kavramlar:** tespih (Allah'ı her türlü eksiklikten uzak tutup yüceltmek), mülk, ilim. **Değer:** Her an Allah'ın gözetiminde olduğunu bilerek sorumlu davranmak. **Hüküm:** Her şeyin sahibi ve yöneticisi Allah'tır; bütün işler O'na döner."
+    }
+  ],
+  "keyPoints": [
+    "Teizm: Âlemi yaratan, yöneten ve vahiy gönderen Tanrı'yı kabul eder. Deizm: Yaratıcıyı kabul eder ama vahyi, peygamberliği ve Tanrı'nın âleme müdahalesini reddeder.",
+    "Ateizm Tanrı'yı inkâr eder; agnostisizm Tanrı'nın varlığının da yokluğunun da bilinemeyeceğini söyler.",
+    "Materyalizm: Yalnızca madde vardır. Pozitivizm: Geçerli bilgi yalnızca deney ve gözlem bilgisidir.",
+    "Sekülarizm dünyevileşmedir; nihilizm hayatı ve değerleri anlamsız sayar; transhümanizm teknolojiyle ölümü bile aşmayı hedefler.",
+    "İslam'a göre hayat bir imtihandır, insan ruh ve bedenden oluşur, ölüm ahiret hayatına geçiştir.",
+    "Kötülük problemi: Her şeye gücü yeten ve mutlak iyi bir Tanrı varsa kötülüğün neden var olduğu sorusudur.",
+    "Kelamda iyilik hayır ve hüsün, kötülük şer ve kubuh kavramlarıyla ifade edilir; ahlaki kötülükte sorumluluk, iradesini kötüye kullanan insanındır.",
+    "Din istismarı: Dinin ve dinî duyguların kişisel, siyasi ya da ekonomik çıkarlar için kötüye kullanılmasıdır.",
+    "İslamofobi: İslam'a ve Müslümanlara yönelik temelsiz korku, ön yargı ve düşmanlıktır.",
+    "Hadid 3: Evvel (başlangıcı yok), Âhir (sonu yok), Zâhir (varlığı apaçık), Bâtın (mahiyeti akılla kavranamaz)."
+  ],
+  "pitfalls": [
+    "Deizmi ateizmle karıştırmak: Deist yaratıcıyı kabul eder; reddettiği vahiy, peygamberlik ve Tanrı'nın âleme müdahalesidir.",
+    "Agnostisizmi inkâr sanmak: Agnostik Tanrı'yı reddetmez, varlığının da yokluğunun da bilinemeyeceğini söyler.",
+    "Pozitivizm ile materyalizmi aynı saymak: Pozitivizm bilginin kaynağıyla (deney ve gözlem), materyalizm varlığın ne olduğuyla (yalnızca madde) ilgilidir.",
+    "Hayır ve şerrin Allah tarafından yaratılmasını \"insan sorumlu değildir\" diye yorumlamak: İnsan, iradesiyle seçtiği kötülükten sorumludur.",
+    "Din istismarcılarının eylemlerini İslam'ın kendisine mal etmek: İstismar, dinin çarpıtılıp çıkara alet edilmesidir; bu yapılar İslam'ı temsil etmez.",
+    "Hadid 3'teki isimleri karıştırmak: Zâhir \"açık\", Bâtın \"gizli\"; Evvel \"başlangıcı olmayan\", Âhir \"sonu olmayan\" anlamına gelir."
+  ],
+  "examples": [
+    {
+      "q": "Aşağıdaki üç ifadeyi ait oldukları felsefi yaklaşımlarla eşleştir.\n\n1. \"Düşünce bile beynin maddi işleyişinden ibarettir; madde dışında hiçbir şey yoktur.\"\n2. \"Tanrı'nın var olup olmadığını insan aklı asla kesin olarak bilemez.\"\n3. \"Yalnızca gözlem ve deneyle doğrulanabilen önermeler bilgi değeri taşır.\"",
+      "a": "1. Anahtar ifadeyi bul: \"Madde dışında hiçbir şey yoktur\" sözü varlığın yalnızca maddeden oluştuğunu söylüyor. Bu **materyalizmdir**.\n2. \"Asla kesin olarak bilemez\" ifadesi inkâr değil, bilinemezlik bildiriyor. Bu **agnostisizmdir**; ateizmle karıştırma.\n3. Bilginin tek ölçütü gözlem ve deney olarak sunuluyor. Bu **pozitivizmdir**.\n\n> İpucu: Önce ifadenin neyle ilgili olduğuna bak: varlık (materyalizm), bilginin kaynağı (pozitivizm) ya da Tanrı'nın bilinebilirliği (agnostisizm)."
+    },
+    {
+      "q": "Aşağıdaki olayları doğal ve ahlaki kötülük olarak sınıflandır, ardından insanın sorumluluğunu değerlendir.\n\n- Yıldırım düşmesiyle başlayan orman yangını\n- Bir kişinin piknik ateşini söndürmeden bırakmasıyla başlayan orman yangını\n- Okulda bir öğrencinin arkadaşına zorbalık yapması",
+      "a": "1. Yıldırım, insan iradesi dışında gerçekleşen bir doğa olayıdır: **doğal kötülük**.\n2. Ateşi söndürmemek insanın ihmalidir; yangın aynı olsa da kaynağı insan davranışıdır: **ahlaki kötülük**.\n3. Zorbalık bilinçli bir tercihtir: **ahlaki kötülük**.\n4. Değerlendirme: İkinci ve üçüncü olayda kötülük, iradenin kötüye kullanılmasından doğar; sorumluluk bu davranışları yapanlara aittir. Birinci olayda bile yangını erken fark etme ve hızlı müdahale gibi önlemler insanın sorumluluğundadır."
+    },
+    {
+      "q": "\"Nerede olursanız olun, O sizinle beraberdir. Allah, yaptıklarınızı hakkıyla görendir.\" (Hadid, 4)\n\nBu ifadedeki kavram, hüküm ve değeri tespit et; bir öğrencinin günlük hayatına yansımasına örnek ver.",
+      "a": "1. **Kavram:** Allah'ın ilmi ve her an insanla beraber oluşu (gözetimi).\n2. **Hüküm:** Allah, insanın yaptığı her şeyi görür ve bilir; hiçbir davranış O'ndan gizli kalmaz.\n3. **Değer:** Sorumluluk bilinci; kimse görmese de doğru davranmak.\n4. **Günlük hayat:** Gözetmen sınıftan çıktığında kopya çekmeyen öğrenci, bu ayetin kazandırdığı sorumluluk bilincini yansıtır."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir düşünür şöyle diyor: \"Evren, ustaca yapılmış bir saate benzer. Onu kuran bir yaratıcı vardır; ancak saatçi saati kurduktan sonra işleyişine karışmaz. Bu yüzden insanlığın peygambere ve vahye ihtiyacı yoktur, akıl yeterlidir.\"\n\nBu görüş aşağıdaki yaklaşımlardan hangisine aittir?",
+      "choices": [
+        "Teizm",
+        "Agnostisizm",
+        "Deizm",
+        "Materyalizm",
+        "Nihilizm"
+      ],
+      "answer": 2,
+      "why": "Yaratıcıyı kabul edip onun âleme müdahalesini, peygamberliği ve vahyi reddetmek deizmin temel iddiasıdır. Teizm vahyi ve peygamberliği kabul eder; agnostisizm Tanrı'nın bilinemeyeceğini söyler; materyalizm maddi olmayan varlıkları, nihilizm ise hayatın anlamını reddeder."
+    },
+    {
+      "q": "Sosyal medyada şu reklam paylaşılıyor:\n\n\"Liderimizin duasını alan her üye cennete garantili girer! Sorgulamak şeytandandır, sadece itaat et. Bağışını hemen yap, kurtuluşunu garantile. Hak yol yalnızca bizim yolumuzdur.\"\n\nBu metinde din istismarının aşağıdaki işaretlerinden hangisi yer almaz?",
+      "choices": [
+        "Şiddeti dinî bir görev gibi gösterme",
+        "Lideri kutsallaştırma",
+        "Sorgulamayı yasaklayıp sorgusuz itaat isteme",
+        "Dinî duyguları maddi çıkara alet etme",
+        "Kendini tek kurtuluş yolu olarak sunma"
+      ],
+      "answer": 0,
+      "why": "Metinde liderin duasıyla cennet vaadi (liderin kutsallaştırılması), \"Sorgulamak şeytandandır\" sözü (sorgusuz itaat), bağış karşılığı kurtuluş (maddi çıkar) ve \"Hak yol yalnızca bizim yolumuzdur\" iddiası (tek kurtuluş yolu) yer alır. Şiddete yönelik bir çağrı ise metinde yoktur."
+    },
+    {
+      "q": "Hadid suresinin 3. ayetinde Allah'ın Evvel, Âhir, Zâhir ve Bâtın olduğu ve her şeyi hakkıyla bildiği bildirilir.\n\nBu isimlerden biriyle anlamı aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+      "choices": [
+        "Evvel – Varlığı yarattıklarıyla apaçık bilinen",
+        "Zâhir – Zatının mahiyeti akılla kavranamayan",
+        "Bâtın – Varlığının başlangıcı olmayan",
+        "Evvel – Her şey yok olduktan sonra da var olan",
+        "Âhir – Varlığının sonu olmayan"
+      ],
+      "answer": 4,
+      "why": "Âhir, varlığının sonu olmayan, her şey yok olduktan sonra da var olan demektir. Evvel başlangıcı olmayan, Zâhir varlığı yarattıklarıyla apaçık bilinen, Bâtın ise zatının mahiyeti akılla kavranamayan anlamına gelir; diğer eşleştirmeler bu anlamları birbirine karıştırmıştır."
+    },
+    {
+      "q": "Bir bölgede meydana gelen depremde yönetmeliğe uygun yapılmış binalar ayakta kalmış; kaçak kat eklenmiş ve denetimden geçmemiş binalar ise yıkılarak can kayıplarına yol açmıştır.\n\nBu durum, kötülük problemi tartışmasında aşağıdaki görüşlerden hangisini en güçlü biçimde destekler?",
+      "choices": [
+        "Doğal afetlerin hiçbir zararı önlenemez; insanın alabileceği bir önlem yoktur.",
+        "Doğal olayların yol açtığı zararların büyüklüğünde insanın iradesi ve sorumluluğu belirleyicidir.",
+        "Dünyadaki bütün kötülükler doğrudan insan eliyle yapılır; doğal olay diye bir şey yoktur.",
+        "Kötülüğün varlığı, yaratıcının varlığını kesin olarak çürütür.",
+        "İyilik ve kötülük tamamen kişisel zevke göre belirlenir."
+      ],
+      "answer": 1,
+      "why": "Aynı depremde kurallara uygun binalar ayakta kalırken ihmal edilen binalar yıkılmıştır; demek ki zararın büyüklüğünü insanın tercihleri belirlemiştir. Deprem doğal bir olay olduğu için \"bütün kötülükler insan eliyle yapılır\" görüşü aşırı genellemedir. Önlemlerin işe yaradığı görüldüğünden \"önlem alınamaz\" görüşü metne ters düşer; diğer görüşler ise metinden çıkarılamaz."
+    },
+    {
+      "q": "\"İnsan, genetik müdahaleler ve yapay zekâ ile biyolojik sınırlarını aşmalıdır. Yaşlanma ve ölüm, bilimin çözeceği teknik sorunlardan ibarettir.\"\n\nBu görüşü savunan yaklaşım ve bu yaklaşımın İslam'ın temel kaynakları açısından değerlendirilmesi aşağıdakilerin hangisinde doğru verilmiştir?",
+      "choices": [
+        "Pozitivizm – İslam bilimsel çalışmayı yasakladığı için bu görüşü reddeder.",
+        "Deizm – İslam'a göre Allah âleme müdahale etmez, bu yüzden görüş İslam'la uyumludur.",
+        "Nihilizm – İslam'a göre ölüm, varlığın tamamen sona ermesidir.",
+        "Transhümanizm – İslam tedaviyi teşvik eder; ancak ölümü ortadan kaldırma iddiası, ölümü ahiret hayatına geçiş olarak gören inançla bağdaşmaz.",
+        "Sekülarizm – İslam'a göre insan yalnızca biyolojik bir varlıktır."
+      ],
+      "answer": 3,
+      "why": "Biyolojik sınırları ve ölümü teknolojiyle aşma iddiası transhümanizme aittir. İslam tedaviyi ve faydalı bilimi teşvik eder; ancak ölümü ahiret hayatına geçiş olarak görür. Diğer seçeneklerde hem yaklaşımın adı yanlıştır hem de İslam'ın görüşü (bilimi yasaklama, Allah'ın âleme karışmaması, ölümün yok oluş olması, insanın yalnızca biyolojik varlık olması) çarpıtılmıştır."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "İnançla İlgili Meseleler",
+      "subtitle": "Felsefi yaklaşımlar, kötülük problemi, din istismarı ve Hadid 1-5",
+      "say": "Merhaba! Bu derste insanların Tanrı, bilgi ve hayatın anlamı hakkında geliştirdiği felsefi yaklaşımları tanıyacaksın. Ardından kötülük problemini düşünecek, din istismarının işaretlerini fark etmeyi öğrenecek ve Hadid suresinin ilk beş ayetindeki mesajları inceleyeceksin. Hazırsan başlayalım."
+    },
+    {
+      "type": "bullets",
+      "title": "Tanrı sorusuna dört cevap",
+      "items": [
+        "Teizm: Yaratır, yönetir, vahiy gönderir",
+        "Deizm: Yaratır ama âleme karışmaz",
+        "Ateizm: Tanrı'yı inkâr eder",
+        "Agnostisizm: Var mı yok mu, bilinemez"
+      ],
+      "say": "Önce Tanrı'ya bakışla ilgili dört yaklaşımı tanıyalım. Teizm, âlemi yaratan, yöneten ve peygamber gönderen bir Tanrı'yı kabul eder; deizm ise yaratıcıyı kabul edip vahyi ve peygamberliği reddeder. Ateizm Tanrı'yı inkâr eder, agnostisizm ise inkâr etmez, yalnızca bunun bilinemeyeceğini söyler."
+    },
+    {
+      "type": "bullets",
+      "title": "Madde, bilgi ve anlam",
+      "items": [
+        "Materyalizm: Yalnızca madde vardır",
+        "Pozitivizm: Tek bilgi deney ve gözlem",
+        "Sekülarizm: Dünyevileşme",
+        "Nihilizm: Hayat ve değerler anlamsız",
+        "Transhümanizm: Teknolojiyle ölümü aşmak"
+      ],
+      "say": "Materyalizm var olan her şeyi maddeye indirger, pozitivizm ise yalnızca deney ve gözleme dayanan bilgiyi geçerli sayar. Sekülarizm, dinin hayattaki etkisinin azalması, yani dünyevileşmedir. Nihilizm hayatı ve değerleri anlamsız görür; transhümanizm ise teknolojiyle insanın sınırlarını, hatta ölümü aşmayı hedefler."
+    },
+    {
+      "type": "compare",
+      "title": "İslam'ın temel kaynakları ne der?",
+      "left": {
+        "label": "İddia",
+        "items": [
+          "Tanrı âleme karışmaz",
+          "Yalnızca madde vardır",
+          "Hayat anlamsızdır",
+          "Ölüm yenilebilir"
+        ]
+      },
+      "right": {
+        "label": "Kur'an ve sünnet",
+        "items": [
+          "Allah her an yaratır ve yönetir",
+          "İnsan ruh ve bedenden oluşur",
+          "Hayat bir imtihandır",
+          "Ölüm ahirete geçiştir"
+        ]
+      },
+      "say": "Bu iddialara İslam'ın temel kaynakları açısından bakalım. Kur'an'a göre Allah âlemi yaratıp bırakmamıştır, her an yönetir; insan da yalnızca maddeden ibaret değildir. Hayat güzel işler için bir sınavdır ve ölüm bir son değil, ahiret hayatına geçiştir. Ahiret inancı insana hesap verme bilinci kazandırır."
+    },
+    {
+      "type": "bullets",
+      "title": "Kötülük problemi",
+      "items": [
+        "Mutlak iyi Tanrı varken kötülük neden var?",
+        "Doğal kötülük: deprem, sel, hastalık",
+        "Ahlaki kötülük: haksızlık, şiddet",
+        "Dünya bir imtihan yeridir",
+        "İradeyi kötüye kullanan insan sorumludur"
+      ],
+      "say": "Kötülük problemi, her şeye gücü yeten ve mutlak iyi bir Tanrı varsa kötülüğün neden var olduğunu sorar. İslam düşüncesinde dünya bir imtihan yeridir ve ahlaki kötülüklerin kaynağı, iradesini kötüye kullanan insandır. Depremde bile yıkımın büyüklüğünü insanın aldığı ya da almadığı önlemler etkiler; bu yüzden sorumluluk bizimdir."
+    },
+    {
+      "type": "example",
+      "title": "Din istismarını fark et",
+      "q": "\"Liderimize itaat et, sorgulama, bağışını yap, cennet garanti!\" Bu mesajda hangi istismar işaretleri var?",
+      "a": "Lider kutsallaştırılıyor, sorgulama yasaklanıyor, dinî duygu maddi çıkara alet ediliyor ve kolay kurtuluş vaat ediliyor.",
+      "say": "Din istismarı, dinin ve dinî duyguların kişisel ya da maddi çıkarlar için kötüye kullanılmasıdır. Ekrandaki mesajda lider kutsallaştırılıyor, sorgulamak yasaklanıyor ve kurtuluş bağışa bağlanıyor. Böyle bir içerikle karşılaşınca bilgiyi Kur'an, sünnet ve alanında uzman âlimler gibi güvenilir kaynaklardan doğrula, uzman olmayan kişilerin sözlerine şüpheyle yaklaş."
+    },
+    {
+      "type": "bullets",
+      "title": "Hadid suresi 1-5",
+      "items": [
+        "Her şey Allah'ı tespih eder",
+        "Göklerin ve yerin hükümranlığı O'nundur",
+        "Evvel, Âhir, Zâhir, Bâtın",
+        "Nerede olursanız olun O sizinle beraberdir",
+        "Bütün işler O'na döner"
+      ],
+      "say": "Hadid suresinin ilk beş ayeti, göklerde ve yerde bulunan her şeyin Allah'ı tespih ettiğini ve hükümranlığın yalnızca O'na ait olduğunu bildirir. Evvel başlangıcı olmayan, Âhir sonu olmayan, Zâhir varlığı apaçık olan, Bâtın ise mahiyeti akılla kavranamayan demektir. Allah'ın her an bizimle olduğunu bilmek, insana sorumluluk bilinci kazandırır."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Deist yaratıcıyı kabul eder, vahyi reddeder",
+        "Agnostik inkâr etmez, bilinemez der",
+        "Ahlaki kötülükte sorumluluk insanındır",
+        "Din istismarı İslamofobiyi besler",
+        "Dinî bilgiyi güvenilir kaynaktan doğrula",
+        "Evvel, Âhir, Zâhir, Bâtın anlamlarını bil"
+      ],
+      "say": "Toparlayalım. Felsefi yaklaşımları temel iddialarıyla ayırt et, özellikle deizm, ateizm ve agnostisizmi birbirine karıştırma. Kötülük probleminde insan iradesini ve sorumluluğunu unutma; dinî bilgiyi ise her zaman güvenilir kaynaklardan doğrula ve Hadid suresindeki dört ismin anlamını hatırla."
+    }
+  ]
+});
+
+TYT.topic({
   "unit": "din-11-u5",
   "id": "din-yasayan-dinler",
   "title": "Yaşayan Dinler: Hinduizm, Budizm, Yahudilik ve Hristiyanlık",
@@ -1225,6 +1480,521 @@ TYT.topic({
 });
 
 TYT.topic({
+  "unit": "din-12-u2",
+  "id": "din-aile",
+  "title": "Din ve Aile",
+  "minutes": 35,
+  "level": 1,
+  "freq": 1,
+  "summary": "İslam'ın aile kurumuna ve neslin korunmasına verdiği önemi, aile içi iletişimin unsurlarını, aile hayatının ahlaki değerlerini ve Ahkaf suresi 15. ayetin mesajlarını öğreneceksin.",
+  "goals": [
+    "İslam'ın aile kurumuna, akrabalık ilişkilerine ve neslin korunmasına verdiği önemi ayet ve hadislerle yorumlar.",
+    "Aile içi iletişim sürecinin unsurlarını açıklar ve bu unsurlar arasındaki ilişkileri çözümler.",
+    "Aile hayatında önemli olan ahlaki değerleri sınıflandırır ve açıklar.",
+    "Ahkaf suresi 15. ayetin mealinde geçen konu ve kavramları belirler, ayetin mesajlarıyla ilgili çıkarım yapar."
+  ],
+  "outcomes": [
+    {
+      "code": "DKAB.12.2.1",
+      "text": "İslam'ın aile kurumuna verdiği önemi yorumlayabilme"
+    },
+    {
+      "code": "DKAB.12.2.2",
+      "text": "Aile içi iletişim ve etkileşim sürecini çözümleyebilme"
+    },
+    {
+      "code": "DKAB.12.2.3",
+      "text": "Aile hayatında dikkat edilmesi gereken ahlaki değerleri özetleyebilme"
+    },
+    {
+      "code": "DKAB.12.2.4",
+      "text": "Ahkaf suresinin 15. ayetindeki mesajları anlamak için Kur'an-ı Kerim meallerine başvurabilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Aile: Toplumun Temeli",
+      "body": "Aile, toplumun en küçük ama en temel birimidir. Değerler, inanç ve kültür önce ailede aktarılır; sağlam aile, sağlam toplum demektir.\n\nDinlerin çoğu aileyi kutsal sayar. Yahudilikte evlenip çocuk sahibi olmak dinî bir görevdir; Hristiyanlığın Katolik ve Ortodoks mezheplerinde evlilik kutsal bir ayin (sakrament) sayılır.\n\nİslam'da aile, **neslin korunması** ile doğrudan ilgilidir. Âlimler dinin temel amaçlarını beş değerin korunması olarak özetler: din, can, akıl, nesil ve mal. Nesil, meşru evlilikle kurulan ve sorumlulukla yaşatılan ailede güvence altına alınır."
+    },
+    {
+      "h": "İslam'da Aile Bağları",
+      "body": "Kur'an, aileyi huzur, sevgi ve merhamet üzerine kurar:\n\n> “Kendileri ile huzura kavuşasınız diye sizin için türünüzden eşler yaratması ve aranızda bir sevgi ve merhamet var etmesi de O'nun varlığının delillerindendir.” (Rum, 21)\n\nHz. Muhammed (s.a.s.), “Ey gençler topluluğu! Sizden evlenmeye gücü yeten evlensin.” diyerek evliliği teşvik etmiştir (Buhârî, Nikâh, 2). Evlilik eşlere karşılıklı sorumluluk yükler: iyi geçinmek, sadık kalmak, evin geçimini ve huzurunu birlikte gözetmek. Kur'an, eşleri birbirini koruyup tamamlayan birer **elbise** olarak niteler (Bakara, 187).\n\nİslam boşanmayı meşru saymış ama son çare olarak görmüştür. “Ya iyilikle tutmak ya da güzellikle bırakmak” (Bakara, 229) ilkesi, ayrılığın bile adaletle olmasını ister. Kadının mehir hakkı ile bekleme süresi (iddet) boyunca nafaka hakkı korunur; çocukların bakımı ihmal edilemez. Boşanma, eşleri ve çocukları ruhsal olarak etkilediği gibi toplumsal düzeni de sarsabilir.\n\nAkrabaları ziyaret etmek, hâllerini sormak ve onlara yardım etmek demek olan **sılayırahim**, Kur'an'ın akrabalık haklarını gözetme emrine (Nisa, 1) dayanır."
+    },
+    {
+      "h": "Aile İçi İletişim",
+      "body": "Aile içi iletişim, bireylerin duygu, düşünce ve ihtiyaçlarını birbirine aktarma sürecidir. Unsurları şunlardır:\n\n- **Gönderici ve alıcı:** Mesajı ileten ve alan kişiler\n- **Mesaj:** Aktarılan duygu, düşünce ya da istek\n- **Kanal:** Söz, ses tonu, beden dili, yazılı mesaj\n- **Geri bildirim:** Alıcının verdiği tepki\n- **Ortam ve değerler:** Evdeki saygı, güven ve sevgi iklimi\n\nBu unsurlar birbirini etkiler: Haklı bir mesaj bile bağırarak ya da alay ederek iletilirse geri bildirim olumsuz olur. Sağlıklı iletişimin anahtarı **dürüstlük** ve **saygıyla dinlemektir**: sözü kesmemek, suçlamak yerine duygunu söylemek, ekranı bırakıp göz teması kurmak.\n\nHz. Peygamber, “Sizin en hayırlınız, ailesine karşı en hayırlı olanınızdır.” buyurmuştur (Tirmizî, Menâkıb, 63). Torunlarını kucaklamış, ev işlerinde ailesine yardım etmiştir. Onun ev halkı olan **Ehlibeyt**'e duyulan sevgi de Müslümanların ortak değeridir. Kur'an, yaşlanan anne babaya “öf” bile denmemesini, onlara güzel söz söylenmesini emreder (İsra, 23). Yaşlılar Haftası gibi etkinlikler bu sorumluluğu topluma hatırlatır."
+    },
+    {
+      "h": "Aile ve Ahlaki Değerler",
+      "body": "Aile hayatı şu ahlaki değerler üzerine kurulur:\n\n| Değer | Ailedeki karşılığı |\n| --- | --- |\n| Mahremiyet | Odaya izinle girmek, özel bilgileri yaymamak |\n| Sadakat | Eşlerin birbirine bağlılığı ve güveni |\n| İffet | Hayâ duygusunu ve namusu korumak |\n| Vefa | İyiliği unutmamak, yaşlanan anne babayı yalnız bırakmamak |\n| Fedakârlık | Ailenin iyiliği için kendi isteğinden vazgeçebilmek |\n| Merhamet | Küçüğe, yaşlıya ve hastaya şefkat göstermek |\n| Adalet ve eşitlik | Çocuklar arasında ayrım yapmamak |\n\nLokman suresinin 13–19. ayetlerinde Hz. Lokman'ın oğluna verdiği öğütler, ailenin değer aktarımındaki rolünü gösterir. Bunları şöyle sınıflandırabilirsin:\n\n- **İnanç:** Allah'a ortak koşmamak; en küçük işin bile Allah'tan gizli kalmadığını bilmek (13, 16)\n- **İbadet:** Namazı kılmak (17)\n- **Ahlak ve toplumsal hayat:** İyiliği emredip kötülükten alıkoymak, sabretmek, kibirlenmemek, ölçülü yürümek, sesini alçaltmak (17–19)"
+    },
+    {
+      "h": "Kur'an'dan Mesajlar: Ahkaf Suresi 15. Ayet",
+      "body": "Ayetin Diyanet meali şöyledir:\n\n> “Biz insana, anne ve babasına iyi davranmasını emrettik. Annesi onu zahmetle taşıdı ve zahmetle doğurdu. Onun (ana rahminde) taşınması ve sütten kesilmesi otuz ay sürer. Nihayet kişi olgunluk çağına erişip kırk yaşına varınca şöyle der: ‘Rabbim! Beni, bana ve anne-babama verdiğin nimete şükretmeye ve razı olacağın salih amel işlemeye sevk et. Benim için de zürriyetimi salih kıl. Şüphesiz ben sana tevbe ettim ve şüphesiz ben sana teslim olanlardanım.’” (Ahkaf, 15)\n\nAyetteki konuları şöyle sınıflandırabilirsin:\n\n1. **Anne babaya iyilik:** Ayet bu emirle başlar\n2. **Annenin fedakârlığı:** Zahmetle taşıma ve doğurma; taşınma ile sütten kesilmenin toplam otuz ay sürmesi\n3. **Olgunluk ve şükür:** Kırk yaşına varınca nimetlere şükür ve salih amel için dua\n4. **Nesil bilinci:** Kendi çocuklarının da salih olması için dua\n5. **Tövbe ve teslimiyet:** Duanın Allah'a yönelişle bitmesi\n\nÇıkarım: Ayet aileyi kuşaklar arası bir iyilik zinciri olarak sunar; anne babasının emeğini fark eden, aynı iyiliği kendi nesli için de ister."
+    }
+  ],
+  "keyPoints": [
+    "Aile toplumun temelidir; değer ve kültür aktarımı ilk olarak ailede gerçekleşir.",
+    "Dinin temel amaçları beş değerin korunmasıdır: din, can, akıl, nesil ve mal. Neslin korunması aileyle doğrudan ilgilidir.",
+    "Rum suresi 21. ayet: Eşler arasındaki huzur, sevgi ve merhamet Allah'ın varlığının delillerindendir.",
+    "Hz. Peygamber evliliği teşvik etmiş ve “Sizin en hayırlınız, ailesine karşı en hayırlı olanınızdır.” buyurmuştur.",
+    "Boşanma meşru ama son çaredir; “ya iyilikle tutmak ya da güzellikle bırakmak” ilkesiyle kadının ve çocukların hakları gözetilir.",
+    "Sılayırahim: Akrabaları ziyaret etmek, hâllerini sormak ve onlara yardım etmektir.",
+    "İletişim sürecinin unsurları: gönderici, alıcı, mesaj, kanal, geri bildirim ve ortam. Anahtarı dürüstlük ve saygıyla dinlemedir.",
+    "Anahtar kavramlar: aile, fedakârlık, mahremiyet, merhamet, sadakat, vefa.",
+    "Lokman suresi 13–19: inanç (şirkten sakınma), ibadet (namaz) ve ahlak (sabır, alçak gönüllülük) öğütleri.",
+    "Ahkaf suresi 15: anne babaya iyilik, annenin zahmeti, otuz ay, kırk yaşında şükür ve nesil için dua."
+  ],
+  "pitfalls": [
+    "Ahkaf suresi 15. ayetteki “otuz ay”ı yalnızca emzirme süresi sanmak: Ayet, ana rahminde taşınma ile sütten kesilmeyi birlikte otuz ay olarak verir.",
+    "Kırk yaşı, anne babaya iyiliğin başladığı yaş sanmak: Kırk yaş, olgunluğa erişip şükür ve ıslah duası edilen dönem olarak anılır; anne babaya iyilik her yaşta geçerli bir emirdir.",
+    "Lokman suresinin 14 ve 15. ayetlerindeki anne babaya iyilik emrini de Hz. Lokman'ın sözü sanmak: Bu ayetler, öğütlerin arasında Allah'ın insana hitabı olarak yer alır.",
+    "Mahremiyeti yalnızca yabancılara karşı düşünmek: Kur'an, ergenliğe ulaşmamış çocukların bile belirli üç vakitte büyüklerin yanına izin alarak girmesini öğütler (Nur, 58).",
+    "İletişimi yalnızca konuşmak sanmak: Ses tonu, beden dili, dinleme ve geri bildirim de iletişim sürecinin parçasıdır.",
+    "Boşanmayı İslam'da yasak sanmak ya da sıradan bir karar gibi görmek: Boşanma meşrudur ama son çaredir; ayrılıkta da haklar ve adalet gözetilir."
+  ],
+  "examples": [
+    {
+      "q": "Akşam yemeğinde Elif okulda yaşadığı bir sorunu anlatmaya başlar. Babası gözünü telefondan ayırmadan “Hı hı” der; ağabeyi “Yine mi dram?” diyerek güler. Elif sözünü bitirmeden odasına gider. Bu iletişimde hangi unsurlar aksamış, hangi değerlere aykırı davranılmıştır?",
+      "a": "1. Unsurları belirle: Gönderici Elif, mesaj yaşadığı sorun, alıcılar ise babası ve ağabeyidir.\n2. Babanın gözünü telefondan ayırmaması, alıcının dinlemediğini gösterir; beden dili (kanal) ilgisizlik mesajı verir.\n3. Ağabeyin alayı olumsuz bir geri bildirimdir.\n4. Bu davranışlar evdeki güven ortamını zedeler, bu yüzden Elif iletişimi keser.\n5. Aykırı davranılan değerler saygıyla dinleme ve merhamettir.\n\n> Çözüm önerisi: Telefonu bırakıp göz teması kurmak, sözü kesmeden dinlemek ve “Bunu yaşamak seni üzmüş olmalı.” gibi bir geri bildirim vermek."
+    },
+    {
+      "q": "Lokman suresinin 13–19. ayetlerindeki şu öğütleri inanç, ibadet ve ahlak olarak sınıflandır: (a) Allah'a ortak koşma. (b) Namazı kıl. (c) Başına gelenlere sabret. (d) Yeryüzünde böbürlenerek yürüme. (e) Yapılan iş bir hardal tanesi ağırlığınca olsa bile Allah onu getirir.",
+      "a": "1. Allah'a ve O'nun her şeyi bilmesine ilişkin öğütler inançtır: (a) ve (e).\n2. Allah'a yönelik belirli bir kulluk eylemi ibadettir: (b).\n3. Kişinin karakteri ve insanlarla ilişkisiyle ilgili öğütler ahlaktır: (c) ve (d).\n\n> Sonuç: İnanç → a, e; İbadet → b; Ahlak → c, d."
+    },
+    {
+      "q": "Ahkaf suresi 15. ayetin mealinden anahtar kavramları belirle ve ayetin ana mesajını bir cümleyle ifade et.",
+      "a": "1. “Anne ve babasına iyi davranmasını emrettik” ifadesi → anne babaya iyilik.\n2. “Zahmetle taşıdı ve zahmetle doğurdu”, “otuz ay” ifadeleri → annenin fedakârlığı.\n3. “Kırk yaşına varınca … nimete şükretmeye … sevk et” ifadesi → olgunluk, şükür, salih amel.\n4. “Zürriyetimi salih kıl” ifadesi → nesil bilinci.\n5. “Sana tevbe ettim … teslim olanlardanım” ifadesi → tövbe ve teslimiyet.\n6. Ana mesaj: İnsan, anne babasının emeğini fark ettikçe onlara iyilik eder, Allah'a şükreder ve aynı iyiliği kendi nesli için de ister."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "“Biz insana, anne ve babasına iyi davranmasını emrettik. Annesi onu zahmetle taşıdı ve zahmetle doğurdu. Onun (ana rahminde) taşınması ve sütten kesilmesi otuz ay sürer. Nihayet kişi olgunluk çağına erişip kırk yaşına varınca şöyle der: ‘Rabbim! Beni, bana ve anne-babama verdiğin nimete şükretmeye ve razı olacağın salih amel işlemeye sevk et. Benim için de zürriyetimi salih kıl. Şüphesiz ben sana tevbe ettim ve şüphesiz ben sana teslim olanlardanım.’” (Ahkaf, 15)\n\nBu ayetten aşağıdaki yargılardan hangisine ulaşılamaz?",
+      "choices": [
+        "Anne babaya iyilik etmek, Allah'ın bir emridir.",
+        "Annenin çocuğu için katlandığı zorluklar hatırlatılmaktadır.",
+        "Olgunluk çağındaki mümin, nimetlere şükretmeyi Allah'tan ister.",
+        "Kişi yalnızca kendisi için değil, nesli için de dua eder.",
+        "Anne babaya iyilik yükümlülüğü, kişi kırk yaşına girince başlar."
+      ],
+      "answer": 4,
+      "why": "Ayet, anne babaya iyiliği herhangi bir yaşa bağlamadan emreder. Kırk yaş, kişinin olgunluğa erişip şükür ve ıslah duası ettiği dönem olarak anılır; iyilik yükümlülüğünün başlangıcı değildir. Diğer yargılar mealde açıkça yer alır: iyilik emri, zahmetle taşıma ve doğurma, şükür duası ve zürriyetin salih kılınması duası."
+    },
+    {
+      "q": "Selin: — Anne, okulun kültür gezisine katılmak istiyorum ama ücreti biraz yüksek.\nAnne: — Bu ay kardeşinin hastane masrafları var, bütçemiz zorlanıyor. Yine de birlikte bir çözüm düşünelim.\nSelin: — Hiç dert etme anne. Geziye bu sefer katılmayayım, kardeşimin tedavisi daha önemli.\n\nBu diyalogda Selin'in son tutumu, aile hayatındaki ahlaki değerlerden en çok hangisiyle ilişkilidir?",
+      "choices": [
+        "Mahremiyet",
+        "Fedakârlık",
+        "Sadakat",
+        "İffet",
+        "Vefa"
+      ],
+      "answer": 1,
+      "why": "Selin, ailesinin ve kardeşinin iyiliği için kendi isteğinden vazgeçmiştir; bu, fedakârlıktır. Mahremiyet özel alana saygıyla, sadakat bağlılık ve güvenle, iffet hayâ ve namusla, vefa ise iyiliği unutmamakla ilgilidir; diyalogda bunlar öne çıkmaz."
+    },
+    {
+      "q": "Bir öğrenci, Lokman suresinin 13–19. ayetlerindeki öğütleri aşağıdaki gibi sınıflandırıyor:\n\n| Öğüt | Grup |\n| --- | --- |\n| Allah'a ortak koşma. | İnanç |\n| Namazı kıl. | İbadet |\n| Başına gelenlere sabret. | Ahlak |\n| İnsanlardan kibirlenip yüz çevirme. | İbadet |\n| Sesini alçalt. | Ahlak |\n\nÖğrencinin yaptığı eşleştirmelerden hangisi yanlıştır?",
+      "choices": [
+        "Allah'a ortak koşma – İnanç",
+        "Namazı kıl – İbadet",
+        "Başına gelenlere sabret – Ahlak",
+        "İnsanlardan kibirlenip yüz çevirme – İbadet",
+        "Sesini alçalt – Ahlak"
+      ],
+      "answer": 3,
+      "why": "Kibirlenmemek, insanlarla ilişkide alçak gönüllü olmayı öğütleyen ahlaki bir davranıştır; bir ibadet türü değildir. Şirkten sakındırma inançla, namaz ibadetle, sabır ve sesini alçaltma ise ahlakla ilgilidir."
+    },
+    {
+      "q": "Bayramda uzak bir şehirde yaşayan teyzesini ziyaret edemeyen Emre, onu görüntülü arayıp hâlini hatırını soruyor. Teyzesinin ihtiyaç duyduğu bazı eşyaları adresine gönderiyor ve yaz tatilinde onu ziyaret etmeye söz veriyor.\n\nEmre'nin davranışları aşağıdaki kavramlardan hangisiyle en doğrudan ilişkilidir?",
+      "choices": [
+        "Sılayırahim",
+        "Mahremiyet",
+        "İffet",
+        "Tövbe",
+        "Ehlibeyt sevgisi"
+      ],
+      "answer": 0,
+      "why": "Sılayırahim; akrabaları ziyaret etmek, hâllerini sormak ve onlara yardım etmektir. Ziyaret mümkün olmadığında aramak ve yardım göndermek de akrabalık bağını sürdürmenin yollarıdır. Diğer kavramlar akrabalık bağını korumayı anlatmaz."
+    },
+    {
+      "q": "İslam'ın aileye bakışıyla ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+      "choices": [
+        "Neslin korunması, dinin temel amaçlarından biri olarak aileyle doğrudan ilişkilidir.",
+        "Rum suresi 21. ayette eşler arasındaki sevgi ve merhamet, Allah'ın varlığının delilleri arasında sayılır.",
+        "Boşanma, İslam'da hiçbir durumda geçerli kabul edilmez.",
+        "Hz. Muhammed (s.a.s.), evlenmeye gücü yeten gençleri evliliğe teşvik etmiştir.",
+        "Kur'an, eşleri birbirinin elbisesi olarak niteler."
+      ],
+      "answer": 2,
+      "why": "İslam boşanmayı meşru saymış, ancak son çare olarak görmüş ve ayrılığın “güzellikle bırakma” ilkesiyle, tarafların hakları gözetilerek yapılmasını istemiştir (Bakara, 229). Diğer bilgilerin hepsi doğrudur."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Din ve Aile",
+      "subtitle": "İslam'da aile, iletişim, değerler ve Ahkaf 15",
+      "say": "Merhaba, bu derste aileyi din penceresinden inceleyeceğiz. Önce İslam'ın aileye ve neslin korunmasına verdiği önemi, ardından aile içi iletişimi ve aile hayatının ahlaki değerlerini ele alacağız. En sonda Ahkaf suresinin on beşinci ayetinden mesajlar çıkaracağız. Hazırsan başlayalım."
+    },
+    {
+      "type": "bullets",
+      "title": "İslam'da Aile",
+      "items": [
+        "Aile toplumun temel taşıdır",
+        "Neslin korunması: dinin temel amaçlarından",
+        "Rum 21: huzur, sevgi ve merhamet",
+        "Evliliğe teşvik, eşlere karşılıklı sorumluluk",
+        "Boşanma meşru ama son çare",
+        "Sılayırahim: akrabalık bağını korumak"
+      ],
+      "say": "Aile, değerlerin ve kültürün aktarıldığı ilk yerdir ve İslam âlimleri neslin korunmasını dinin temel amaçları arasında sayar. Rum suresinin yirmi birinci ayeti, eşler arasındaki huzur, sevgi ve merhameti Allah'ın varlığının delilleri arasında anar. Peygamberimiz evliliği teşvik etmiştir; boşanma ise meşru ama son çaredir ve tarafların hakları gözetilir. Akrabaları ziyaret edip hâllerini sormak, yani sılayırahim de önemli bir sorumluluktur."
+    },
+    {
+      "type": "steps",
+      "title": "Aile İçi İletişim Süreci",
+      "items": [
+        "Gönderici duygusunu ya da isteğini belirler",
+        "Uygun kanal seçilir: söz, ses tonu, beden dili",
+        "Alıcı sözü kesmeden, saygıyla dinler",
+        "Alıcı geri bildirim verir",
+        "Ortam güven ve sevgiyle beslenir"
+      ],
+      "say": "İletişim bir süreçtir: Gönderici ne anlatmak istediğini belirler ve uygun kanalı seçer. Söz kadar ses tonu ve beden dili de mesajın parçasıdır. Alıcı sözü kesmeden, saygıyla dinler ve geri bildirim verir. Bütün bunlar evdeki güven ve sevgi ortamından etkilenir; bir unsur aksarsa mesaj doğru ulaşmaz."
+    },
+    {
+      "type": "compare",
+      "title": "Sağlıklı ve Sorunlu İletişim",
+      "left": {
+        "label": "Sağlıklı",
+        "items": [
+          "Göz teması kurmak",
+          "Sözü kesmeden dinlemek",
+          "Duyguyu suçlamadan söylemek",
+          "Dürüst olmak"
+        ]
+      },
+      "right": {
+        "label": "Sorunlu",
+        "items": [
+          "Ekrana bakarak dinlemek",
+          "Alay etmek, bağırmak",
+          "Suçlamak, yargılamak",
+          "Gerçeği saklamak"
+        ]
+      },
+      "say": "Solda sağlıklı iletişimi görüyorsun: göz teması kurmak, sözü kesmeden dinlemek, duygunu suçlamadan söylemek ve dürüst olmak. Sağdaki davranışlar ise aile içindeki güveni zedeler. Peygamberimiz, en hayırlınızın ailesine karşı en hayırlı olanınız olduğunu söylemiş, torunlarını kucaklamış ve ev işlerinde ailesine yardım etmiştir. Kur'an da yaşlanan anne babaya öf bile denmemesini emreder."
+    },
+    {
+      "type": "bullets",
+      "title": "Aile ve Ahlaki Değerler",
+      "items": [
+        "Mahremiyet: izin almak, sır tutmak",
+        "Sadakat: bağlılık ve güven",
+        "Vefa: iyiliği unutmamak",
+        "Fedakârlık ve merhamet",
+        "İffet: hayâ ve namusu korumak",
+        "Adalet ve eşitlik: ayrım yapmamak"
+      ],
+      "say": "Aile hayatı bazı ahlaki değerler üzerine kurulur. Mahremiyet özel alana saygı göstermek, sadakat eşler arasındaki bağlılık ve güven, vefa ise iyiliği unutmamak ve yaşlanan anne babayı yalnız bırakmamaktır. Fedakârlık, merhamet ve iffet de aileyi ayakta tutar. Çocuklar arasında ayrım yapmamak ise adalet ve eşitliğin gereğidir."
+    },
+    {
+      "type": "bullets",
+      "title": "Lokman'ın Oğluna Öğütleri",
+      "items": [
+        "İnanç: Allah'a ortak koşmamak",
+        "İnanç: En küçük iş bile Allah'tan gizli kalmaz",
+        "İbadet: Namazı kılmak",
+        "Ahlak: İyiliği emretmek, sabretmek",
+        "Ahlak: Kibirlenmemek, sesini alçaltmak"
+      ],
+      "say": "Lokman suresinin on üçüncü ile on dokuzuncu ayetleri arasında Hazreti Lokman oğluna öğütler verir. Bu öğütleri üç gruba ayırabilirsin: inanç, ibadet ve ahlak. Allah'a ortak koşmamak inançla, namaz ibadetle, sabır ve alçak gönüllülük ise ahlakla ilgilidir. Bu ayetler, değerlerin ailede kuşaktan kuşağa nasıl aktarıldığını gösterir."
+    },
+    {
+      "type": "example",
+      "title": "Ahkaf 15'ten Çıkarım",
+      "q": "Ahkaf suresi 15. ayetteki “otuz ay” neyi anlatır?",
+      "a": "Ana rahminde taşınma ile sütten kesilmeye kadar geçen toplam süreyi. Ayet bununla annenin fedakârlığını hatırlatır.",
+      "say": "Ahkaf suresinin on beşinci ayeti, anne babaya iyilik emriyle başlar ve annenin çocuğunu zahmetle taşıyıp doğurduğunu hatırlatır. Buradaki otuz ay, yalnızca emzirme değil, ana rahminde taşınma ile sütten kesilmeye kadar geçen toplam süredir. Kırk yaşına varan kişi nimetlere şükretmek, iyi işler yapmak ve neslinin iyi olması için dua eder. Dua, tövbe ve teslimiyetle biter."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Aile toplumun temeli, nesil aileyle korunur",
+        "Rum 21: eşler arasında sevgi ve merhamet",
+        "İletişim: dürüstlük ve saygıyla dinleme",
+        "Değerler: mahremiyet, sadakat, vefa, fedakârlık",
+        "Ahkaf 15: anne babaya iyilik ve şükür"
+      ],
+      "say": "Özetleyelim: Aile toplumun temelidir ve nesil aileyle korunur. Eşler arasındaki bağ sevgi ve merhamete dayanır; sağlıklı iletişim ise dürüstlük ve saygıyla dinlemeyle kurulur. Mahremiyet, sadakat, vefa, fedakârlık ve merhamet aileyi ayakta tutar, Ahkaf suresinin on beşinci ayeti de anne babaya iyiliği ve şükrü öğütler. Şimdi mini teste geçebilirsin."
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "din-12-u3",
+  "id": "din-guncel-dini-meseleler",
+  "title": "Güncel Dinî Meseleler",
+  "minutes": 45,
+  "level": 2,
+  "freq": 1,
+  "summary": "Güncel dinî meselelerin çözümünde kullanılan ilkeleri; gıda, bağımlılık ve günlük hayatla ilgili hükümleri ve En'am suresi 151-152. ayetlerin mesajlarını öğreneceksin.",
+  "goals": [
+    "Güncel dinî meselelerin çözümünde kullanılan temel ilke ve yöntemleri özetler.",
+    "Gıda maddeleriyle ilgili hükümleri \"eşyada asıl olan ibahadır\" ilkesiyle yorumlar.",
+    "Bağımlılıkla ilgili meseleleri ayet, hadis ve zaruratıhamse çerçevesinde sorgular.",
+    "Sağlık, toplumsal hayat ve çalışma hayatıyla ilgili meselelerde genel kabul ile şartları ayırt eder.",
+    "En'am suresi 151-152. ayetlerdeki emir ve yasakları sınıflandırarak yorumlar."
+  ],
+  "outcomes": [
+    {
+      "code": "DKAB.12.3.1",
+      "text": "Güncel dinî meselelerin çözümünde temel ilke ve yöntemleri özetleyebilme"
+    },
+    {
+      "code": "DKAB.12.3.2",
+      "text": "Gıda maddeleriyle ilgili meseleleri yorumlayabilme"
+    },
+    {
+      "code": "DKAB.12.3.3",
+      "text": "Bağımlılıkla ilgili meseleleri sorgulayabilme"
+    },
+    {
+      "code": "DKAB.12.3.4",
+      "text": "Günlük hayatla ilgili meseleleri sorgulayabilme"
+    },
+    {
+      "code": "DKAB.12.3.5",
+      "text": "Enam suresinin 151-152. ayetlerinin mesajlarını yorumlayabilme"
+    }
+  ],
+  "basis": "12. sınıf 3. Ünite 'Temel Kabuller': helal, haram, caiz gibi dinî hükümler ve kavramlar bilinir kabul edilir.",
+  "sections": [
+    {
+      "h": "Dinî meseleleri çözmenin ilke ve yöntemleri",
+      "body": "Tıp ve teknoloji geliştikçe Kur'an ve sünnette açıkça geçmeyen yeni sorular doğar; bunlar belirli ilkelerle cevaplanır:\n\n- **İcmaya aykırı olmamak:** İcma, Hz. Peygamber'den sonra bir dönemin müçtehitlerinin bir hükümde birleşmesidir; yeni görüş icma edilmiş temel esaslarla çelişemez.\n- **Zaruratıdiniye:** Namazın farz, içkinin haram oluşu gibi dinin kesin ve herkesçe bilinen esaslarıdır; değiştirilemez.\n- **Zaruratıhamse:** Dinin korumayı amaçladığı beş temel değer olan can, nesil, akıl, mal ve din emniyetidir.\n- **Def-i mefasid celb-i menafiden evladır:** Zararı gidermek, fayda sağlamaktan önce gelir.\n- **Sedd-i zerai:** Kötülüğe götüren yolları baştan kapatmaktır.\n\n**İçtihat**, açık hüküm bulunmayan konularda yetkin âlimlerin delillerden hüküm çıkarma çabasıdır; bu yüzden bazı meselelerde farklı görüşler olabilir. Türkiye'de bu sorular, Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulunun görüşleriyle cevaplanır."
+    },
+    {
+      "h": "Gıda maddeleri: helal alanı geniştir",
+      "body": "İslam'da **eşyada asıl olan ibahadır**: Haram olduğuna dair delil bulunmayan her şey kural olarak serbesttir. Yasaklar sınırlı, helal alanı geniştir. **Helal** dinen serbest olan, **haram** kesin olarak yasaklanan, **mekruh** ise haram olmasa da sakınılması istenen davranıştır.\n\nKur'an'da leş, akıtılmış kan, domuz eti ve Allah'tan başkası adına kesilen hayvan yasaklanmıştır (Bakara 173; En'am 145). Sarhoşluk veren içkiler de haramdır (Maide 90). Bu yasakların hikmeti sağlığı, aklı ve ahlakı korumaktır. Can tehlikesi olan zorunlu bir durumda, zaruret miktarını aşmadan haram yiyecekten yemek günah sayılmaz (Bakara 173).\n\nGenetiği ya da öz niteliği değiştirilmiş yiyeceklerde temel ölçü, sağlığa etkidir: Zararı bilimsel olarak ortaya konan ürünü tüketmemek can emniyetinin gereğidir. A'raf suresi 31. ayet, yiyip içmeyi isterken israfı yasaklayarak sağlıklı ve dengeli beslenmeye yön verir."
+    },
+    {
+      "h": "Bağımlılık: iradeyi esir alan alışkanlıklar",
+      "body": "Uyuşturucu, alkol, sigara, kumar ve teknoloji bağımlılığı kişinin aklına, sağlığına, malına ve aile hayatına zarar verir. Maide suresi 90. ayette içki ve kumar şeytan işi birer pislik sayılır, bunlardan uzak durulması istenir. Hz. Peygamber'in \"Sarhoşluk veren her şey haramdır.\" (Buhari, Müslim) hadisi uyuşturucuyu da kapsar.\n\nSigarayı geçmişte mekruh sayan âlimler olmuştur; bugün zararı bilimsel olarak kesinleştiği için Diyanet, sigara içmenin dinen caiz olmadığını belirtir. Teknoloji bağımlılığı hakkında doğrudan bir ayet yoktur; zaman israfı ve sağlığa zarar yönüyle zaruratıhamse açısından değerlendirilir.\n\n> Kur'an, \"Kendi ellerinizle kendinizi tehlikeye atmayın.\" diye uyarır (Bakara 195). Bağımlılıkla mücadelede azim, kararlılık ve uzman desteği önemlidir; kötü alışkanlığın ilk adımından uzak durmak sedd-i zerai ilkesinin uygulamasıdır."
+    },
+    {
+      "h": "Günlük hayat: sağlık, toplum ve çalışma",
+      "body": "**Sağlık ve tıp** alanında genel kabul ve şartlar:\n\n| Mesele | Genel kabul | Şart veya gerekçe |\n| --- | --- | --- |\n| Organ nakli ve bağışı | Caiz | Zaruret, hekim kararı, bağışçı veya yakınlarının izni, satış olmaması |\n| Kan bağışı | Caiz, teşvik edilir | Can kurtarır (Maide 32) |\n| Otopsi | Caiz | Ölüm sebebini belirleme gibi bir zorunluluk |\n| Haram maddeyle tedavi | Caiz | Helal alternatif yoksa ve hekim gerekli görürse |\n| Estetik ameliyat | Tedavi amaçlıysa caiz | Sırf daha güzel görünmek için yaratılışı değiştirmek uygun görülmez |\n| Dövme | Caiz görülmez | Vücuda zarar, yaratılışı gereksiz yere değiştirme |\n| Ötenazi, intihar | Caiz değil | Cana kasten son vermek (Nisa 29) |\n\n**Toplumsal hayat:** Akran zorbalığı ve iş yerinde yıldırma (mobbing), insan onurunu zedeleyen kul hakkı ihlalleridir; Kur'an alay etmeyi yasaklar (Hucurat 11). Bir kitabı, yazılımı ya da filmi izinsiz kopyalamak (telif hakkı ihlali) emek hırsızlığıdır ve kul hakkını çiğner. **Kul hakkı** yalnızca tövbeyle düşmez, hak sahibiyle helalleşmek gerekir.\n\n**Çalışma hayatı:** İşveren, \"İşçiye ücretini alın teri kurumadan veriniz.\" (İbn Mace) hadisi gereği ücreti zamanında ödemeli, iş sağlığı ve güvenliği önlemlerini almalıdır; işçi de meslek ahlakına uygun, dürüst çalışmalı ve güvenlik kurallarına uymalıdır.\n\n**Yanlış inanışlar:** Dine sonradan eklenen, dinde aslı olmayan inanç ve uygulamalara **bidat**; dinle ilgisi olmadığı hâlde dinden sanılan batıl inançlara **hurafe** denir. Ruh çağırma, falcılık ve büyücülük dinin onaylamadığı uygulamalardır; Kur'an'a göre gaybı yalnızca Allah bilir (Neml 65)."
+    },
+    {
+      "h": "Kur'an'dan mesajlar: En'am 151-152",
+      "body": "Bu ayetlerdeki emir ve yasakları, korudukları değerlere göre şöyle sınıflandırabilirsin:\n\n- **Din:** Allah'a hiçbir şeyi ortak koşmamak.\n- **Aile ve nesil:** Anne babaya iyilik etmek; yoksulluk korkusuyla çocukları öldürmemek.\n- **Can:** Haksız yere cana kıymamak.\n- **Ahlak:** Kötülüklerin açığına da gizlisine de yaklaşmamak.\n- **Mal:** Yetimin malına ancak en güzel şekilde yaklaşmak; ölçü ve tartıyı adaletle yapmak.\n- **Adalet ve ahde vefa:** Yakın da olsa sözde adaletli olmak; Allah'a verilen sözü tutmak.\n\nİlk ayetin akıl erdirmeye, ikincisinin öğüt almaya çağrıyla bitmesi, bu emirlerin akla ve vicdana hitap ettiğini gösterir. \"Yaklaşmayın\" uyarısı ise kötülüğe giden yolu baştan kapatma (sedd-i zerai) anlayışını yansıtır."
+    }
+  ],
+  "keyPoints": [
+    "Dinî meseleler; icmaya aykırı olmama, zaruratıdiniye, zaruratıhamse, zararı önleme ve sedd-i zerai ilkeleriyle çözülür.",
+    "Zaruratıhamse: can, nesil, akıl, mal ve din emniyeti.",
+    "Def-i mefasid celb-i menafiden evladır: Zararı gidermek, fayda sağlamaktan önce gelir.",
+    "Sedd-i zerai: kötülüğe giden yolları baştan kapatmak.",
+    "İçtihat: açık hüküm olmayan konularda yetkin âlimlerin delillerden hüküm çıkarma çabası; icma: müçtehitlerin bir hükümde görüş birliği.",
+    "Eşyada asıl olan ibahadır: Yasaklar sınırlı, helal alanı geniştir.",
+    "Haram yiyecekler: leş, akıtılmış kan, domuz eti, Allah'tan başkası adına kesilen hayvan; sarhoşluk veren her şey de haramdır.",
+    "Kul hakkı yalnızca tövbeyle düşmez, hak sahibiyle helalleşmek gerekir; telif hakkı ihlali de kul hakkını çiğner.",
+    "Bidat: dine sonradan eklenen, aslı olmayan inanç ve uygulama; hurafe: dinden sanılan batıl inanç.",
+    "En'am 151-152: tevhit, anne babaya iyilik, cana ve yetim malına saygı, ölçü ve tartıda doğruluk, sözde adalet, ahde vefa."
+  ],
+  "pitfalls": [
+    "Zaruratıdiniye ile zaruratıhamseyi karıştırmak: İlki dinin kesin ve değişmez esasları, ikincisi korunması gereken beş temel değerdir.",
+    "Mekruhu haramla aynı saymak: Mekruh haram değildir ama sakınılması istenir.",
+    "\"Eşyada asıl olan ibahadır\" ilkesini \"zararlı da olsa her şey serbesttir\" diye anlamak; sağlığa zarar veren şey can emniyeti gereği yasaklanır.",
+    "Organ nakli, otopsi, haram maddeyle tedavi gibi konularda şartları atlayıp hükmü mutlak sanmak.",
+    "Kul hakkının yalnızca tövbe ve ibadetle düşeceğini düşünmek.",
+    "İçtihat farkı bulunan meselelerde tek görüşü kesin hüküm gibi sunmak; örneğin sigaranın hükmü konusunda geçmişte farklı görüşler olmuştur."
+  ],
+  "examples": [
+    {
+      "q": "Bir lise öğrencisi, sınav dönemine girince her gün birkaç kutu enerji içeceği içmeye başlıyor. Zamanla uykusuzluk, çarpıntı ve dikkat dağınıklığı yaşıyor; harçlığının büyük kısmını da bu içeceklere harcıyor. Bu durumu güncel dinî meselelerin çözüm ilkelerine göre değerlendir.",
+      "a": "1. **Zararları belirle:** Uykusuzluk ve çarpıntı sağlığa, dikkat dağınıklığı zihne, harçlığın tükenmesi bütçeye zarar veriyor.\n2. **Zaruratıhamse ile eşleştir:** sağlık → can emniyeti, dikkat ve zihin → akıl emniyeti, harçlık → mal emniyeti.\n3. **İlkeyi uygula:** \"Zararı gidermek, fayda sağlamaktan önce gelir.\" Kısa süreli dikkat artışı, sağlığa verilen zarardan daha önemli değildir.\n4. **Önlem al:** Alışkanlık bağımlılığa dönüşmeden bırakılmalıdır; bu, kötülüğe giden yolu kapatan sedd-i zerai ilkesinin uygulamasıdır. Düzenli uyku ve dengeli beslenme sağlıklı bir alternatiftir.\n\n**Sonuç:** Bu davranış can, akıl ve mal emniyetini tehdit ettiği için bırakılması gereken zararlı bir alışkanlıktır."
+    },
+    {
+      "q": "Arkadaşın, kahve falında çıkan \"Yakında kötü bir haber alacaksın.\" sözü yüzünden günlerdir endişeli. Bu durumu dinî açıdan adım adım değerlendir.",
+      "a": "1. **Kavramı belirle:** Fal, dinde yeri olmadığı hâlde bazı insanlarca inanılan batıl bir uygulamadır; bu yönüyle bir hurafedir.\n2. **Dayanağı bul:** Kur'an'a göre gaybı yalnızca Allah bilir (Neml 65). Fincandaki şekillerden geleceği okumak mümkün değildir.\n3. **Zararı fark et:** Temelsiz bir kehanet yüzünden duyulan kaygı akıl ve ruh sağlığını yıpratır; fal için para harcamak da israftır.\n4. **Davranışa dönüştür:** Arkadaşına geleceğin falla bilinemeyeceğini nazikçe hatırlatıp onu tedbir alarak Allah'a tevekkül etmeye yönlendirebilirsin.\n\n**Sonuç:** Fala inanmak hurafedir; doğru tutum tedbir ve tevekküldür."
+    },
+    {
+      "q": "Trafik kazasında beyin ölümü gerçekleşen bir hastanın ailesi, organ bağışı konusunda kararsızdır ve \"Organ bağışı dinen uygun mu?\" diye soruyor. Din İşleri Yüksek Kurulunun genel yaklaşımına göre bu soruyu cevapla.",
+      "a": "1. **Genel kabulü belirt:** Organ nakli ve bağışı, can kurtarmaya hizmet ettiği için caiz görülür.\n2. **Şartları sırala:** Zaruret bulunmalı, karar uzman hekimlerce verilmeli, kişinin vasiyeti ya da yakınlarının izni olmalı ve organ para karşılığında satılmamalıdır.\n3. **Dayanağı göster:** Maide suresi 32. ayette bir insanın hayatını kurtarmak, bütün insanların hayatını kurtarmak gibi değerlendirilir. Bu, can emniyetinin korunmasıdır.\n4. **Kararı ailenin iradesine bırak:** Bağış zorunlu değildir; şartlar sağlandığında dinen uygun ve övülen bir iyiliktir.\n\n**Sonuç:** Şartları taşıyan organ bağışı caizdir ve can kurtaran bir iyiliktir."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Sınıfta yapılan bir etkinlikte öğrencilere şu örnek olay veriliyor:\n\n\"Selin, mahallesinde düzenlenen kan bağışı kampanyasına katılıyor. Bağışladığı kan, ağır bir kaza geçiren ve acil ameliyata alınan bir hastaya veriliyor.\"\n\nSelin'in davranışı, zaruratıhamse kapsamındaki değerlerden en çok hangisinin korunmasına hizmet eder?",
+      "choices": [
+        "Mal emniyeti",
+        "Nesil emniyeti",
+        "Can emniyeti",
+        "Akıl emniyeti",
+        "Din emniyeti"
+      ],
+      "answer": 2,
+      "why": "Kan bağışı, kaza geçiren hastanın hayatta kalmasına doğrudan katkı sağlar; bu yüzden korunan değer can emniyetidir. Maide suresi 32. ayette bir insanın hayatını kurtarmak, bütün insanların hayatını kurtarmak gibi değerlendirilir. Olayın mal, nesil, akıl ya da din emniyetiyle doğrudan bir ilgisi yoktur."
+    },
+    {
+      "q": "Emre ile Can arasında şu konuşma geçiyor:\n\nEmre: \"Bu ücretli programı internetten izinsiz kopyalanmış hâliyle indireceğim, kimseye zararı yok.\"\nCan: \"Programı geliştirenler aylarca emek verdi. İzinsiz kullanırsan onların hakkını almış olursun. Üstelik bu hak, yalnızca tövbeyle değil, hak sahibinin rızasıyla ortadan kalkar.\"\n\nCan'ın sözlerinde vurguladığı kavram aşağıdakilerden hangisidir?",
+      "choices": [
+        "Kul hakkı",
+        "Bidat",
+        "İcma",
+        "Hurafe",
+        "Zaruratıdiniye"
+      ],
+      "answer": 0,
+      "why": "Başkasının emeğini izinsiz kullanmak telif hakkı ihlalidir ve kul hakkını çiğner. Kul hakkının yalnızca tövbeyle değil, hak sahibiyle helalleşerek düşmesi bu kavramın temel özelliğidir. Bidat ve hurafe yanlış inanışlarla, icma âlimlerin görüş birliğiyle, zaruratıdiniye ise dinin kesin esaslarıyla ilgilidir."
+    },
+    {
+      "q": "En'am suresi 151-152. ayetlerde yer alan bazı emir ve yasaklar, korudukları temel değerlerle eşleştirilmiştir.\n\nBu eşleştirmelerden hangisi yanlıştır?",
+      "choices": [
+        "Allah'a hiçbir şeyi ortak koşmamak – Din emniyeti",
+        "Yoksulluk korkusuyla çocukları öldürmemek – Nesil emniyeti",
+        "Ölçüyü ve tartıyı adaletle yapmak – Mal emniyeti",
+        "Yetimin malına ancak en güzel şekilde yaklaşmak – Akıl emniyeti",
+        "Haksız yere cana kıymamak – Can emniyeti"
+      ],
+      "answer": 3,
+      "why": "Yetimin malını korumaya yönelik emir mal emniyetiyle ilgilidir, akıl emniyetiyle değil. Diğer eşleştirmeler doğrudur: Ortak koşmama dini, çocukları öldürmeme nesli, ölçü ve tartıda adalet malı, cana kıymama canı korur."
+    },
+    {
+      "q": "Bir fabrikanın yöneticisi, üretim maliyetini düşürecek yeni bir yöntemin atıklarının yakındaki dereyi kirleteceğini ve çevrede yaşayanların sağlığını tehdit edeceğini öğreniyor. Kâr artışından vazgeçerek bu yöntemi uygulamamaya karar veriyor.\n\nYöneticinin kararı aşağıdaki ilkelerden hangisiyle en iyi açıklanır?",
+      "choices": [
+        "Eşyada asıl olan ibahadır.",
+        "Zararı gidermek, fayda sağlamaktan önce gelir.",
+        "İcma edilmiş hükümlere aykırı görüş kabul edilmez.",
+        "Dinin kesin esasları içtihatla değiştirilemez.",
+        "Gaybı yalnızca Allah bilir."
+      ],
+      "answer": 1,
+      "why": "Yönetici, kâr (fayda) ile insan sağlığına verilecek zararı karşılaştırmış ve zararı önlemeyi öncelemiştir. Bu, \"Def-i mefasid celb-i menafiden evladır.\" ilkesinin uygulamasıdır. Diğer seçenekler doğru bilgiler içerse de zarar ile fayda arasındaki bu tercihi açıklamaz."
+    },
+    {
+      "q": "Yurt dışına giden Elif, daha önce hiç görmediği tropikal bir meyveyle karşılaşıyor ve \"Bunun adı Kur'an'da geçmiyor, acaba yemem dinen uygun mu?\" diye düşünüyor.\n\n\"Eşyada asıl olan ibahadır.\" ilkesine göre Elif'e verilebilecek en doğru cevap aşağıdakilerden hangisidir?",
+      "choices": [
+        "Adı ayette geçmeyen hiçbir yiyecek tüketilemez.",
+        "Bir yiyeceğin helal olması için adının bir hadiste geçmesi gerekir.",
+        "Zaruret hâli olmadıkça yeni tanınan yiyecekler haramdır.",
+        "Sağlığa zarar verse bile ayette yasaklanmayan her şey yenebilir.",
+        "Yasaklandığına dair delil yoksa ve sağlığa zarar vermiyorsa meyve helaldir."
+      ],
+      "answer": 4,
+      "why": "Bu ilkeye göre haram olduğuna dair delil bulunmayan her şey kural olarak helaldir; yasaklar sınırlı, helal alanı geniştir. Ancak sağlığa zarar veren bir şey can emniyeti gereği yasaklanır; bu yüzden \"sağlığa zarar verse bile\" diyen seçenek yanlıştır. Diğer seçenekler helal alanını yanlış biçimde daraltır."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Güncel Dinî Meseleler",
+      "subtitle": "İlkeler, hükümler ve Kur'an'dan mesajlar",
+      "say": "Merhaba! Organ bağışı, sigara, korsan yazılım ya da fal gibi konularda dinin bakışını hiç merak ettin mi? Bu derste güncel dinî meselelerin hangi ilkelerle çözüldüğünü, gıda, bağımlılık ve günlük hayatla ilgili temel hükümleri ve En'am suresinden önemli mesajları öğreneceksin."
+    },
+    {
+      "type": "bullets",
+      "title": "Çözümde temel ilkeler",
+      "items": [
+        "İcmaya aykırı olmamak",
+        "Zaruratıdiniye: dinin değişmez esasları",
+        "Zaruratıhamse: can, nesil, akıl, mal, din",
+        "Zararı gidermek fayda sağlamaktan önce gelir",
+        "Sedd-i zerai: kötülüğe giden yolu kapatmak"
+      ],
+      "say": "Yeni bir mesele çıktığında âlimler önce üzerinde görüş birliği bulunan esaslara ve dinin değişmez hükümlerine bakar. Sonra can, nesil, akıl, mal ve din olmak üzere beş temel değerin korunup korunmadığını sorgular. Zararı önlemek fayda sağlamaktan önce gelir, kötülüğe giden yollar da baştan kapatılır. Açık hüküm yoksa yetkin âlimler içtihat yapar."
+    },
+    {
+      "type": "formula",
+      "title": "Gıdada temel ilke",
+      "formula": "Eşyada asıl olan ibahadır",
+      "note": "Yasaklar sınırlı, helal alanı geniştir",
+      "say": "Gıdalarda temel kural şudur: Haram olduğuna dair delil yoksa bir şey serbesttir. Kur'an leşi, akıtılmış kanı, domuz etini ve Allah'tan başkası adına kesilen hayvanı yasaklar; sarhoşluk veren içkiler de haramdır. Genetiği değiştirilmiş ürünlerde ölçü sağlıktır ve israf etmeden dengeli beslenmek gerekir."
+    },
+    {
+      "type": "compare",
+      "title": "Bağımlılıkla mücadele",
+      "left": {
+        "label": "Zararları",
+        "items": [
+          "Aklı ve sağlığı yıpratır",
+          "Malı israf ettirir",
+          "Aile hayatını sarsar"
+        ]
+      },
+      "right": {
+        "label": "Çözüm yolları",
+        "items": [
+          "Azim ve kararlılık",
+          "İlk adımdan uzak durmak",
+          "Uzman ve aile desteği"
+        ]
+      },
+      "say": "Uyuşturucu, alkol, sigara, kumar ve teknoloji bağımlılığı insanın iradesini esir alır. Kur'an içki ve kumardan uzak durmamızı ister, Peygamberimiz de sarhoşluk veren her şeyin haram olduğunu bildirir. Bu bağımlılıklardan kurtulmanın yolu azim, kararlılık ve destek almaktır; en iyisi ise ilk adımı hiç atmamaktır."
+    },
+    {
+      "type": "compare",
+      "title": "Sağlık ve tıp meseleleri",
+      "left": {
+        "label": "Şartlarıyla caiz",
+        "items": [
+          "Organ nakli ve bağışı",
+          "Kan bağışı",
+          "Zorunlu otopsi",
+          "Alternatifsiz tedavide haram madde",
+          "Tedavi amaçlı estetik"
+        ]
+      },
+      "right": {
+        "label": "Caiz görülmez",
+        "items": [
+          "Ötenazi",
+          "İntihar",
+          "Kalıcı dövme",
+          "Sırf güzellik amaçlı estetik"
+        ]
+      },
+      "say": "Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu, organ nakli, kan bağışı ve zorunlu otopsiyi belirli şartlarla caiz görür. Başka çare yoksa haram maddeyle tedavi de mümkündür. Ötenazi ve intihar ise cana kasten son vermek olduğu için caiz değildir. Bu konularda genel kabulü ve şartları birlikte düşünmelisin."
+    },
+    {
+      "type": "example",
+      "title": "Korsan yazılım",
+      "q": "Ücretli bir programı izinsiz kopyalamak hangi kavramla ilgilidir?",
+      "a": "Emeği gasp ettiği için kul hakkı ihlalidir; hak sahibiyle helalleşmek gerekir.",
+      "say": "Bir yazılımı ya da kitabı izinsiz kopyalamak, onu üretenlerin emeğini almak demektir. Bu, telif hakkı ihlali olduğu kadar kul hakkı ihlalidir ve sadece tövbeyle düşmez; hak sahibinin rızası gerekir. Akran zorbalığı ve iş yerinde yıldırma da insan onurunu zedeleyen kul hakkı ihlalleridir. Çalışma hayatında da işveren ücreti zamanında ödemeli, işçi de işini dürüstçe yapmalıdır."
+    },
+    {
+      "type": "bullets",
+      "title": "En'am 151-152'den mesajlar",
+      "items": [
+        "Allah'a ortak koşma",
+        "Anne babaya iyilik et",
+        "Cana haksız yere kıyma",
+        "Yetim malını koru",
+        "Ölçü ve tartıyı tam yap",
+        "Sözde adaletli ol, ahde vefa göster"
+      ],
+      "say": "En'am suresinin yüz elli birinci ve yüz elli ikinci ayetleri adeta bir ahlak rehberidir. Allah'a ortak koşmamayı, anne babaya iyilik etmeyi, yoksulluk korkusuyla çocukları öldürmemeyi ve haksız yere cana kıymamayı emreder. Kötülüklerin açığına da gizlisine de yaklaşmamayı, yetim malını korumayı, ölçü ve tartıda adaleti, sözde doğruluğu ve verilen söze bağlılığı öğütler."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Beş temel değer: can, nesil, akıl, mal, din",
+        "Eşyada asıl olan ibahadır",
+        "Bağımlılık iradeyi ve sağlığı tehdit eder",
+        "Tıpta genel kabul ve şartlar birlikte düşünülür",
+        "Kul hakkı helalleşmeden düşmez",
+        "Fal, büyü ve ruh çağırma dinin onaylamadığı uygulamalardır"
+      ],
+      "say": "Özetleyelim. Dinî meseleler icma, zaruratıdiniye ve beş temel değer gözetilerek çözülür; gıdada asıl olan serbestliktir. Bağımlılık aklı ve sağlığı tehdit eder, tıpla ilgili konularda ise şartlara dikkat etmelisin. Kul hakkını hiçe sayma, fal, büyü ve ruh çağırma gibi dinin onaylamadığı uygulamalardan uzak dur."
+    }
+  ]
+});
+
+TYT.topic({
   "unit": "din-12-u4",
   "id": "din-tasavvuf-alevilik-bektasilik",
   "title": "Tasavvufi Yorumlar ve Alevilik-Bektaşilik",
@@ -1453,6 +2223,258 @@ TYT.topic({
         "Cem, musahiplik, düşkünlük"
       ],
       "say": "Özetleyelim: Tasavvuf ihsan ve tezkiye üzerine kuruludur ve zühd, tasavvuf, tarikatlar dönemlerinden geçmiştir. Türk tasavvuf önderlerini eserleriyle eşleştirebilmelisin. Alevilik-Bektaşilikte cem, musahiplik ve düşkünlük temel kavramlardır. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "din-12-u5",
+  "id": "din-hint-cin-dinleri",
+  "title": "Hint ve Çin Dinleri",
+  "minutes": 45,
+  "level": 2,
+  "freq": 1,
+  "summary": "Hinduizm, Budizm, Sihizm, Konfüçyanizm ve Taoizm'in ortaya çıkışını, inanç ve ahlak esaslarını, ritüel, sembol, kutsal metin ve mekânlarını aynı şablonla karşılaştırmayı öğreneceksin.",
+  "goals": [
+    "Hinduizm, Budizm, Sihizm, Konfüçyanizm ve Taoizm'in tarihini ve temel özelliklerini açıklar.",
+    "Bu dinleri kurucu, kutsal metin, kutsal mekân, sembol ve temel kavramlarına göre sınıflandırır.",
+    "Bir gezi yazısı, tablo ya da diyalogdaki ipuçlarını çözümleyerek ilgili dini belirler.",
+    "Karma-tenasüh anlayışını Yahudilik, Hristiyanlık ve İslam'daki ahiret inancıyla karşılaştırır."
+  ],
+  "outcomes": [
+    {
+      "code": "DKAB.12.5.1",
+      "text": "Hinduizm, Budizm, Sihizm, Konfüçyanizm, Taoizm dinlerinin tarihini ve temel özelliklerini özetleyebilme"
+    }
+  ],
+  "basis": "12. sınıf 5. Ünite 'Temel Kabuller': dünya genelinde farklı dinlerin var olduğu bilinir; anlatım nesnel ve betimleyicidir.",
+  "sections": [
+    {
+      "h": "Hint ve Çin Dinlerine Giriş",
+      "body": "Hint dinleri (Hinduizm, Budizm, Sihizm) Hint alt kıtasında, Çin dinleri (Konfüçyanizm, Taoizm) Çin'de doğmuştur. Her dini aynı şablonla incele: kurucusu ve ortaya çıkışı, yayıldığı bölgeler, inanç ve ahlak esasları, ritüeller, semboller, kutsal metinler ve mekânlar. Farklı inançları tanımak, onlara saygı duymanın ilk adımıdır."
+    },
+    {
+      "h": "Hinduizm: Kast, Karma ve Mokşa",
+      "body": "Hinduizm'in belirli bir kurucusu yoktur; MÖ 1500'lerden itibaren Hindistan'a gelen Arilerin Veda inançlarıyla yerli halkların inanç ve kültürlerinin uzun bir süreçte kaynaşmasıyla oluşmuştur. Bugün en çok Hindistan ve Nepal'de yaşanır.\n\n- **Karma:** Her eylem, sahibine iyi ya da kötü bir sonuç olarak döner.\n- **Tenasüh (reenkarnasyon):** Ruh, ölümden sonra karmasına göre yeni bir bedende doğar.\n- **Mokşa:** Bu döngüden kurtuluştur; Budizm'deki nirvanaya benzer ama aynı kavram değildir.\n- **Yoga:** Beden ve zihin disipliniyle kurtuluşa yaklaşma yoludur.\n- **Kast:** Toplumun doğuştan belirlenen tabakalarıdır: Brahmanlar (din adamları), Kşatriyalar (yönetici ve askerler), Vaişyalar (tüccar ve çiftçiler), Şudralar (hizmetliler). Bunların dışındakilere parya denir.\n\nKişinin kastı, önceki hayatındaki karmasının sonucu sayıldığı için evlilik ve meslek yüzyıllarca kasta göre belirlenmiştir; bugün Hindistan'da kast ayrımcılığı yasalarla yasaklanmıştır.\n\nBrahma (yaratıcı), Vişnu (koruyucu) ve Şiva (yok edici) önemli tanrılardır. Kutsal metinler Vedalar, Upanişadlar, Mahabharata ve Ramayana'dır. Puja ibadeti, Ganj'da arınma ve ölüyü yakma başlıca ritüellerdir; inek kutsal sayılır. Önemli sembolü Om, kutsal şehri Varanasi'dir."
+    },
+    {
+      "h": "Budizm: Dört Yüce Hakikat ve Nirvana",
+      "body": "Budizm, MÖ 6. yüzyıl civarında Kuzey Hindistan'da prens Siddhartha Gautama tarafından kuruldu. Hastalık, yaşlılık ve ölümle karşılaşınca ıstırabın nedenini aradı; aydınlanmaya ulaştığına inanıldığı için Buda (“aydınlanmış”) diye anıldı. Bugün Hindistan'dan çok Çin, Japonya, Tayland, Sri Lanka, Myanmar ve Tibet'te yaygındır.\n\n**Dört yüce hakikat:**\n\n1. Hayat ıstıraptır.\n2. Istırabın kaynağı arzulardır.\n3. Arzular yok edilirse ıstırap sona erer.\n4. Bunun yolu sekiz dilimli yoldur.\n\n**Sekiz dilimli yol:** Her basamak “doğru” sözüyle başlar: inanç, karar, söz, davranış, yaşayış, çaba, düşünce ve konsantrasyon (meditasyon).\n\nHedef, arzuların sönmesiyle yeniden doğuş döngüsünden kurtulmak, yani **nirvanaya** ulaşmaktır. Budizm karma ve tenasühü kabul eder, kast sistemini reddeder. Canlı öldürmemek, çalmamak, yalan söylememek ve sarhoş edici maddelerden uzak durmak temel ahlak ilkeleridir; ibadette meditasyon öne çıkar. Kutsal metin **Tripitaka** (Üç Sepet), çok katlı kule biçimindeki tapınak **pagoda**, sembol ise dharma çarkıdır."
+    },
+    {
+      "h": "Sihizm: Guru Nanak ve Khalsa",
+      "body": "Sihizm, 15. yüzyılın sonlarında Pencap bölgesinde **Guru Nanak** (1469–1539) tarafından kuruldu; Hinduizm ile İslam'ın, özellikle tasavvufun etkileşim içinde olduğu bir ortamda doğdu. **Guru**, “öğretmen, rehber” demektir. On guruluk silsileden sonra kutsal kitap **Guru Granth Sahib** ebedî guru kabul edildi. Sihler bugün en çok Hindistan'ın Pencap eyaletinde yaşar.\n\nSihler tek Tanrı'ya inanır, karma ve tenasühü kabul eder, kast ayrımını reddeder. Onuncu guru Gobind Singh'in 1699'da kurduğu **Khalsa** teşkilatının üyeleri **beş K**'yi (beş kakka) taşır: kesilmemiş saç, tarak, çelik bilezik, kısa pantolon ve kısa kılıç.\n\n- **Beş hırsız** (kötülükler): kibir, öfke, hırs, tutku, şehvet.\n- **Beş silah** (erdemler): kanaat, hayırseverlik, şefkat, iyi davranış, alçak gönüllülük.\n\nTapınaklarına gurdvara denir; en kutsal mekân Amritsar'daki **Altın Tapınak**'tır."
+    },
+    {
+      "h": "Çin Dinleri: Konfüçyanizm ve Taoizm",
+      "body": "**Konfüçyanizm**, Konfüçyüs'ün (MÖ 551–479) toplumu ahlak ve düzen üzerine kurmayı amaçlayan öğretisidir. Yüce güç **tien** (gök) ve **şangti** (yüce hükümdar) kavramlarıyla anlatılır; atalara saygı törenleri öne çıkar. İdeal insan **junzi**, yani erdemli ve olgun insandır.\n\n- **Beş erdem:** insanseverlik (ren), doğruluk (yi), adaba uygunluk (li), bilgelik (zhi), güvenilirlik (xin).\n- **Beş insani ilişki:** yönetici-yönetilen, baba-oğul, karı-koca, ağabey-kardeş, arkadaş-arkadaş.\n\nKutsal metinleri Beş Klasik ve Dört Kitap'tır; törenler Konfüçyüs tapınaklarında yapılır.\n\n**Taoizm**'in kurucusu sayılan Lao Tzu'nun kutsal metni **Tao Te Ching**'dir. **Tao**, “yol” demektir ve evrendeki doğal düzeni anlatır. **Yin-yang**, karanlık-aydınlık gibi zıtların birbirini tamamlayarak denge kurmasıdır ve Taoizm'in sembolüdür. **Wu-wei**, doğal akışı zorlamadan yaşamaktır. Taoizm'de üç insani özellik (üç hazine) şefkat, ölçülülük ve alçak gönüllülüktür. Kutsal mekânları Taoist tapınaklarıdır; meditasyon ve nefes çalışmaları önemlidir. İki din de başta Çin olmak üzere Doğu Asya'da yaygındır."
+    },
+    {
+      "h": "Karma-Tenasüh ve Ahiret İnancı",
+      "body": "- **Karma-tenasüh:** Ruh ölümden sonra yeni bir bedende doğar; dünya hayatı defalarca yaşanır; eylemin karşılığı sonraki hayatlarda alınır; hedef döngüden kurtuluştur.\n- **Ahiret inancı (Yahudilik, Hristiyanlık, İslam):** Dünya hayatı bir kez yaşanır; ölümden sonra diriliş ve hesap vardır; eylemin karşılığı ahirette verilir.\n\nOrtak nokta, iki anlayışta da iyilik ve kötülüğün karşılıksız kalmaması, yani insanın ahlaki sorumluluğudur. İslam, ruhun başka bir bedene geçtiği tenasüh inancını kabul etmez.\n\n> TYT'de nasıl sorulur? Bir metindeki ipucunu (pagoda, Altın Tapınak, Ganj, yin-yang) doğru dine bağlaman istenir."
+    }
+  ],
+  "keyPoints": [
+    "Hinduizm'in belirli bir kurucusu yoktur; Ari ve yerli inançların uzun süreçte kaynaşmasıyla oluşmuştur. Kutsal metinleri Vedalar ve Upanişadlardır.",
+    "Karma: eylemin karşılığı; tenasüh (reenkarnasyon): ruhun yeni bir bedende doğması; mokşa (Hinduizm) ve nirvana (Budizm): döngüden kurtuluş.",
+    "Kast sistemi: Brahmanlar, Kşatriyalar, Vaişyalar, Şudralar; bunların dışındakiler parya. Budizm ve Sihizm kast ayrımını reddeder.",
+    "Budizm: kurucusu Siddhartha Gautama (Buda); dört yüce hakikat ve sekiz dilimli yol; kutsal metin Tripitaka; tapınak pagoda.",
+    "Sihizm: kurucusu Guru Nanak; tek Tanrı inancıyla karma ve tenasühü birlikte kabul eder; kutsal kitap Guru Granth Sahib; en kutsal mekân Amritsar'daki Altın Tapınak.",
+    "Khalsa (1699, Guru Gobind Singh) üyeleri beş K'yi taşır: kesilmemiş saç, tarak, çelik bilezik, kısa pantolon, kısa kılıç.",
+    "Konfüçyanizm: tien (gök), şangti (yüce hükümdar), junzi (erdemli insan); beş erdem ve beş insani ilişki; Beş Klasik ve Dört Kitap.",
+    "Taoizm: kurucusu sayılan Lao Tzu, kutsal metin Tao Te Ching; tao (yol), yin-yang (zıtların dengesi), wu-wei (zorlamadan yaşamak).",
+    "Karma-tenasühte hayat defalarca yaşanır; Yahudilik, Hristiyanlık ve İslam'da hayat bir kez yaşanır ve karşılık ahirette verilir."
+  ],
+  "pitfalls": [
+    "Mokşa ile nirvanayı tamamen aynı sanma: İkisi de doğum-ölüm döngüsünden kurtuluşu anlatır ama mokşa Hinduizm'in, nirvana Budizm'in kavramıdır.",
+    "Tek tanrılı her dinin tenasühü reddettiğini düşünme: Sihizm tek Tanrı'ya inanır ama karma ve tenasühü kabul eder.",
+    "Pagodayı Hinduizm'e, Altın Tapınak'ı Budizm'e bağlama: Pagoda Budist tapınağıdır, Altın Tapınak ise Sihizm'in en kutsal mekânıdır.",
+    "Budizm'in doğduğu yer ile bugün yaygın olduğu yerleri karıştırma: Hindistan'da doğdu ama bugün daha çok Doğu ve Güneydoğu Asya'da yaşanır.",
+    "Konfüçyanizm ve Taoizm kavramlarını karıştırma: Junzi, tien, beş erdem ve beş insani ilişki Konfüçyanizm'e; tao, yin-yang ve wu-wei Taoizm'e aittir.",
+    "Sihizm'deki beş hırsız ile beş silahı karıştırma: Kibir ve öfke hırsız, kanaat ve şefkat silahtır."
+  ],
+  "examples": [
+    {
+      "q": "Bir gezgin notlarına şunları yazmış: “Sabah Amritsar'daki altın kaplı tapınağı ziyaret ettim. Herkes, hangi tabakadan geldiğine bakılmadan ortak mutfakta yan yana yemek yiyordu. Ziyaretçilerin bir kısmının hiç kesilmemiş saçlarını türbanla örttüğünü ve bileklerinde çelik bilezik taşıdığını gördüm.” Gezginin ziyaret ettiği mekân hangi dine aittir? Metinde bu dinin hangi özellikleri yansıtılmıştır?",
+      "a": "1. İpuçlarını ayıkla: Amritsar, altın kaplı tapınak, ortak mutfak, kesilmemiş saç, çelik bilezik.\n2. Mekânı belirle: Amritsar'daki Altın Tapınak, Sihizm'in en kutsal mekânıdır.\n3. Sembollerle doğrula: Kesilmemiş saç ve çelik bilezik, Khalsa üyelerinin taşıdığı beş K'den ikisidir.\n4. İnanç ilkesini bul: Herkesin tabakasına bakılmadan birlikte yemek yemesi, Sihizm'in kast ayrımını reddetmesini yansıtır.\n\nSonuç: Mekân Sihizm'e aittir; metinde beş K ve kast ayrımına karşı çıkış yansıtılmıştır."
+    },
+    {
+      "q": "Hindistan'da geçen bir romanda, din adamı ailesinden gelen bir genç ile tüccar ailesinden gelen bir gencin evlenmesine iki aile de karşı çıkar. Aile büyükleri “Herkes doğduğu tabakada kalmalı, bu önceki hayatlarımızın sonucudur.” der. Bu tutum hangi kavramlarla açıklanır? Budizm ve Sihizm bu konuda nasıl bir tavır alır?",
+      "a": "1. İpucunu bul: “Doğduğu tabakada kalmak” ifadesi, toplumu doğuştan tabakalara ayıran kast sistemini gösterir.\n2. Tabakaları belirle: Din adamı ailesi Brahman, tüccar ailesi Vaişya kastındandır.\n3. Gerekçeyi açıkla: “Önceki hayatlarımızın sonucu” ifadesi karma ve tenasüh inancına dayanır; kişinin kastı geçmiş hayatındaki eylemlerinin sonucu sayılır.\n4. Karşılaştır: Budizm ve Sihizm karma ile tenasühü kabul etse de kast sistemini reddeder.\n\nSonuç: Tutum, Hinduizm'deki kast sistemi ile karma-tenasüh inancıyla açıklanır; Budizm ve Sihizm kast ayrımına karşıdır."
+    },
+    {
+      "q": "Şu kavramları ait oldukları dinlerle eşleştir: tien, Tao Te Ching, Tripitaka, yoga, gurdvara.",
+      "a": "1. Her kavramın türünü belirle: inanç kavramı mı, kutsal metin mi, mekân mı?\n2. Tien (gök, yüce güç): Konfüçyanizm.\n3. Tao Te Ching (Lao Tzu'ya dayandırılan kutsal metin): Taoizm.\n4. Tripitaka (Üç Sepet): Budizm.\n5. Yoga (beden ve zihin disipliniyle kurtuluşa yaklaşma yolu): Hinduizm.\n6. Gurdvara (Sih tapınağı): Sihizm.\n\nSonuç: Beş kavram beş farklı dine aittir. Kavramı şablondaki yerine koymak eşleştirmeyi kolaylaştırır."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir gezi bloğunda şu satırlar yer alıyor: “Çok katlı, kule biçimindeki tapınağın önünde turuncu giysili keşişler meditasyon yapıyordu. Rehberimiz, burada okunan kutsal metnin Tripitaka olduğunu, bu dinin kurucusunun da bir prensken sarayını terk ettiğini anlattı.” Blog yazarının ziyaret ettiği mekân hangi dine aittir?",
+      "choices": [
+        "Hinduizm",
+        "Sihizm",
+        "Budizm",
+        "Taoizm",
+        "Konfüçyanizm"
+      ],
+      "answer": 2,
+      "why": "Çok katlı, kule biçimindeki tapınak pagodadır. Tripitaka (Üç Sepet) Budizm'in kutsal metnidir; sarayını terk eden prens de Budizm'in kurucusu Siddhartha Gautama'dır (Buda). Sihizm'in kutsal metni Guru Granth Sahib, Taoizm'inki Tao Te Ching, Hinduizm'inki Vedalardır."
+    },
+    {
+      "q": "Bir öğrenci, kavramları dinlere göre sınıflandırmak için şu tabloyu hazırlamıştır:\n\n| Din | Kavramlar |\n| --- | --- |\n| Hinduizm | kast, mokşa, Vedalar |\n| Budizm | nirvana, Tripitaka, pagoda |\n| Sihizm | Khalsa, beş K, Guru Granth Sahib |\n| Konfüçyanizm | junzi, tien, wu-wei |\n| Taoizm | tao, yin-yang, Tao Te Ching |\n\nTabloda yanlış satıra yazılmış kavram hangisidir?",
+      "choices": [
+        "wu-wei",
+        "mokşa",
+        "pagoda",
+        "Khalsa",
+        "yin-yang"
+      ],
+      "answer": 0,
+      "why": "Wu-wei, doğal akışı zorlamadan yaşamayı anlatan bir Taoizm kavramıdır; Konfüçyanizm satırında olmamalıdır. Mokşa Hinduizm'e, pagoda Budizm'e, Khalsa Sihizm'e, yin-yang Taoizm'e doğru yerleştirilmiştir."
+    },
+    {
+      "q": "İki arkadaş arasında şu konuşma geçiyor:\n\nDeniz: “Bu hayatta yaptıklarımız, öldükten sonra hangi bedende ve hangi şartlarda yeniden doğacağımızı belirler.”\n\nEce: “İnsan dünyaya yalnızca bir kez gelir; öldükten sonra diriltilir ve yaptıklarının hesabını verir.”\n\nBu konuşmaya göre aşağıdakilerden hangisi söylenebilir?",
+      "choices": [
+        "Deniz'in görüşü, İslam'daki ahiret inancıyla örtüşür.",
+        "Ece'nin görüşü, karma-tenasüh anlayışını yansıtır.",
+        "Deniz'e göre dünya hayatı yalnızca bir kez yaşanır.",
+        "Ece'nin görüşü, Budizm'deki nirvana anlayışının bir örneğidir.",
+        "İki görüş de yapılan eylemlerin karşılıksız kalmayacağını kabul eder."
+      ],
+      "answer": 4,
+      "why": "Deniz karma-tenasüh anlayışını, Ece ise Yahudilik, Hristiyanlık ve İslam'daki ahiret inancını dile getirir. Biri karşılığı yeni bir doğumda, diğeri ahirette görse de iki görüşte de eylemler karşılıksız kalmaz. Diğer seçenekler görüşleri yanlış inanç anlayışına bağlar."
+    },
+    {
+      "q": "Bir Sih öğretmen, öğrencilerine şöyle der: “İnsanın içinde onu doğru yoldan çıkaran beş hırsız vardır. Bu hırsızlara karşı beş silahla donanmalısınız.” Öğretmenin “beş silah” olarak sayacağı özellikler arasında aşağıdakilerden hangisi yer almaz?",
+      "choices": [
+        "Kanaat",
+        "Öfke",
+        "Şefkat",
+        "Hayırseverlik",
+        "Alçak gönüllülük"
+      ],
+      "answer": 1,
+      "why": "Öfke, beş silahtan değil beş hırsızdan biridir. Sihizm'de beş hırsız kibir, öfke, hırs, tutku ve şehvet; beş silah ise kanaat, hayırseverlik, şefkat, iyi davranış ve alçak gönüllülüktür."
+    },
+    {
+      "q": "Çin'de yaşayan bir dede, torunlarına şu öğütleri verir: “Atalarını an ve büyüklerine saygı göster. Yöneticine bağlı ol, arkadaşına güven ver. İnsanlara iyilikle ve görgü kurallarına uygun davran.” Bu öğütler en çok aşağıdakilerden hangisiyle ilişkilidir?",
+      "choices": [
+        "Taoizm'deki wu-wei anlayışı",
+        "Budizm'deki sekiz dilimli yol",
+        "Hinduizm'deki kast sistemi",
+        "Konfüçyanizm'deki beş erdem ve beş insani ilişki",
+        "Sihizm'deki Khalsa teşkilatı"
+      ],
+      "answer": 3,
+      "why": "Atalara saygı, yönetici-yönetilen ve arkadaş ilişkileri ile insanseverlik (ren), güvenilirlik (xin) ve adaba uygunluk (li) Konfüçyanizm'in beş erdem ve beş insani ilişki öğretisini yansıtır. Wu-wei doğal akışa uyumu, sekiz dilimli yol ıstıraptan kurtuluşu, kast sistemi doğuştan tabakalaşmayı, Khalsa ise Sih teşkilatını anlatır."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Hint ve Çin Dinleri",
+      "subtitle": "Hinduizm, Budizm, Sihizm, Konfüçyanizm, Taoizm",
+      "say": "Merhaba! Bu derste Hint alt kıtasında ve Çin'de doğan beş dini tanıyacaksın: Hinduizm, Budizm, Sihizm, Konfüçyanizm ve Taoizm. Her dini aynı sırayla inceleyeceğiz: kurucusu, yayıldığı yerler, inanç ve ahlak esasları, ritüelleri, sembolleri, kutsal metinleri ve mekânları. Farklı inançları tanımak, onları anlamanın ve saygı duymanın ilk adımıdır."
+    },
+    {
+      "type": "bullets",
+      "title": "Hinduizm: Temel Kavramlar",
+      "items": [
+        "Kurucusu yok, uzun süreçte oluştu",
+        "Karma: her eylemin bir karşılığı var",
+        "Tenasüh: ruhun yeni bedende doğması",
+        "Mokşa: döngüden kurtuluş",
+        "Kast: Brahman, Kşatriya, Vaişya, Şudra",
+        "Vedalar, Ganj, Varanasi, Om"
+      ],
+      "say": "Hinduizm'in belirli bir kurucusu yok; Ari kavimlerinin inançlarıyla yerli halkların inançları yüzyıllar içinde kaynaşmış. Karma, her eylemin sahibine bir sonuç olarak dönmesidir ve ruh bu karmaya göre yeni bir bedende doğar; buna tenasüh ya da reenkarnasyon denir. Döngüden kurtuluşa mokşa denir. Kast sistemi ise toplumu doğuştan dört tabakaya ayırır."
+    },
+    {
+      "type": "steps",
+      "title": "Budizm: Dört Yüce Hakikat",
+      "items": [
+        "Hayat ıstıraptır",
+        "Istırabın kaynağı arzulardır",
+        "Arzu biterse ıstırap biter",
+        "Yol: sekiz dilimli yol"
+      ],
+      "say": "Budizm'i prens Siddhartha Gautama kurdu; aydınlandığına inanıldığı için ona Buda denir. Öğretinin kalbi dört yüce hakikattir: hayat ıstıraptır, ıstırabın kaynağı arzulardır, arzu biterse ıstırap da biter ve bunun yolu sekiz dilimli yoldur. Hedef, nirvanaya ulaşmaktır. Kutsal metin Tripitaka, kule biçimli tapınaklar ise pagoda adını taşır."
+    },
+    {
+      "type": "bullets",
+      "title": "Sihizm: Guru Nanak ve Khalsa",
+      "items": [
+        "Kurucu: Guru Nanak, Pencap",
+        "Tek Tanrı, karma ve tenasüh",
+        "Kast ayrımına karşı çıkış",
+        "Khalsa ve beş K",
+        "Beş hırsıza karşı beş silah",
+        "Guru Granth Sahib ve Altın Tapınak"
+      ],
+      "say": "Sihizm'i on beşinci yüzyılın sonlarında Guru Nanak kurdu. Sihler tek Tanrı'ya inanır, karma ve tenasühü kabul eder, kast ayrımını reddeder. Khalsa teşkilatının üyeleri beş kakka denen işaretleri taşır. Kibir, öfke, hırs, tutku ve şehvet beş hırsızdır; bunlara karşı kanaat, hayırseverlik, şefkat, iyi davranış ve alçak gönüllülük silah olur."
+    },
+    {
+      "type": "compare",
+      "title": "Çin Dinleri",
+      "left": {
+        "label": "Konfüçyanizm",
+        "items": [
+          "Kurucu: Konfüçyüs",
+          "Tien, şangti, junzi",
+          "Beş erdem",
+          "Beş insani ilişki"
+        ]
+      },
+      "right": {
+        "label": "Taoizm",
+        "items": [
+          "Lao Tzu, Tao Te Ching",
+          "Tao: yol, doğal düzen",
+          "Yin-yang: zıtların dengesi",
+          "Wu-wei: zorlamadan yaşamak"
+        ]
+      },
+      "say": "Şimdi Çin'in iki büyük öğretisini yan yana koyalım. Konfüçyanizm toplum düzenine ve ahlaka odaklanır; erdemli insan junzi, beş erdem ve beş insani ilişki onun anahtarlarıdır. Taoizm ise doğayla uyumu öne çıkarır: tao yol demektir, yin ve yang zıtların dengesidir, wu wei de akışı zorlamadan yaşamaktır."
+    },
+    {
+      "type": "compare",
+      "title": "Tenasüh ve Ahiret",
+      "left": {
+        "label": "Karma-tenasüh",
+        "items": [
+          "Hayat defalarca yaşanır",
+          "Karşılık sonraki hayatlarda",
+          "Hedef: döngüden kurtuluş"
+        ]
+      },
+      "right": {
+        "label": "Ahiret inancı",
+        "items": [
+          "Hayat bir kez yaşanır",
+          "Ölümden sonra diriliş ve hesap",
+          "Karşılık ahirette"
+        ]
+      },
+      "say": "Karma ve tenasüh anlayışında ruh tekrar tekrar doğar, eylemlerin karşılığı da sonraki hayatlarda alınır. Yahudilik, Hristiyanlık ve İslam'da ise insan dünyaya bir kez gelir, ölümden sonra diriltilir ve hesap verir. İki anlayışta da yapılan iyilik ve kötülük karşılıksız kalmaz."
+    },
+    {
+      "type": "example",
+      "title": "Gezi Yazısından Dini Bul",
+      "q": "Amritsar, altın kaplı tapınak, ortak mutfak, kesilmemiş saç. Bu ipuçları hangi dini gösterir?",
+      "a": "Altın Tapınak ve beş K ipuçlarıyla Sihizm.",
+      "say": "Sınavda sık görülen bir soru tipine bakalım. Bir gezgin, Amritsar'da altın kaplı bir tapınağı, herkesin birlikte yemek yediği ortak mutfağı ve saçlarını hiç kesmeyen insanları anlatıyor. Altın Tapınak, kast gözetmeyen ortak sofra ve kesilmemiş saç ipuçları bizi doğrudan Sihizm'e götürür."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Hinduizm: kast, karma, tenasüh, mokşa, yoga",
+        "Budizm: Buda, nirvana, Tripitaka, pagoda",
+        "Sihizm: Guru Nanak, Khalsa, Altın Tapınak",
+        "Konfüçyanizm: tien, junzi, beş erdem",
+        "Taoizm: tao, yin-yang, wu-wei"
+      ],
+      "say": "Özetleyelim. Hinduizm'de kast, karma, tenasüh ve mokşa; Budizm'de Buda, nirvana, Tripitaka ve pagoda; Sihizm'de Guru Nanak, Khalsa ve Altın Tapınak öne çıkar. Konfüçyanizm ahlak ve toplum düzenini, Taoizm ise doğayla uyumu anlatır. Her dini kendi kavramlarıyla tanı ve farklı inançlara saygıyla yaklaş."
     }
   ]
 });
