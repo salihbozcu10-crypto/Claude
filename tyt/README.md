@@ -21,14 +21,14 @@ Bitiş tahmini, planlayıcının gelecekteki günleri tek tek simüle etmesiyle 
 
 ## Kapsam
 
-| Alan | Ders | Konu |
-| --- | --- | --- |
-| Türkçe | Türkçe (anlam bilgisi, dil bilgisi) | 27 |
-| Temel Matematik | Matematik (sayılar, problemler, veri ve olasılık) | 30 |
-| Temel Matematik | Geometri | 15 |
-| Fen Bilimleri | Fizik / Kimya / Biyoloji | 13 / 10 / 14 |
-| Sosyal Bilimler | Tarih / Coğrafya / Felsefe / Din Kültürü | 17 / 14 / 10 / 10 |
-| **Toplam** | | **160** |
+| Alan | Ders | Konu | Karşılanan Maarif öğrenme çıktısı |
+| --- | --- | --- | --- |
+| Türkçe | Türkçe (okuma, anlam, metin, dil bilgisi) | 29 | Her konu TDE becerilerine bağlı |
+| Temel Matematik | Matematik (sayılar, cebir, veri, olasılık, algoritma) | 40 | 41 / 41 (geometri dahil) |
+| Temel Matematik | Geometri | 15 | |
+| Fen Bilimleri | Fizik / Kimya / Biyoloji | 10 / 16 / 16 | 26 / 46 (kalan 7 konu yazılıyor) · 44 / 44 · 33 / 33 |
+| Sosyal Bilimler | Tarih / Coğrafya / Felsefe / Din Kültürü | 20 / 22 / 17 / 20 | 48 / 48 · 37 / 37 · 22 / 22 · 73 / 73 |
+| **Toplam** | | **205** | |
 
 ## Çalıştırma
 
