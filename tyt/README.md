@@ -28,7 +28,7 @@ Bitiş tahmini, planlayıcının gelecekteki günleri tek tek simüle etmesiyle 
 | Temel Matematik | Geometri | 15 | |
 | Fen Bilimleri | Fizik / Kimya / Biyoloji | 17 / 16 / 16 | 46 / 46 · 44 / 44 · 33 / 33 |
 | Sosyal Bilimler | Tarih / Coğrafya / Felsefe / Din Kültürü | 20 / 22 / 17 / 20 | 48 / 48 · 37 / 37 · 22 / 22 · 73 / 73 |
-| **Toplam** | | **215** | 304 / 304 (Türkçe hariç) |
+| **Toplam** | | **215** | 344 / 344 (Türkçe hariç) |
 
 ## Çalıştırma
 
