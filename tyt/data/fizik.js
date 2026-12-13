@@ -239,6 +239,252 @@ TYT.topic({
 
 TYT.topic({
   "unit": "fiz-9-u2",
+  "id": "fiz-nicelikler-vektorler",
+  "title": "Temel-Türetilmiş ve Skaler-Vektörel Nicelikler, Vektörler",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Nicelikleri temel-türetilmiş ve skaler-vektörel olarak sınıflandırmayı, aynı doğrultudaki vektörleri yorumlamayı, vektörleri uç uca ekleme ve paralelkenar yöntemiyle toplamayı ve kareli düzlemde bileşenlerine ayırmayı öğreneceksin.",
+  "goals": [
+    "Birimleri SI'da verilen nicelikleri temel ve türetilmiş olarak sınıflandırır, türetilmiş birimleri temel birimlerle ifade eder.",
+    "Skaler ve vektörel niceliklerin benzerliklerini ve farklılıklarını karşılaştırır.",
+    "Aynı doğrultudaki vektörlerin yön ve büyüklüklerinden eşit, zıt ve gerçek sayıyla çarpılmış vektörlere ilişkin çıkarım yapar.",
+    "Uç uca ekleme ve paralelkenar yöntemleriyle bileşkeyi bulur, bileşkenin alabileceği değerler için genelleme yapar.",
+    "Kareli düzlemde vektörleri dik bileşenlerine ayırarak bileşke hesaplar."
+  ],
+  "outcomes": [
+    {
+      "code": "FİZ.9.2.1",
+      "text": "Birimleri SI birim sisteminde verilen temel ve türetilmiş nicelikleri sınıflandırabilme"
+    },
+    {
+      "code": "FİZ.9.2.2",
+      "text": "Skaler ve vektörel nicelikleri karşılaştırabilme"
+    },
+    {
+      "code": "FİZ.9.2.3",
+      "text": "Aynı doğrultu üzerinde yer alan farklı vektörlerin yön ve büyüklüklerine yönelik bilimsel çıkarım yapabilme"
+    },
+    {
+      "code": "FİZ.9.2.4",
+      "text": "Vektörlerin toplanmasında kullanılan uç uca ekleme ve paralelkenar yöntemi ile bileşenlerine ayırma işlemine ilişkin tümevarımsal akıl yürütebilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Temel ve türetilmiş nicelikler",
+      "body": "Fizikte ölçülebilen ve sayıyla ifade edilebilen özelliklere **nicelik** denir (büyüklük olarak da bilinir). Başka niceliklere başvurmadan tanımlanan niceliklere **temel nicelik** denir. SI'da yedi temel nicelik vardır:\n\n| Temel nicelik | SI birimi (sembol) |\n| --- | --- |\n| Uzunluk | metre (m) |\n| Kütle | kilogram (kg) |\n| Zaman | saniye (s) |\n| Elektrik akımı | amper (A) |\n| Sıcaklık | kelvin (K) |\n| Madde miktarı | mol (mol) |\n| Işık şiddeti | kandela (cd) |\n\nTemel niceliklerin çarpılması ya da bölünmesiyle elde edilen niceliklere **türetilmiş nicelik** denir; birimleri de temel birimlerden türetilir:\n\n- Hız: yer değiştirme / zaman ⇒ m/s\n- İvme: hız değişimi / zaman ⇒ m/s²\n- Kuvvet: kütle · ivme ⇒ `N = kg·m/s²`\n- Basınç: kuvvet / yüzey alanı ⇒ `Pa = N/m² = kg/(m·s²)`\n- İş ve enerji: kuvvet · yol ⇒ `J = N·m = kg·m²/s²`\n\n> İpucu: Birim analizi sorusunda birimi temel birimlere aç; kg·m²/s² görürsen karşında bir enerji birimi vardır."
+    },
+    {
+      "h": "Skaler ve vektörel nicelikler",
+      "body": "Yalnızca sayı ve birimle tam anlatılabilen niceliklere **skaler**, bunlara ek olarak **doğrultu ve yön** de gereken niceliklere **vektörel** nicelik denir.\n\n| Özellik | Skaler | Vektörel |\n| --- | --- | --- |\n| Tanım için | sayı ve birim | sayı, birim, doğrultu ve yön |\n| Örnekler | kütle, zaman, sıcaklık, sürat, enerji | yer değiştirme, hız, ivme, kuvvet, ağırlık |\n| Toplama | sayılar gibi toplanır | yön dikkate alınarak toplanır |\n\n**Benzerlikler:** İkisi de ölçülebilir, sayısal değeri ve birimi vardır; aynı birimi bile paylaşabilirler (sürat ve hız: m/s).\n\n> Dikkat: Temel-türetilmiş ayrımı ile skaler-vektörel ayrımı birbirinden bağımsızdır; hız da sürat de türetilmiştir.\n\nSık karıştırılan çiftler:\n\n- **Alınan yol** (skaler) izlenen yolun toplam uzunluğudur; **yer değiştirme** (vektörel) ilk konumdan son konuma çizilen oktur. Pistte tam tur atan koşucunun yer değiştirmesi sıfırdır.\n- **Sürat** (skaler) alınan yolun, **hız** (vektörel) yer değiştirmenin zamana oranıdır.\n- **Kütle** (temel, skaler, kg) cismin bulunduğu yere göre değişmez; **ağırlık** (türetilmiş, vektörel, N) Dünya'nın cisme uyguladığı çekim kuvvetidir."
+    },
+    {
+      "h": "Aynı doğrultudaki vektörler",
+      "body": "Vektörü bir okla çizersin: okun uzunluğu **büyüklüğü**, üzerinde durduğu doğru **doğrultuyu**, ucu **yönü** gösterir. Kareli düzlemde bir kare kenarını 1 birim kabul edersin.\n\n- **Eşit vektörler:** Büyüklük, doğrultu ve yön aynıdır; başlangıç noktaları farklı olabilir.\n- **Zıt vektör:** Büyüklük ve doğrultu aynı, yön terstir. A'nın zıttı −A ile gösterilir.\n- **Gerçek sayıyla çarpma:** k·A vektörünün büyüklüğü |k| ile çarpılır, doğrultusu değişmez. k > 0 ise yön korunur, **k < 0 ise yön ters döner.**\n\nÖrneğin A = 2 birim doğu ise 3A = 6 birim doğu, −2A = 4 birim batı, (1/2)A = 1 birim doğudur."
+    },
+    {
+      "h": "Vektörlerin toplanması ve bileşke",
+      "body": "Birden çok vektörün etkisini tek başına gösteren vektöre **bileşke vektör** (R) denir.\n\n1. **Uç uca ekleme:** Her vektörün başlangıcını bir öncekinin ucuna koyarsın. İlk vektörün başlangıcından son vektörün ucuna çizilen ok bileşkedir. Sıra sonucu değiştirmez; vektörler kapalı bir şekil oluşturursa R = 0 olur.\n2. **Paralelkenar yöntemi:** İki vektörü başlangıç noktaları çakışacak biçimde çizer, paralelkenarı tamamlarsın. Ortak başlangıç noktasından çıkan köşegen bileşkedir.\n\nBüyüklükleri A ve B olan iki vektör için:\n\n- Aynı yönlü: R = A + B (en büyük değer).\n- Zıt yönlü: R = |A − B|, yönü büyük vektörünkidir (en küçük değer).\n- Dik: R² = A² + B². 3 ve 4 birimlik dik vektörlerin bileşkesi 5 birimdir.\n\n**Genelleme:** `|A − B| ≤ R ≤ A + B`. Aradaki açı büyüdükçe bileşke küçülür. 6 N ve 8 N'luk iki kuvvetin bileşkesi 2 N ile 14 N arasında olmalıdır."
+    },
+    {
+      "h": "Bileşenlerine ayırma ve kareli düzlem",
+      "body": "Dik koordinat sisteminde her vektör, x ekseni boyunca bir **yatay bileşen** ile y ekseni boyunca bir **düşey bileşenin** toplamıdır. Kareli düzlemde bileşenleri, başlangıçtan uca yatayda ve düşeyde kaç kare gidildiğini sayarak bulursun.\n\nÇok vektörlü sorularda:\n\n1. Her vektörü bileşenlerine ayır (doğu ve kuzey +, batı ve güney −).\n2. Yatay bileşenleri kendi arasında, düşey bileşenleri kendi arasında topla.\n3. Kalan dik bileşenlerden bileşkeyi bul.\n\nÖrneğin K = 2 birim doğu + 1 birim kuzey, L = 1 birim doğu + 3 birim kuzey ise yatayda 3, düşeyde 4 birim kalır; bileşke √(3² + 4²) = 5 birimdir.\n\n> TYT'de kareli düzlemde 3–4 vektör verilip bileşke sorulur; bileşenlere ayırmak en hızlı yoldur."
+    }
+  ],
+  "keyPoints": [
+    "SI'da yedi temel nicelik vardır: uzunluk (m), kütle (kg), zaman (s), elektrik akımı (A), sıcaklık (K), madde miktarı (mol), ışık şiddeti (cd).",
+    "Türetilmiş birimler temel birimlerden elde edilir: hız m/s, ivme m/s², N = kg·m/s², Pa = N/m², J = N·m = kg·m²/s².",
+    "Skaler nicelik sayı ve birimle; vektörel nicelik sayı, birim, doğrultu ve yönle tam tanımlanır.",
+    "Alınan yol ve sürat skaler; yer değiştirme ve hız vektöreldir. Kütle temel ve skaler, ağırlık türetilmiş ve vektöreldir.",
+    "Eşit vektörlerin büyüklüğü, doğrultusu ve yönü aynıdır; zıt vektörün yalnızca yönü terstir.",
+    "k·A vektöründe büyüklük |k| ile çarpılır; k negatifse yön ters döner, doğrultu değişmez.",
+    "İki vektörün bileşkesi |A − B| ≤ R ≤ A + B aralığındadır; aynı yönlüde en büyük, zıt yönlüde en küçüktür.",
+    "Dik vektörlerde R² = A² + B²; 3-4-5, 6-8-10 ve 5-12-13 üçlülerini tanı.",
+    "Çok vektörlü sorularda vektörleri yatay ve düşey bileşenlerine ayırıp ayrı ayrı topla."
+  ],
+  "pitfalls": [
+    "İki sınıflandırmayı karıştırmak: hız türetilmiş ve vektörel, sürat türetilmiş ve skalerdir; ikisi de m/s ile ölçülür.",
+    "Sıcaklığı türetilmiş, hacmi temel sanmak: sıcaklık (K) temel niceliktir; alan (m²) ve hacim (m³) tek bir temel birim içerse de türetilmiştir.",
+    "Başlangıç noktasına dönen cismin yer değiştirmesini alınan yola eşit sanmak; böyle bir cismin yer değiştirmesi sıfırdır.",
+    "Negatif bir sayıyla çarpılan vektörün doğrultusunun da değiştiğini düşünmek: yalnızca yön ters döner, doğrultu aynı kalır.",
+    "Bileşkeyi her zaman büyüklüklerin toplamı sanmak: 3 ve 4 birimlik iki vektörün bileşkesi 1 ile 7 birim arasında olabilir; diklerse 5 birimdir.",
+    "Kareli düzlemde bileşenleri yönlerine bakmadan toplamak; doğu-batı ve kuzey-güney gibi zıt yönlü bileşenler birbirinden çıkarılır."
+  ],
+  "examples": [
+    {
+      "q": "Bir ders kitabında bir niceliğin SI birimi temel birimlerle kg/(m·s²) olarak veriliyor. Bu nicelik hangisidir? Temel mi, türetilmiş mi; skaler mi, vektörel mi?",
+      "a": "1. Kuvvetin birimini hatırla: `N = kg·m/s²`.\n2. Verilen birimi kuvvet birimine benzet: kg/(m·s²) = (kg·m/s²) / m² = N/m².\n3. N/m², kuvvetin yüzey alanına bölünmesidir; bu **basınç** birimidir (pascal, Pa).\n4. Birimi temel birimlerin çarpılıp bölünmesiyle elde edildiği için basınç **türetilmiş** niceliktir.\n5. Basınç yalnızca sayı ve birimle ifade edilir, yönü yoktur; **skaler** niceliktir.\n\nSonuç: Nicelik basınçtır; türetilmiş ve skalerdir."
+    },
+    {
+      "q": "Bir dron (insansız hava aracı) kalkış noktasından önce 10 m doğuya, ardından 8 m kuzeye, en son 4 m batıya uçuyor. Dronun aldığı yolu ve yer değiştirmesinin büyüklüğünü bul.",
+      "a": "1. Alınan yol skalerdir, uzunluklar doğrudan toplanır: 10 + 8 + 4 = 22 m.\n2. Yer değiştirme için hareketleri bileşenlerine ayır. Yatay: 10 m doğu ile 4 m batı zıt yönlüdür ⇒ 10 − 4 = 6 m doğu.\n3. Düşey: yalnızca 8 m kuzey vardır.\n4. 6 m doğu ile 8 m kuzey birbirine diktir: R² = 6² + 8² = 36 + 64 = 100 ⇒ R = 10 m.\n5. Yer değiştirme 10 m'dir ve doğu ile kuzey arasında bir yöndedir; alınan yol (22 m) ondan büyüktür.\n\nAklında kalsın: Yer değiştirmenin büyüklüğü alınan yoldan büyük olamaz."
+    },
+    {
+      "q": "Kareli düzlemde A vektörü 2 birim doğu + 1 birim kuzey, B vektörü 1 birim doğu + 2 birim güney olarak veriliyor. 2A + B vektörünün büyüklüğü ve yönü nedir?",
+      "a": "1. Önce 2A'yı bul: k = 2 pozitif olduğu için yön korunur, her bileşen 2 katına çıkar ⇒ 2A = 4 birim doğu + 2 birim kuzey.\n2. Yatay bileşenleri topla: 4 birim doğu + 1 birim doğu = 5 birim doğu.\n3. Düşey bileşenleri topla: 2 birim kuzey ile 2 birim güney zıt yönlüdür ⇒ 2 − 2 = 0.\n4. Düşey bileşen sıfır olduğundan bileşke yalnızca yatay bileşenden oluşur: 2A + B = 5 birim, doğu yönünde.\n\nAklında kalsın: Bileşenleri toplarken zıt yönlüleri birbirinden çıkarırsın."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir öğretmen tahtaya bir niceliğin SI birimini temel birimler cinsinden `kg·m²/s²` olarak yazıyor. Bu nicelik ve özellikleri aşağıdakilerin hangisinde doğru verilmiştir?",
+      "choices": [
+        "Enerji; türetilmiş ve skaler",
+        "Kuvvet; türetilmiş ve vektörel",
+        "Basınç; türetilmiş ve skaler",
+        "Güç; temel ve skaler",
+        "İvme; türetilmiş ve vektörel"
+      ],
+      "answer": 0,
+      "why": "kg·m²/s² = (kg·m/s²)·m = N·m = J'dür; joule enerjinin birimidir. Enerji temel birimlerden türetildiği için türetilmiş, yönü olmadığı için skalerdir. Kuvvetin birimi kg·m/s², basıncınki kg/(m·s²), ivmeninki m/s²'dir; güç ise temel nicelik değildir ve birimi kg·m²/s³'tür."
+    },
+    {
+      "q": "Bir öğrenci yapılandırılmış gridde beş niceliği şöyle sınıflandırmıştır:\n\n| Nicelik | Temel / Türetilmiş | Skaler / Vektörel |\n| --- | --- | --- |\n| Kütle | Temel | Skaler |\n| Ağırlık | Türetilmiş | Vektörel |\n| Sıcaklık | Temel | Skaler |\n| Hacim | Türetilmiş | Skaler |\n| Sürat | Türetilmiş | Vektörel |\n\nÖğrenci tabloda yalnızca bir hata yapmıştır. Bu hatayı düzelten ifade aşağıdakilerden hangisidir?",
+      "choices": [
+        "Kütle türetilmiş bir niceliktir.",
+        "Ağırlık skaler bir niceliktir.",
+        "Sıcaklık türetilmiş bir niceliktir.",
+        "Hacim temel bir niceliktir.",
+        "Sürat skaler bir niceliktir."
+      ],
+      "answer": 4,
+      "why": "Sürat, alınan yolun zamana oranıdır; yalnızca sayı ve birimle (m/s) ifade edilir, yönü yoktur, bu yüzden skalerdir. Aynı birimi taşıyan hız ise vektöreldir. Tablodaki diğer sınıflandırmalar doğrudur: kütle ve sıcaklık temel ve skaler, ağırlık türetilmiş ve vektörel, hacim (m³) türetilmiş ve skalerdir."
+    },
+    {
+      "q": "Aynı doğrultu üzerindeki dört vektörün kareli düzlemde ölçülen büyüklükleri ve yönleri tabloya kaydedilmiştir:\n\n| Vektör | Büyüklük (birim) | Yön |\n| --- | --- | --- |\n| K | 2 | doğu |\n| L | 2 | batı |\n| M | 6 | batı |\n| N | 2 | doğu |\n\nBuna göre,\n\n- I. K ile N eşit vektörlerdir.\n- II. L, K'nin zıt vektörüdür.\n- III. M = −3L'dir.\n\nyargılarından hangileri doğrudur?",
+      "choices": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "why": "K ile N'nin büyüklüğü (2 birim), doğrultusu ve yönü (doğu) aynıdır; I doğrudur. L, K ile aynı büyüklükte ve ters yöndedir, yani L = −K'dir; II doğrudur. −3L vektörü L'nin 3 katı büyüklükte ama ters yönde, yani 6 birim doğudur. M ise 6 birim batı olduğundan M = 3L'dir; III yanlıştır."
+    },
+    {
+      "q": "Bir nehirde akıntı olmasaydı tekne 1 dakikada karşı kıyıya doğru 120 m kuzeye gidecekti. Akıntı ise aynı sürede tekneyi 50 m doğuya sürüklüyor. Buna göre teknenin bu 1 dakikadaki yer değiştirmesinin büyüklüğü kaç metredir?",
+      "choices": [
+        "70",
+        "120",
+        "130",
+        "150",
+        "170"
+      ],
+      "answer": 2,
+      "why": "Tekne 120 m kuzeye ve 50 m doğuya yer değiştirir; bu iki yer değiştirme birbirine diktir: R² = 120² + 50² = 14.400 + 2.500 = 16.900 ⇒ R = 130 m (5-12-13 üçlüsünün 10 katı). 170 m yalnızca aynı yönlü, 70 m yalnızca zıt yönlü vektörlerde bulunurdu; 120 m ise akıntının etkisini yok saymaktır."
+    },
+    {
+      "q": "Kareli düzlemde her kare kenarı 1 birimdir. Dört vektör şöyle verilmiştir:\n\n- K: 2 birim doğu + 1 birim kuzey\n- L: 3 birim doğu + 2 birim güney\n- M: 1 birim batı + 4 birim kuzey\n- N: 1 birim batı + 1 birim kuzey\n\nBuna göre K + L + M + N bileşke vektörünün büyüklüğü kaç birimdir?",
+      "choices": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "answer": 3,
+      "why": "Yatay bileşenler: 2 + 3 − 1 − 1 = 3 birim doğu. Düşey bileşenler: 1 − 2 + 4 + 1 = 4 birim kuzey. Bu iki dik bileşenden R² = 3² + 4² = 25 ⇒ R = 5 birim. 7 birim, dik bileşenleri Pisagor bağıntısı yerine doğrudan toplamaktan gelen yanlış sonuçtur."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Nicelikler ve vektörler",
+      "subtitle": "Temel-türetilmiş, skaler-vektörel ve vektörlerle işlemler",
+      "say": "Merhaba! Bu derste fizikte ölçtüğün nicelikleri iki farklı açıdan sınıflandıracaksın. Sonra yönü olan nicelikleri, yani vektörleri tanıyacak, onları toplamayı ve kareli düzlemde bileşenlerine ayırmayı öğreneceksin. Hazırsan başlayalım."
+    },
+    {
+      "type": "bullets",
+      "title": "Yedi temel nicelik",
+      "items": [
+        "Uzunluk: metre (m)",
+        "Kütle: kilogram (kg)",
+        "Zaman: saniye (s)",
+        "Elektrik akımı: amper (A)",
+        "Sıcaklık: kelvin (K)",
+        "Madde miktarı: mol; ışık şiddeti: kandela (cd)"
+      ],
+      "say": "Uluslararası Birim Sistemi'nde başka niceliklere dayanmadan tanımlanan yedi temel nicelik vardır: uzunluk, kütle, zaman, elektrik akımı, sıcaklık, madde miktarı ve ışık şiddeti. Birimleri sırasıyla metre, kilogram, saniye, amper, kelvin, mol ve kandeladır. Geri kalan bütün nicelikler bunlardan türetilir."
+    },
+    {
+      "type": "formula",
+      "title": "Türetilmiş birimler",
+      "formula": "N = kg·m/s²",
+      "note": "Pa = N/m²; J = N·m = kg·m²/s²",
+      "say": "Türetilmiş niceliklerin birimleri, temel birimlerin çarpılıp bölünmesiyle elde edilir. Hız metre bölü saniye, ivme metre bölü saniye karedir. Kuvvetin birimi newton, kilogram çarpı metre bölü saniye kareye eşittir. Basınç birimi newtonun metrekareye bölünmesiyle, enerji birimi ise newton ile metrenin çarpımıyla bulunur."
+    },
+    {
+      "type": "compare",
+      "title": "Skaler mi, vektörel mi?",
+      "left": {
+        "label": "Skaler",
+        "items": [
+          "Sayı ve birim yeter",
+          "Kütle, zaman, sıcaklık",
+          "Alınan yol, sürat",
+          "Enerji, basınç"
+        ]
+      },
+      "right": {
+        "label": "Vektörel",
+        "items": [
+          "Doğrultu ve yön de gerekir",
+          "Kuvvet, ağırlık, ivme",
+          "Yer değiştirme, hız",
+          "Okla gösterilir"
+        ]
+      },
+      "say": "Skaler nicelikler sayı ve birimle tam anlatılır, vektörel niceliklerde ise doğrultu ve yön de gerekir. En çok karıştırılan çiftlere dikkat et: alınan yol skaler, yer değiştirme vektörel; sürat skaler, hız vektörel. Kütle de skalerdir ama ağırlık bir kuvvet olduğu için vektöreldir."
+    },
+    {
+      "type": "bullets",
+      "title": "Aynı doğrultudaki vektörler",
+      "items": [
+        "Eşit vektör: büyüklük, doğrultu ve yön aynı",
+        "Zıt vektör: büyüklük aynı, yön ters",
+        "k·A: büyüklük |k| ile çarpılır",
+        "k negatifse yön ters döner, doğrultu değişmez"
+      ],
+      "say": "Büyüklüğü, doğrultusu ve yönü aynı olan vektörler eşittir. Yalnızca yönü ters olan vektöre zıt vektör denir. Bir vektörü bir sayıyla çarparsan büyüklüğü o sayının mutlak değeri kadar katlanır, doğrultusu değişmez. Sayı negatifse yön tersine döner; örneğin iki birim doğuyu eksi ikiyle çarparsan dört birim batı elde edersin."
+    },
+    {
+      "type": "steps",
+      "title": "Vektörleri toplama",
+      "items": [
+        "Vektörleri uç uca ekle",
+        "İlk başlangıçtan son uca çizilen ok: bileşke",
+        "Ya da başlangıçları birleştir, paralelkenarı tamamla",
+        "Ortak noktadan çıkan köşegen: bileşke",
+        "Her zaman |A − B| ≤ R ≤ A + B"
+      ],
+      "say": "Uç uca eklemede her vektörün başlangıcını bir öncekinin ucuna koyarsın; ilk başlangıçtan son uca çizdiğin ok bileşkedir. Paralelkenar yönteminde iki vektörü aynı noktadan çizip paralelkenarı tamamlar, köşegeni alırsın. Bileşke, aynı yönlü vektörlerde en büyük, zıt yönlülerde en küçük olur; yani iki büyüklüğün farkı ile toplamı arasında kalır."
+    },
+    {
+      "type": "example",
+      "title": "Kareli düzlemde bileşke",
+      "q": "K = 2 birim doğu + 1 birim kuzey, L = 1 birim doğu + 3 birim kuzey. K + L kaç birimdir?",
+      "a": "Yatay 3, düşey 4 birim ⇒ R = √(3² + 4²) = 5 birim",
+      "say": "Kareli düzlemde en hızlı yol, vektörleri bileşenlerine ayırmaktır. Doğu bileşenlerini toplayınca üç, kuzey bileşenlerini toplayınca dört birim buluyoruz. Bu iki dik bileşen üç, dört, beş üçgenini oluşturur, yani bileşke beş birimdir."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "SI'da yedi temel nicelik vardır",
+        "Türetilmiş birimler temel birimlerden elde edilir",
+        "Skaler: sayı ve birim; vektörel: doğrultu ve yön de",
+        "k < 0 ise vektörün yönü ters döner",
+        "|A − B| ≤ R ≤ A + B",
+        "Çok vektörde bileşenlere ayır, ayrı ayrı topla"
+      ],
+      "say": "Özetleyelim. Nicelikleri temel ve türetilmiş, ayrıca skaler ve vektörel olarak iki bağımsız biçimde sınıflandırırsın. Vektörleri uç uca ya da paralelkenar yöntemiyle toplar, kareli düzlemde bileşenlerine ayırırsın. Bileşke her zaman iki büyüklüğün farkı ile toplamı arasında kalır; şimdi mini teste geç ve kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "fiz-9-u2",
   "id": "fiz-kuvvet-newton",
   "title": "Kuvvet, Newton'un Hareket Yasaları ve Sürtünme",
   "minutes": 55,
@@ -1510,6 +1756,244 @@ TYT.topic({
         "Alınan ısı = verilen ısı"
       ],
       "say": "Özetleyelim: Isı aktarılan enerjidir, sıcaklık ise ortalama kinetik enerjinin göstergesidir. Hâl değişiminde sıcaklık sabit kalır ama iç enerji değişir. Isıl dengede alınan ısı verilen ısıya eşittir. Şimdi mini teste geç!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "fiz-9-u4",
+  "id": "fiz-isil-denge-isi-aktarimi",
+  "title": "Isıl Denge, Isı Aktarım Yolları ve Isı Yalıtımı",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Sıcak ve soğuk maddelerin ısıl dengeye nasıl ulaştığını, karışımın son sıcaklığını bulmayı, ısının iletim, konveksiyon ve ışımayla aktarılmasını ve yalıtımla enerjiyi nasıl koruyacağını öğreneceksin.",
+  "goals": [
+    "Isıl dengeye ulaşma sürecine ait verileri kaydeder ve açıklar.",
+    "Yalıtılmış sistemde alınan ve verilen ısıyı eşitleyerek karışımın son sıcaklığını hesaplar.",
+    "Isı aktarım yollarını niteliklerine göre ayrıştırır, gruplandırır ve adlandırır.",
+    "Günlük hayattaki olaylarda etkin olan ısı aktarım yolunu yorumlar.",
+    "Katılarda ısı iletim hızını etkileyen etmenlere dair çıkarım yapar ve yalıtım malzemelerini karşılaştırır."
+  ],
+  "outcomes": [
+    {
+      "code": "FİZ.9.4.4",
+      "text": "Isıl denge durumu hakkında bilimsel gözlem yapabilme"
+    },
+    {
+      "code": "FİZ.9.4.5",
+      "text": "Isı aktarım yollarını sınıflayabilme"
+    },
+    {
+      "code": "FİZ.9.4.6",
+      "text": "Günlük hayattaki deneyimlerinden yola çıkarak katı maddelerdeki ısı iletim hızını etkileyen etmenlere yönelik yansıtma yapabilme"
+    }
+  ],
+  "sections": [
+    {
+      "h": "Isıl denge",
+      "body": "Sıcaklıkları farklı iki madde temas ettiğinde **sıcak olan ısı verir, soğuk olan ısı alır**. Aktarım, sıcaklıklar eşitlenene kadar sürer; bu duruma **ısıl denge** denir.\n\nIsıl dengenin nitelikleri:\n\n- Maddelerin sıcaklıkları eşittir; aralarında net ısı aktarımı olmaz.\n- İç enerjileri eşit olmak zorunda değildir.\n- Isıca yalıtılmış sistemde `alınan ısı = verilen ısı` olur.\n- Denge sıcaklığı iki ilk sıcaklığın arasında kalır.\n\nMasada unutulan çay odaya ısı vererek soğur ve oda sıcaklığına iner. Oda da ısı alır ama ısı sığası çok büyük olduğundan sıcaklığı fark edilir ölçüde değişmez.\n\n> Gözlem: Sıcaklıkları dakikada bir ölçüp kaydedersen sıcaklık farkı azaldıkça değişimin yavaşladığını görürsün."
+    },
+    {
+      "h": "Karışımın son sıcaklığı",
+      "body": "Isıca yalıtılmış kapta, hâl değişimi olmuyorsa verilen ısıyı alınan ısıya eşitle (1: sıcak, 2: soğuk madde):\n\n`m₁ · c₁ · (T₁ − T) = m₂ · c₂ · (T − T₂)`\n\nBuradan son sıcaklık `T = (m₁c₁T₁ + m₂c₂T₂) / (m₁c₁ + m₂c₂)` bulunur. Aynı madde karışıyorsa c sadeleşir.\n\nÖrneğin 60 °C'deki 100 g su ile 20 °C'deki 300 g su karışırsa `T = (100 · 60 + 300 · 20) / 400 = 30 °C` olur. Sıcak su 30 °C soğudu, soğuk su yalnızca 10 °C ısındı.\n\n> Dikkat: Alınan ve verilen ısı eşit olduğundan **ısı sığası (m · c) büyük olanın sıcaklığı daha az değişir**; son sıcaklık onun ilk sıcaklığına daha yakındır. Kütleler eşitse öz ısısı büyük olanın sıcaklığı daha az değişir."
+    },
+    {
+      "h": "Isı aktarım yolları",
+      "body": "Isı üç yolla aktarılır:\n\n| Yol | Nasıl gerçekleşir? | Maddesel ortam | Örnek |\n| --- | --- | --- | --- |\n| İletim | Tanecikler yer değiştirmeden enerjiyi komşularına aktarır; en çok katılarda görülür. | Gerekir | Yemeği karıştırdığın metal kaşığın sapının ısınması |\n| Konveksiyon (taşınım) | Akışkanda (sıvı, gaz) ısınan kısım yükselir, soğuk kısım alçalır; madde akışı vardır. | Gerekir | Kalorifer peteğinin odayı ısıtması |\n| Işıma | Enerji elektromanyetik dalgalarla yayılır. | Gerekmez | Güneş'in Dünya'yı ısıtması |\n\nBenzerliklerine göre gruplarsan iletim ve konveksiyon maddesel ortam ister; ışıma boşlukta da gerçekleşir. İletimle konveksiyonu ayıran, konveksiyonda **madde akışı** olmasıdır."
+    },
+    {
+      "h": "Olaylarda aktarım yolunu tanı",
+      "body": "- **Sobalı oda:** Tavana yakın hava, tabana yakın havadan sıcaktır; ısınan hava genleşip yükselir (konveksiyon).\n- **Kışın açılan pencere:** Soğuk dış hava pencerenin alt kısmından girer, sıcak oda havası üst kısmından çıkar (konveksiyon).\n- **Metal ve tahta bank:** Soğuk bir günde ikisinin sıcaklığı aynıdır ama metal daha soğuk hissettirir; çünkü ısıyı elinden çok daha hızlı iletir (iletim).\n- **Havası boşaltılmış oda:** Aradaki boşlukta iletim ve konveksiyon olmaz. Kızgın rezistanslı ısıtıcı ışımayla ısıtmayı sürdürür; ısıtması büyük ölçüde konveksiyona dayanan kalorifer peteğinin etkisi ise çok azalır.\n- **Sera etkisi:** Güneş ışınları atmosferden geçip yeri ısıtır; ısınan yerin yaydığı kızılötesi ışımanın bir kısmını karbondioksit ve su buharı soğurup geri yayar, böylece Dünya ılık kalır."
+    },
+    {
+      "h": "Katılarda ısı iletim hızı",
+      "body": "Birim zamanda iletilen ısıya **ısı iletim hızı** denir. Tencerenin metal gövdesi elini yakarken ahşap sapı yakmaz; bu farkı iletim hızı açıklar. Katılarda iletim hızı şunlara bağlıdır:\n\n1. **Maddenin cinsi:** Isı iletim katsayısı büyük olan madde ısıyı hızlı iletir.\n2. **Kesit alanı:** Alan 2 katına çıkarsa hız da 2 katına çıkar.\n3. **Kalınlık (uzunluk):** Kalınlık 2 katına çıkarsa hız yarıya iner.\n4. **Sıcaklık farkı:** Uçlar arasındaki sıcaklık farkı büyüdükçe hız artar.\n\n| Madde | Isı iletim katsayısı (W/(m·K), yaklaşık) |\n| --- | --- |\n| Bakır | 400 |\n| Demir | 80 |\n| Cam | 1 |\n| Tuğla | 0,7 |\n| Ahşap | 0,15 |\n| Strafor | 0,035 |\n| Durgun hava | 0,026 |\n\nKatsayısı küçük olan madde iyi yalıtkandır. Strafor, içindeki durgun hava sayesinde iyi yalıtır."
+    },
+    {
+      "h": "Isı yalıtımı ve enerji tasarrufu",
+      "body": "Yalıtımın amacı, istenmeyen ısı aktarımını yavaşlatmaktır.\n\n- **Çift cam:** İki cam arasındaki hava ya da gaz katmanı iletimi azaltır.\n- **Mantolama:** Dış duvar strafor ya da taş yünü levhalarla kaplanır; kışın ısı kaybı, yazın ısı girişi azalır.\n- **Termos:** Çift cidar arasındaki boşluk iletim ve konveksiyonu, parlak yüzeyler ışımayı azaltır.\n- **Sıcak bölgelerde yapılar:** Kalın taş duvarlar ısıyı yavaş iletir, açık renkli yüzeyler Güneş ışınlarının çoğunu yansıtır.\n\nYalıtımlı evde ısınma ve serinleme için daha az yakıt ve elektrik harcanır; aile bütçesi rahatlar, enerji kaynakları korunur."
+    }
+  ],
+  "keyPoints": [
+    "Isıl dengede sıcaklıklar eşittir ve net ısı aktarımı durur; iç enerjilerin eşit olması gerekmez.",
+    "Isıca yalıtılmış sistemde alınan ısı = verilen ısı: m₁ · c₁ · (T₁ − T) = m₂ · c₂ · (T − T₂).",
+    "Son sıcaklık iki ilk sıcaklığın arasında kalır ve ısı sığası (m · c) büyük olanın ilk sıcaklığına daha yakındır.",
+    "Aynı maddeden iki kütle karışırsa T = (m₁T₁ + m₂T₂) / (m₁ + m₂).",
+    "İletim: madde akışı olmadan tanecikten taneciğe; en çok katılarda görülür.",
+    "Konveksiyon (taşınım): akışkanlarda madde akışıyla; ısınan akışkan yükselir, soğuyan alçalır.",
+    "Işıma: elektromanyetik dalgalarla; maddesel ortam gerekmez, boşlukta da gerçekleşir.",
+    "Katılarda iletim hızı; ısı iletim katsayısı, kesit alanı ve sıcaklık farkı büyüdükçe artar, kalınlık arttıkça azalır.",
+    "Isı iletim katsayısı küçük malzemeler (strafor, durgun hava, ahşap) iyi yalıtkandır; yalıtım enerji ve para tasarrufu sağlar."
+  ],
+  "pitfalls": [
+    "Soğuk günde metal bankın sıcaklığının tahta banktan düşük olduğunu sanmak: İkisi de ortamla ısıl dengede, sıcaklıkları aynıdır. Metal ısıyı elinden daha hızlı ilettiği için daha soğuk hissedilir.",
+    "Isıl dengede iç enerjilerin de eşit olduğunu düşünmek: Eşit olan yalnızca sıcaklıktır; iç enerjiler farklı olabilir.",
+    "Öz ısısı büyük olanın sıcaklığının her zaman daha az değiştiğini sanmak: Karşılaştırmayı ısı sığası (m · c) belirler; öz ısıya yalnızca kütleler eşitse bakılabilir.",
+    "Termostaki boşluğun ışımayı da durdurduğunu sanmak: Işıma boşlukta da yayılır; onu parlak, yansıtıcı yüzeyler azaltır.",
+    "Işımayı yalnızca Güneş'e özgü sanmak: Her cisim ışıma yapar; sıcaklığı yüksek olan daha çok yayar.",
+    "Karışım sorusunda son sıcaklığı ilk sıcaklıkların dışında bulup işaretlemek: Böyle bir sonuç kesinlikle işlem hatasıdır, denklemi yeniden kur."
+  ],
+  "examples": [
+    {
+      "q": "Isıca yalıtılmış bir kapta 20 °C'de 200 g su var. Suya, 80 °C'ye kadar ısıtılmış 400 g'lık bir metal parça bırakılıyor. Öz ısılar: metal 0,25 cal/(g·°C), su 1 cal/(g·°C). Hâl değişimi olmadığına ve kap ısı almadığına göre denge sıcaklığı kaç °C olur?",
+      "a": "1. Isı sığalarını bul: su için `200 · 1 = 200 cal/°C`, metal için `400 · 0,25 = 100 cal/°C`.\n2. Verilen ısıyı alınan ısıya eşitle: `100 · (80 − T) = 200 · (T − 20)`\n3. Çöz: `8.000 − 100T = 200T − 4.000` ⇒ `300T = 12.000` ⇒ `T = 40 °C`\n4. Kontrol et: Metal 40 °C soğudu, su 20 °C ısındı. Sonuç 20 ile 80 arasında ve ısı sığası büyük olan suyun ilk sıcaklığına daha yakın.\n\nMetalin kütlesi suyunkinin iki katı olduğu hâlde sıcaklığı daha çok değişti; çünkü karşılaştırmayı kütle değil, **ısı sığası** belirler."
+    },
+    {
+      "q": "Bir öğrenci, 80 °C'deki 100 g suyu ince bir metal kaba koyuyor ve bu kabı, ısıca yalıtılmış büyük bir kaptaki 20 °C'deki 300 g suyun içine yerleştiriyor. Metal kabın ısı sığası önemsenmeyecek kadar küçüktür. İki suyun sıcaklıklarını 2 dakikada bir ölçüp kaydediyor:\n\n| Zaman (dk) | 0 | 2 | 4 | 6 | 8 | 10 |\n| --- | --- | --- | --- | --- | --- | --- |\n| İçteki su (°C) | 80 | 56 | 44 | 38 | 35 | 35 |\n| Dıştaki su (°C) | 20 | 28 | 32 | 34 | 35 | 35 |\n\nBu verilerden hangi sonuçlara ulaşırsın?",
+      "a": "1. **Denge:** 8. dakikadan sonra iki suyun sıcaklığı 35 °C'de eşit ve sabittir; ısıl denge kurulmuştur.\n2. **Alınan = verilen:** İçteki su 80 − 35 = 45 °C soğudu, verdiği ısı `100 · 1 · 45 = 4.500 cal`. Dıştaki su 35 − 20 = 15 °C ısındı, aldığı ısı `300 · 1 · 15 = 4.500 cal`. İkisi eşittir.\n3. **Isı sığası:** Kütlesi 3 kat olan dıştaki suyun sıcaklık değişimi, içtekinin üçte biri kadardır.\n4. **Hız:** İlk 2 dakikada içteki su 24 °C soğurken 6. ile 8. dakikalar arasında yalnızca 3 °C soğudu. Sıcaklık farkı azaldıkça ısı aktarımı yavaşlar.\n\nFormülle kontrol: `T = (100 · 80 + 300 · 20) / 400 = 35 °C`. Ölçüm, hesapla uyumludur."
+    },
+    {
+      "q": "Uçları arasındaki sıcaklık farkı aynı olan üç metal çubuk veriliyor:\n\n| Çubuk | Madde | Kesit alanı | Uzunluk |\n| --- | --- | --- | --- |\n| K | Bakır | 1 cm² | 1 m |\n| L | Bakır | 2 cm² | 1 m |\n| M | Demir | 2 cm² | 2 m |\n\nÇubuklardaki ısı iletim hızlarını büyükten küçüğe sırala.",
+      "a": "1. **K ile L:** Madde ve uzunluk aynı; L'nin kesit alanı 2 katı. Kesit alanı büyüdükçe iletim hızlanır ⇒ L > K.\n2. **K ile M:** M'nin kesit alanı 2 katı (hızı 2 katına çıkarır), uzunluğu da 2 katı (hızı yarıya indirir); bu iki etki birbirini dengeler. Geriye madde farkı kalır: demirin ısı iletim katsayısı (≈ 80) bakırınkinden (≈ 400) küçüktür ⇒ K > M.\n3. Sıralama: **L > K > M**\n\n> İpucu: Önce tek bir etmeni farklı olan çubukları karşılaştır. Birden çok etmen değişiyorsa etkilerin birbirini dengeleyip dengelemediğine bak."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Isıca yalıtılmış bir kaba, birbiriyle tepkimeye girmeyen X ve Y sıvıları konup karıştırılıyor. Hâl değişimi olmuyor ve kap ısı almıyor.\n\n| Sıvı | Kütle (g) | Öz ısı (cal/(g·°C)) | İlk sıcaklık (°C) |\n| --- | --- | --- | --- |\n| X | 200 | 0,5 | 70 |\n| Y | 100 | 1 | 10 |\n\nIsıl denge kurulduğunda karışımın sıcaklığı kaç °C olur?",
+      "choices": [
+        "30",
+        "35",
+        "40",
+        "50",
+        "55"
+      ],
+      "answer": 2,
+      "why": "Isı sığaları: X için 200 · 0,5 = 100 cal/°C, Y için 100 · 1 = 100 cal/°C. Verilen ısı = alınan ısı ⇒ 100 · (70 − T) = 100 · (T − 10) ⇒ T = 40 °C. Isı sığaları eşit olduğu için son sıcaklık ilk sıcaklıkların tam ortasıdır. Yalnızca kütleleri hesaba katarsan 50, yalnızca öz ısıları katarsan 30 bulursun."
+    },
+    {
+      "q": "Bir evin dış duvarı için yalıtım levhası seçiliyor. Levhaların hepsi aynı kalınlıkta ve aynı alandadır; iki yüzleri arasındaki sıcaklık farkı da aynıdır.\n\n| Malzeme | Isı iletim katsayısı (W/(m·K)) |\n| --- | --- |\n| Beton | 1,4 |\n| Tuğla | 0,7 |\n| Ahşap | 0,15 |\n| Strafor | 0,035 |\n\nBuna göre aşağıdakilerden hangisi doğrudur?",
+      "choices": [
+        "Birim zamanda en çok ısıyı strafor levha geçirir.",
+        "Beton levha, ısı kaybını en çok azaltan malzemedir.",
+        "Levhaların kalınlığı artırılırsa birim zamanda geçen ısı artar.",
+        "İç ve dış ortam arasındaki sıcaklık farkı büyürse levhalardan birim zamanda geçen ısı azalır.",
+        "Strafor levha, ısı kaybını en çok azaltan malzemedir."
+      ],
+      "answer": 4,
+      "why": "Kalınlık, alan ve sıcaklık farkı aynı olduğundan birim zamanda geçen ısıyı yalnızca malzemenin cinsi belirler. Isı iletim katsayısı en küçük olan strafor en az ısı geçirir, yani ısı kaybını en çok azaltır; en çok ısıyı beton geçirir. Kalınlık artarsa iletim yavaşlar, sıcaklık farkı büyürse hızlanır."
+    },
+    {
+      "q": "Aşağıda üç günlük olay verilmiştir:\n\nI. Sobalı bir odada tavana yakın havanın, tabana yakın havadan daha sıcak olması\n\nII. Tencerede yemeği karıştıran metal kaşığın sapının ısınması\n\nIII. Güneş'ten gelen enerjinin uzay boşluğunu geçerek Dünya'ya ulaşması\n\nBu olaylarda ısının aktarıldığı temel yollar sırasıyla hangi seçenekte doğru verilmiştir?",
+      "choices": [
+        "Konveksiyon – İletim – Işıma",
+        "İletim – Konveksiyon – Işıma",
+        "Konveksiyon – Işıma – İletim",
+        "Işıma – İletim – Konveksiyon",
+        "Konveksiyon – İletim – Konveksiyon"
+      ],
+      "answer": 0,
+      "why": "I'de ısınan hava genleşip yükselir; madde akışı olduğu için konveksiyondur. II'de enerji metal içinde tanecikten taneciğe, madde akışı olmadan iletilir. III'te aradaki boşlukta madde olmadığından tek yol ışımadır; bu yüzden son seçenek yanlıştır."
+    },
+    {
+      "q": "Bir öğrenci şu düşünce deneyini kuruyor: Havası tamamen boşaltılmış bir odada, kızarana kadar ısınmış rezistanslı bir elektrikli ısıtıcı ile içinden sıcak su geçen bir kalorifer peteği var. Odanın ortasında, ısıtıcılara dokunmayan bir metal küre ince bir iple tavana asılı.\n\nI. Isıtıcılardan küreye ısı, aradaki boşluk üzerinden yalnızca ışımayla ulaşabilir.\n\nII. Havalı bir odada peteğin odayı ısıtmasındaki temel yol olan konveksiyon, bu odada gerçekleşmez.\n\nIII. Ortamda hava olmadığı için rezistanslı ısıtıcı küreyi hiç ısıtamaz.\n\nYargılarından hangileri doğrudur?",
+      "choices": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve III",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "answer": 3,
+      "why": "Boşlukta iletim ve konveksiyon için gereken madde yoktur; ışıma ise maddesel ortam gerektirmez. Bu yüzden I ve II doğrudur. Kızgın rezistans, Güneş gibi ışımayla enerji yayar ve küreyi ısıtabilir; III yanlıştır."
+    },
+    {
+      "q": "Elif, sıcak çay dolu bardağı masada bırakıyor ve çayın sıcaklığını belirli aralıklarla ölçüyor. Deney boyunca oda sıcaklığı 22 °C'de sabit kalıyor.\n\n| Zaman (dk) | 0 | 5 | 10 | 15 | 20 | 40 | 60 | 70 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Çayın sıcaklığı (°C) | 80 | 62 | 49 | 40 | 34 | 24 | 22 | 22 |\n\nElif verilerden şu sonuçları çıkarıyor:\n\nI. 60. dakikadan sonra çay, odayla ısıl dengededir.\n\nII. Oda çaydan ısı almadığı için oda sıcaklığı değişmemiştir.\n\nIII. Çay ile oda arasındaki sıcaklık farkı azaldıkça çayın soğuması yavaşlamıştır.\n\nBu sonuçlardan hangileri doğrudur?",
+      "choices": [
+        "Yalnız I",
+        "I ve III",
+        "Yalnız III",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "answer": 1,
+      "why": "60. dakikadan sonra çayın sıcaklığı oda sıcaklığına eşit ve sabittir, yani ısıl denge kurulmuştur (I doğru). Çayın 5 dakikalık düşüşleri 18, 13, 9 ve 6 °C olarak küçülmüştür (III doğru). Oda da çayın verdiği ısıyı alır; ancak ısı sığası çok büyük olduğundan sıcaklığı ölçülebilir biçimde değişmez (II yanlış)."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Isıl Denge ve Isı Aktarımı",
+      "subtitle": "Denge, iletim, konveksiyon, ışıma ve yalıtım",
+      "say": "Merhaba! Sıcak bir çay neden zamanla soğur, kışın metal bank neden tahta banktan daha soğuk hissettirir? Bu derste ısıl dengeyi, karışımın son sıcaklığını, ısının üç aktarım yolunu ve evini nasıl yalıtabileceğini birlikte keşfedeceğiz."
+    },
+    {
+      "type": "bullets",
+      "title": "Isıl denge nedir?",
+      "items": [
+        "Sıcak madde ısı verir, soğuk madde ısı alır",
+        "Sıcaklıklar eşitlenince net aktarım durur",
+        "İç enerjilerin eşit olması gerekmez",
+        "Yalıtılmış sistemde alınan ısı = verilen ısı"
+      ],
+      "say": "Sıcaklıkları farklı iki madde temas edince sıcak olan ısı verir, soğuk olan ısı alır. Sıcaklıklar eşitlendiğinde net aktarım durur; buna ısıl denge diyoruz. Dikkat et, eşit olan yalnızca sıcaklıktır, iç enerjiler farklı olabilir. Dışarıyla ısı alışverişi yoksa alınan ısı verilen ısıya eşittir."
+    },
+    {
+      "type": "formula",
+      "title": "Karışımın son sıcaklığı",
+      "formula": "T = (m₁c₁T₁ + m₂c₂T₂) / (m₁c₁ + m₂c₂)",
+      "note": "Isı sığası (m · c) büyük olanın sıcaklığı daha az değişir.",
+      "say": "Son sıcaklığı bulmak için önce her maddenin kütlesini öz ısısıyla çarpar, yani ısı sığasını buluruz. Sonra ilk sıcaklıkların bu ısı sığalarına göre ağırlıklı ortalamasını alırız. Son sıcaklık her zaman iki ilk sıcaklığın arasında kalır ve ısı sığası büyük olan maddenin ilk sıcaklığına daha yakındır."
+    },
+    {
+      "type": "example",
+      "title": "Su ve metal",
+      "q": "20 °C'deki 200 g suya 80 °C'deki 400 g metal bırakılıyor. Metalin öz ısısı 0,25 cal/(g·°C). Son sıcaklık?",
+      "a": "Isı sığaları: su 200, metal 100 cal/°C ⇒ 100 · (80 − T) = 200 · (T − 20) ⇒ T = 40 °C",
+      "say": "Önce ısı sığalarını bulalım. Suyunki iki yüz çarpı bir, yani iki yüz; metalinki dört yüz çarpı sıfır virgül yirmi beş, yani yüz. Verilen ısıyı alınan ısıya eşitleyince son sıcaklık kırk derece çıkar. Metal kırk derece soğurken su yalnızca yirmi derece ısındı."
+    },
+    {
+      "type": "compare",
+      "title": "Maddesel ortam gerekir mi?",
+      "left": {
+        "label": "Gerekir",
+        "items": [
+          "İletim: tanecikten taneciğe, madde akışı yok",
+          "Konveksiyon: akışkanda madde akışıyla"
+        ]
+      },
+      "right": {
+        "label": "Gerekmez",
+        "items": [
+          "Işıma: elektromanyetik dalgalarla",
+          "Güneş'ten Dünya'ya boşlukta ulaşır"
+        ]
+      },
+      "say": "Isı üç yolla aktarılır. İletimde tanecikler yer değiştirmeden enerjiyi komşularına verir; en çok katılarda görülür. Konveksiyonda ise sıvı ya da gaz akar, ısınan kısım yükselir. Bu iki yol maddesel ortam ister. Işıma ise dalgalarla yayılır ve boşlukta da gerçekleşir; Güneş'in enerjisi bize böyle ulaşır."
+    },
+    {
+      "type": "bullets",
+      "title": "Günlük hayatta aktarım yolları",
+      "items": [
+        "Sobalı odada tavan daha sıcak: konveksiyon",
+        "Açık pencere: soğuk hava alttan girer",
+        "Metal bank daha soğuk hissettirir: iletim",
+        "Havasız odada yalnızca ışıma işe yarar"
+      ],
+      "say": "Sobalı bir odada ısınan hava yükseldiği için tavan tarafı daha sıcaktır. Kışın pencereyi açınca soğuk hava alttan girer, sıcak hava üstten çıkar; ikisi de konveksiyondur. Metal ve tahta bankın sıcaklığı aynıdır ama metal elindeki ısıyı çok daha hızlı ilettiği için daha soğuk hissedilir. Havası boşaltılmış bir odada ise yalnızca ışıma işe yarar."
+    },
+    {
+      "type": "bullets",
+      "title": "İletim hızı ve yalıtım",
+      "items": [
+        "Katsayı büyükse iletim hızlı: bakır > ahşap",
+        "Kesit alanı, sıcaklık farkı artarsa hızlanır",
+        "Kalınlık artarsa yavaşlar",
+        "Çift cam, mantolama, termos kaybı azaltır"
+      ],
+      "say": "Katılarda iletim hızı önce maddenin cinsine bağlıdır; bakır ısıyı ahşaptan çok daha hızlı iletir. Kesit alanı ve sıcaklık farkı büyüdükçe iletim hızlanır, kalınlık arttıkça yavaşlar. Çift cam, mantolama ve termos bu yüzden ısı kaybını azaltır. Yalıtımlı bir evde daha az yakıt harcanır, aile bütçesi de rahatlar."
+    },
+    {
+      "type": "summary",
+      "title": "Özetle",
+      "items": [
+        "Isıl dengede sıcaklıklar eşittir",
+        "Alınan ısı = verilen ısı",
+        "Isı sığası büyük olanın sıcaklığı az değişir",
+        "İletim ve konveksiyon madde ister, ışıma istemez",
+        "İletim hızı: cins, alan, kalınlık, sıcaklık farkı"
+      ],
+      "say": "Özetleyelim. Isıl dengede sıcaklıklar eşittir ve yalıtılmış sistemde alınan ısı verilen ısıya eşittir. Isı sığası büyük olanın sıcaklığı daha az değişir. İletim ve konveksiyon maddesel ortam ister, ışıma istemez. Katılarda iletim hızını maddenin cinsi, kesit alanı, kalınlık ve sıcaklık farkı belirler. Şimdi mini teste geçebilirsin!"
     }
   ]
 });

@@ -1,6 +1,7 @@
 /* turkce-dilbilgisi-1.js — Maarif öğretim programına göre düzenlendi (kaynak: tymm.meb.gov.tr). Ünite = resmî tema/ünite; outcomes = resmî öğrenme çıktıları. */
 TYT.unit({"subject":"turkce","id":"tr-10-t1","order":104,"title":"Sözün Ezgisi","grade":10,"maarif":"Türk Dili ve Edebiyatı 10. sınıf · 1. Tema: Sözün Ezgisi"});
 TYT.unit({"subject":"turkce","id":"tr-10-t2","order":105,"title":"Kelimelerin Ritmi","grade":10,"maarif":"Türk Dili ve Edebiyatı 10. sınıf · 2. Tema: Kelimelerin Ritmi"});
+TYT.unit({"subject":"turkce","id":"tr-10-t3","order":106,"title":"Dünden Bugüne","grade":10,"maarif":"Türk Dili ve Edebiyatı 10. sınıf · 3. Tema: Dünden Bugüne"});
 TYT.unit({"subject":"turkce","id":"tr-10-t4","order":107,"title":"Nesillerin Mirası","grade":10,"maarif":"Türk Dili ve Edebiyatı 10. sınıf · 4. Tema: Nesillerin Mirası"});
 
 TYT.topic({
@@ -865,6 +866,256 @@ TYT.topic({
         "Ne…ne ile yüklem olumlu olur"
       ],
       "say": "Özetleyelim: Edatlar önceki sözcükle öbek kurar. İle sözcüğü ve ile değiştirilebiliyorsa bağlaçtır. Ancak ve yalnız, sadece anlamındaysa edat, ama anlamındaysa bağlaçtır. Bağlaç olan de her zaman ayrı yazılır. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "tr-10-t3",
+  "id": "tr-zamirler-zarflar",
+  "title": "Zarflar (Belirteçler) ve Sıfat–Zarf–Zamir Ayrımı",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Zarfların türlerini ve neyi nitelediklerini, aynı sözcüğün cümlede isim, sıfat, zarf ya da zamir olarak nasıl kullanıldığını öğreneceksin; destan ve fabllarda zaman zarflarının olay sırasını nasıl kurduğunu da göreceksin.",
+  "goals": [
+    "Zarfları durum, zaman, yer-yön, miktar ve soru zarfı olarak sınıflandırır; zarfın nitelediği fiili, fiilimsiyi, sıfatı ya da zarfı belirler.",
+    "Aynı sözcüğün cümledeki görevine göre isim, sıfat, zarf ya da zamir olarak kullanımlarını karşılaştırır.",
+    "Destan, fabl ve halk hikâyesi kesitlerinde zaman zarflarının olay örgüsünü sıralamaya katkısını yorumlar.",
+    "Metindeki cümleleri zaman, yer-yön ve miktar yönünden tamamlayan zarfları tespit eder."
+  ],
+  "outcomes": [
+    {
+      "code": "TDE2.3",
+      "text": "10. sınıf, 3. tema (Dünden Bugüne): “Dünden Bugüne” temasında ele alınan metinleri çözümleyebilme"
+    }
+  ],
+  "basis": "10/T3 TDE2.3 uygulaması: 'metinde cümleleri zaman, yer-yön vb. yönlerden tamamlayan zarfların nasıl kullanıldığının tespit edilmesi' ve metindeki zarflarla çalışma; sıfat (10/T1) ve zamir (10/T2) önceki temalarda işlendiğinden üç türün ayrımı burada bütünleştirilir.",
+  "sections": [
+    {
+      "h": "Zarf nedir, neyi niteler?",
+      "body": "**Zarf (belirteç)**, fiillerin, fiilimsilerin, sıfatların ya da başka zarfların anlamını zaman, durum, yer-yön, miktar ve soru yönünden tamamlayan sözcüktür.\n\n- Fiili niteler: Kervan **yavaş** ilerledi.\n- Fiilimsiyi niteler: **Erken** kalkan yol alır.\n- Sıfatı niteler: **Çok** uzun bir yol.\n- Başka zarfı niteler: Atlı **daha** hızlı koştu.\n\n> Not: “Gülerek geldi.” cümlesindeki gülerek, zarf görevinde kullanılan bir fiilimsidir (**zarf-fiil**). Ayrıntısını Fiilimsiler konusunda göreceksin."
+    },
+    {
+      "h": "Zarf türleri",
+      "body": "| Tür | Bulmak için sor | Örnekler |\n| --- | --- | --- |\n| Durum (nitelik) | Nasıl? | güzel konuştu, ağır ağır yürüdü, sessizce girdi |\n| Zaman | Ne zaman? | dün, bugün, şimdi, hemen, önce, sonra, henüz, hâlâ |\n| Yer-yön | Nereye? | ileri, geri, içeri, dışarı, yukarı, aşağı, öte, beri |\n| Miktar (azlık-çokluk) | Ne kadar? | çok, az, biraz, pek, en, daha, oldukça, gayet |\n| Soru | Soru sorar | nasıl, ne zaman, ne kadar, niçin, neden, niye |\n\n- Durum zarfları sık sık ikilemeyle (yavaş yavaş) ya da -ca/-ce ekiyle (sessizce, açıkça) kurulur.\n- Zaman zarfları sabahleyin, geceleyin, akşamları gibi biçimlerde de karşına çıkar.\n- Yer-yön zarfları **hâl eki almadan** fiile bağlanır: “Dışarı çıktı.” cümlesinde dışarı zarf, “Dışarıya çıktı.” cümlesinde dışarıya isimdir.\n- Miktar zarfları fiilin yanında sıfatı ve zarfı da niteler: en güzel, daha çabuk.\n- Soru zarfı öteki zarfları buldurur: “Ne zaman döndün?” sorusunun cevabı olan dün, zaman zarfıdır."
+    },
+    {
+      "h": "Zaman zarfları olay örgüsünü sıralar",
+      "body": "Destan, fabl ve halk hikâyesi gibi **anlatmaya bağlı** metinlerde olaylar bir zaman sırasıyla ilerler. Zaman zarfları ve zaman bildiren öbekler (bir gün, ertesi sabah) bu sırayı okura gösterir, olayları birbirine bağlar.\n\n> Oğuz Kağan Destanı'ndan (günümüz Türkçesiyle, kısaltılarak): “Oğuz bir geyik tuttu, ağaca bağladı ve gitti. **Sabahleyin** döndü; gergedan geyiği almıştı. **Sonra** bir ayı tuttu, onu da ağaca bağladı. Ertesi sabah ayı da yoktu. **Sonra** kendisi ağacın dibinde bekledi; gergedan gelince mızrağıyla onu öldürdü.”\n\nBu kesitte sabahleyin, sonra ve ertesi sabah sözleri olayları sıraya koyar; gelince gibi zarf-fiiller de aynı işi görür. Fablda “**Bir gün** tilki, ağzında peynir olan bir karga gördü.” cümlesi olayı başlatır; **önce** ve **sonra** sözleri tilkinin hilesini adım adım sıralar. Halk hikâyesindeki “Kerem, Aslı'yı **yıllarca** aradı.” cümlesinde ise yıllarca, geçen uzun zamanı hissettirir.\n\n> TYT'de nasıl sorulur? Karışık cümleleri sıralarken bir gün, önce, sonra, sonunda gibi zaman sözlerini izle; giriş ve sonuç cümlesi çoğu zaman bunlarla belli olur."
+    },
+    {
+      "h": "Sıfat mı, zarf mı, zamir mi?",
+      "body": "Bir sözcüğün türünü sözlükteki yeri değil, **cümledeki görevi** belirler:\n\n- İsmin önünde onu niteliyor ya da belirtiyorsa: **sıfat**\n- Fiili, fiilimsiyi, sıfatı ya da zarfı niteliyorsa: **zarf**\n- İsmin yerini tutuyorsa: **zamir**\n- Bir varlığın ya da kavramın adı olarak kullanılıyorsa: **isim**\n\n| Sözcük | İsim | Sıfat | Zarf | Zamir |\n| --- | --- | --- | --- | --- |\n| güzel | Güzeli herkes sever. | Güzel bir gün | Güzel konuştu. | — |\n| çok | — | Çok kitap okudu. | Çok okudu. | Çoğu gelmedi. |\n| yarın | Yarını düşün. | Yarınki maç | Yarın gelir. | — |\n| içeri | İçeriye girdi. | — | İçeri girdi. | — |\n| bu | — | Bu kitap | — | Bunu al. |\n| nasıl | — | Nasıl bir ev? | Nasıl yaptın? | — |\n\n> Bağlam: Bir hava durumu haberindeki “Yarın oldukça soğuk bir hava gelecek.” cümlesinde yarın zaman zarfı, oldukça ise soğuk sıfatını niteleyen miktar zarfıdır."
+    },
+    {
+      "h": "TYT'de karıştırılanlar",
+      "body": "- Zaman bildiren her sözcük zarf değildir: “Yarın çok önemli.” cümlesinde yarın öznedir; “akşam yemeği” öbeğinde akşam isimdir.\n- -ki eki alan zaman sözcüğü sıfat olur: dünkü maç, bugünkü gazete.\n- Hâl eki almış yön bildiren sözcükler isimdir: içeriye, yukarıdan, önde.\n- “Ne aldın?” cümlesindeki ne soru zamiri; nasıl, niçin, ne zaman soru zarfı; “hangi yol” öbeğindeki hangi soru sıfatıdır.\n- Neden, “Neden geldin?” cümlesinde soru zarfı; “Bunun nedeni ne?” cümlesinde isimdir.\n\nBu tür sorularda iki adım işe yarar: Önce sözcüğün hangi sözcükle ilişki kurduğunu bul, sonra o sözcüğe uygun soruyu sor."
+    }
+  ],
+  "keyPoints": [
+    "Zarf; fiili, fiilimsiyi, sıfatı ya da başka bir zarfı niteler: yavaş ilerledi, erken kalkan, çok uzun, daha hızlı.",
+    "Durum zarfı “nasıl?”, zaman zarfı “ne zaman?”, yer-yön zarfı “nereye?”, miktar zarfı “ne kadar?” sorusunun cevabıdır.",
+    "Soru zarfları: nasıl, ne zaman, ne kadar, niçin, neden, niye.",
+    "Yer-yön zarfları (ileri, geri, içeri, dışarı, yukarı, aşağı, öte, beri) hâl eki almaz; hâl eki alınca isim olur: dışarı çıktı (zarf), dışarıya çıktı (isim).",
+    "Miktar zarfları (çok, az, biraz, en, daha, pek, oldukça) sıfatı ve zarfı da niteleyebilir.",
+    "Sözcüğün türünü cümledeki görevi belirler: çok kitap (sıfat), çok okudu (zarf), çoğu gelmedi (zamir).",
+    "Zaman bildiren sözcük fiili zaman yönünden tamamlamıyorsa zarf değildir: “Yarın çok önemli.” (isim), dünkü maç (sıfat).",
+    "Anlatmaya bağlı metinlerde zaman zarfları ve öbekleri (bir gün, sabahleyin, sonra) olay örgüsünü sıraya koyar.",
+    "Zarf-fiiller (gülerek, gelince) zarf görevinde kullanılan fiilimsilerdir; ayrıntısı Fiilimsiler konusundadır."
+  ],
+  "pitfalls": [
+    "İçeriye, dışarıda, yukarıdan gibi hâl eki almış sözcükleri yer-yön zarfı sanmak: Bunlar isimdir; yer-yön zarfı ek almadan fiile bağlanır.",
+    "Zaman anlamı taşıyan her sözcüğü zarf saymak: “Akşam yemeği hazır.” cümlesinde akşam, “Sabah olunca yola çıktık.” cümlesinde sabah isimdir.",
+    "Çok sözcüğünün cümledeki görevine bakmamak: “çok kitap” belgisiz sıfat, “çok okudu” miktar zarfı, “çoğu” belgisiz zamirdir.",
+    "Nasıl sözcüğünü her zaman zarf sanmak: “Nasıl bir ev?” öbeğinde soru sıfatı, “Nasıl yaptın?” cümlesinde soru zarfıdır.",
+    "Zarf-fiilleri (gülerek, gelince) sözcük türü olarak zarf saymak: Zarf görevindedirler ama fiilden türemiş fiilimsilerdir.",
+    "-ki ekli zaman sözcüklerini zarf sanmak: dünkü, bugünkü, yarınki sözcükleri ismin önünde sıfat olur."
+  ],
+  "examples": [
+    {
+      "q": "“Dün ağır ağır yürüyen çoban, bugün çok hızlı koşarak köye geri döndü.” cümlesindeki zarfları türleri ve niteledikleri sözcüklerle belirle.",
+      "a": "1. Önce fiil ve fiilimsileri belirle: yürüyen (sıfat-fiil), koşarak (zarf-fiil), döndü (yüklem).\n2. Sonra her sözcüğün bağlandığı sözcüğü bul ve uygun soruyu sor:\n\n- **Dün:** yürüyen fiilimsisini “ne zaman?” sorusuyla niteler: zaman zarfı.\n- **ağır ağır:** yürüyen fiilimsisini “nasıl?” sorusuyla niteler: durum zarfı.\n- **bugün:** döndü yüklemini “ne zaman?” sorusuyla niteler: zaman zarfı.\n- **çok:** hızlı zarfını “ne kadar?” sorusuyla niteler: miktar zarfı.\n- **hızlı:** koşarak zarf-fiilini “nasıl?” sorusuyla niteler: durum zarfı.\n- **geri:** döndü yüklemini “nereye?” sorusuyla niteler ve hâl eki almamıştır: yer-yön zarfı.\n- **köye:** yönelme hâli eki almış bir isimdir, zarf değildir.\n\nSonuç: Bu cümlede zarflar fiili, fiilimsileri ve başka bir zarfı nitelemiştir. Koşarak ise sözcük türü olarak zarf değil, zarf görevindeki bir fiilimsidir (zarf-fiil)."
+    },
+    {
+      "q": "“Bu yıl çok kitap okudum; çoğu çok güzeldi.” cümlesindeki bu, çok ve çoğu sözcüklerinin türlerini belirle.",
+      "a": "1. **Bu:** yıl isminin önünde onu işaret ediyor: işaret sıfatı. Bu yıl öbeği bütün olarak okudum fiilini zaman yönünden tamamlar.\n2. **çok (birincisi):** kitap isminin önünde onu sayıca belirtiyor: belgisiz sıfat.\n3. **çoğu:** kitaplar isminin yerini tutuyor: belgisiz zamir.\n4. **çok (ikincisi):** güzel sıfatını “ne kadar?” sorusuyla niteliyor: miktar zarfı.\n\nAynı çok sözcüğü tek cümlede hem sıfat hem zarf olarak kullanıldı; türü belirleyen, sözcüğün cümledeki görevidir."
+    },
+    {
+      "q": "Aşağıdaki cümleleri bir fabl oluşturacak biçimde sırala ve sıralamada zaman zarflarının rolünü açıkla.\n\n(I) Sonra sesini de duymak istediğini söyledi.\n\n(II) Bir gün tilki, ağzında peynir olan bir karga gördü.\n\n(III) Karga ötmek için ağzını açınca peynir aşağı düştü.\n\n(IV) Önce karganın tüylerini övdü.",
+      "a": "1. Başlangıcı bul: “Bir gün” öbeği olayı başlatır; ilk cümle II'dir.\n2. Sıra bildiren zarfları izle: önce zarfının bulunduğu IV gelir, sonra zarfının bulunduğu I onu izler.\n3. Sonucu bul: Karga ötmek için ağzını açınca peynir düşer (III); tilkinin hilesi başarıya ulaşmıştır.\n\nSıra: II – IV – I – III. Zaman zarfları, fablın giriş, gelişme ve sonuç bölümlerini birbirine bağlar."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Ergenekon Destanı'ndan (günümüz Türkçesiyle, kısaltılarak):\n\n“Türkler yıllarca Ergenekon'da yaşadı ve çoğaldı. Bir demirci, demir madeniyle dolu dağı eritmeyi önerdi. Halk dağın eteğine odun ve kömür yığdı. Ateş körüklerle harlanınca dağ (I) yavaş yavaş eridi. Bozkurt (II) önde yürüdü; halk da (III) sonra (IV) dışarı çıktı ve bozkırda (V) özgürce yaşadı.”\n\nBu parçadaki numaralı sözcüklerden hangisi, bulunduğu cümlede fiili zaman yönünden tamamlayan bir zarftır?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 2,
+      "why": "Sonra sözcüğü çıktı fiilini “ne zaman?” sorusuyla niteler; zaman zarfıdır. Yavaş yavaş ve özgürce durum zarfı, dışarı ise yer-yön zarfıdır. Önde, ön ismine bulunma hâli eki gelmiş bir isimdir; yer bildirir, zaman bildirmez."
+    },
+    {
+      "q": "Halk hikâyesinden cümleler:\n\n“Kerem, Aslı'yı bulmak için (I) çok yol yürüdü. (II) Geceleri uyumadı; sazını (III) yavaşça çaldı, türkülerini (IV) çok içli söyledi. Kimse onu (V) geri döndüremedi.”\n\nBu parçadaki numaralı sözcüklerden hangisi, sözcük türü bakımından ötekilerden farklıdır?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 0,
+      "why": "I numaralı çok, yol isminin önünde onu sayıca belirttiği için belgisiz sıfattır. Geceleri zaman zarfı, yavaşça durum zarfı, geri hâl eki almamış yer-yön zarfıdır. IV numaralı çok ise içli zarfını niteleyen miktar zarfıdır; yani ötekilerin hepsi zarftır."
+    },
+    {
+      "q": "Aşağıdakilerin hangisinde ayraç içinde verilen zarf türü yanlıştır?",
+      "choices": [
+        "Misafirler akşam geldi. (akşam: zaman zarfı)",
+        "Dedem bahçede yavaş yavaş yürüdü. (yavaş yavaş: miktar zarfı)",
+        "Çocuk merdivenden aşağı indi. (aşağı: yer-yön zarfı)",
+        "Bu soruyu oldukça kolay buldum. (oldukça: miktar zarfı)",
+        "Niçin bu kadar geç kaldın? (niçin: soru zarfı)"
+      ],
+      "answer": 1,
+      "why": "Yavaş yavaş, yürüdü fiilini “nasıl?” sorusuyla niteler; durum zarfıdır, miktar zarfı değildir. Öteki eşleştirmeler doğrudur: akşam “ne zaman?”, aşağı “nereye?”, oldukça “ne kadar?” sorusunun cevabıdır; niçin ise soru zarfıdır."
+    },
+    {
+      "q": "Bir fabldan alınan aşağıdaki cümleler karışık verilmiştir:\n\n(I) Sonunda kaplumbağa, uyuyan tavşanın yanından geçti ve yarışı kazandı.\n\n(II) Bir gün tavşan, yavaş yürüyen kaplumbağayla alay etti.\n\n(III) Yarış başlayınca tavşan hızla koştu.\n\n(IV) Bunun üzerine kaplumbağa, tavşanı yarışa çağırdı.\n\n(V) Rakibini çok geride bırakan tavşan, bir ağacın altında uyuyakaldı.\n\nBu cümleler olay sırasına göre dizildiğinde baştan dördüncü cümle hangisi olur?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 4,
+      "why": "“Bir gün” öbeği olayı başlatır (II). “Bunun üzerine” sözü IV'ü II'ye bağlar. Yarış başlayınca tavşan koşar (III), rakibini geride bırakınca uyur (V); “sonunda” ile başlayan I ise olayı bitirir. Sıra II – IV – III – V – I olduğundan dördüncü cümle V'tir."
+    },
+    {
+      "q": "Bir hikâyeci âşığın kahvehane gecesinden notlar:\n\n“Âşık, kahvehaneye (I) erken geldi. Kerem ile Aslı hikâyesini (II) ağır ağır anlatmaya başladı. Kerem'in uğradığı şehirleri (III) tek tek saydı. Kapıda bekleyenler de (IV) içeriye doluştu. Gece yarısı olunca hikâyenin sonunu (V) yarın anlatacağını söyledi.”\n\nBu parçadaki numaralı sözcüklerden hangisi zarf değildir?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 3,
+      "why": "İçeriye sözcüğü yönelme hâli eki almıştır; yer-yön zarfları hâl eki almadığı için burada isimdir. Erken ve yarın zaman zarfı, ağır ağır ve tek tek durum zarfıdır; yarın, anlatacağını fiilimsisini zaman yönünden niteler."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Zarflar (Belirteçler)",
+      "subtitle": "Sıfat mı, zarf mı, zamir mi?",
+      "say": "Merhaba! Bugün zarfları, yani belirteçleri konuşacağız. Bir sözcüğün türünü sözlükteki yeri değil, cümledeki görevi belirler. Bu derste zarfın neyi nitelediğini, zarf türlerini ve aynı sözcüğün bazen sıfat, bazen zarf, bazen de zamir olabildiğini birlikte göreceğiz."
+    },
+    {
+      "type": "bullets",
+      "title": "Zarf neyi niteler?",
+      "items": [
+        "Fiili: Kervan yavaş ilerledi.",
+        "Fiilimsiyi: Erken kalkan yol alır.",
+        "Sıfatı: Çok uzun bir yol",
+        "Başka zarfı: Atlı daha hızlı koştu."
+      ],
+      "say": "Zarf dört şeyi niteleyebilir: fiili, fiilimsiyi, sıfatı ve başka bir zarfı. Kervan yavaş ilerledi cümlesinde yavaş, fiilin nasıl yapıldığını anlatır. Erken kalkan yol alır sözünde erken, kalkan fiilimsisini niteler. Çok uzun bir yol dediğimizde çok, uzun sıfatının derecesini; atlı daha hızlı koştu dediğimizde daha, hızlı zarfının derecesini belirler."
+    },
+    {
+      "type": "bullets",
+      "title": "Beş zarf türü",
+      "items": [
+        "Durum (nasıl?): ağır ağır, sessizce",
+        "Zaman (ne zaman?): dün, hemen, sonra",
+        "Yer-yön (nereye?): içeri, geri, yukarı",
+        "Miktar (ne kadar?): çok, en, daha",
+        "Soru: niçin, neden, ne zaman"
+      ],
+      "say": "Zarfı bulmanın en kolay yolu doğru soruyu sormaktır. Nasıl sorusu durum zarfını, ne zaman sorusu zaman zarfını, nereye sorusu yer yön zarfını, ne kadar sorusu da miktar zarfını bulur. Niçin, neden, ne zaman gibi soru soran sözcükler ise soru zarfıdır."
+    },
+    {
+      "type": "compare",
+      "title": "Zarf mı, isim mi?",
+      "left": {
+        "label": "Zarf",
+        "items": [
+          "Dışarı çıktı.",
+          "Yarın gelir.",
+          "Akşam döndü."
+        ]
+      },
+      "right": {
+        "label": "İsim",
+        "items": [
+          "Dışarıya çıktı.",
+          "Yarın çok önemli.",
+          "Akşam yemeği hazır."
+        ]
+      },
+      "say": "Sınavın en sevdiği tuzak burada. Yer yön zarfları hâl eki almaz; dışarı çıktı derken zarf, dışarıya çıktı derken isim vardır. Zaman bildiren sözcük de fiili zaman yönünden tamamlamıyorsa zarf değildir. Yarın çok önemli cümlesinde yarın özne, akşam yemeği öbeğinde de akşam isimdir."
+    },
+    {
+      "type": "timeline",
+      "title": "Destanda zaman zarfları",
+      "items": [
+        {
+          "t": "Başta",
+          "d": "Oğuz bir geyik tutar, ağaca bağlar."
+        },
+        {
+          "t": "Sabahleyin",
+          "d": "Gergedan geyiği götürmüştür."
+        },
+        {
+          "t": "Sonra",
+          "d": "Oğuz bir ayı bağlar."
+        },
+        {
+          "t": "Ertesi sabah",
+          "d": "Ayı da yok olmuştur."
+        },
+        {
+          "t": "Sonra",
+          "d": "Oğuz bekler, gergedanı öldürür."
+        }
+      ],
+      "say": "Destan, fabl ve halk hikâyesinde olaylar zaman sırasıyla ilerler. Oğuz Kağan Destanı'nda Oğuz bir geyiği ağaca bağlar, sabahleyin geyik yoktur; sonra bir ayı bağlar, ertesi sabah o da kaybolmuştur. En sonunda kendisi bekler ve gergedanı öldürür. Gördüğün gibi sabahleyin ve sonra gibi zaman zarfları, olay örgüsünü sıraya koyar."
+    },
+    {
+      "type": "bullets",
+      "title": "Sıfat mı, zarf mı, zamir mi?",
+      "items": [
+        "Çok kitap okudu: belgisiz sıfat",
+        "Çok okudu: miktar zarfı",
+        "Çoğu gelmedi: belgisiz zamir",
+        "Nasıl bir ev: soru sıfatı",
+        "Nasıl yaptın: soru zarfı"
+      ],
+      "say": "Aynı sözcük farklı görevler üstlenebilir. Çok kitap okudu cümlesinde çok, ismin önünde olduğu için belgisiz sıfattır; çok okudu cümlesinde ise fiili niteleyen miktar zarfıdır. Çoğu gelmedi derken ismin yerini tuttuğu için zamir olur. Nasıl sözcüğü de nasıl bir ev öbeğinde sıfat, nasıl yaptın sorusunda zarftır."
+    },
+    {
+      "type": "example",
+      "title": "Halk hikâyesinden bir cümle",
+      "q": "“Kerem, Aslı'yı yıllarca aradı; türkülerini çok içli söyledi.” Zarfları türleriyle bul.",
+      "a": "Yıllarca: zaman zarfı, aradı fiilini niteler. İçli: durum zarfı, söyledi fiilini niteler. Çok: miktar zarfı, içli zarfını niteler.",
+      "say": "Bir halk hikâyesi cümlesiyle deneyelim: Kerem, Aslı'yı yıllarca aradı; türkülerini çok içli söyledi. Yıllarca, aradı fiiline ne zaman sorusunun cevabını verir ve zaman zarfıdır. İçli, söyledi fiilini nasıl sorusuyla niteler; durum zarfıdır. Çok ise içli zarfının derecesini bildiren miktar zarfıdır."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Zarf; fiil, fiilimsi, sıfat ve zarfı niteler.",
+        "Türler: durum, zaman, yer-yön, miktar, soru",
+        "Hâl eki alan yön sözcüğü isimdir.",
+        "Türü cümledeki görev belirler.",
+        "Zaman zarfları olay örgüsünü sıralar."
+      ],
+      "say": "Toparlayalım. Zarf; fiili, fiilimsiyi, sıfatı ya da başka bir zarfı niteler ve durum, zaman, yer yön, miktar, soru olmak üzere beş türe ayrılır. Hâl eki alan yön sözcüğü isimdir; bir sözcüğün türünü her zaman cümledeki görevi belirler. Anlatmaya bağlı metinlerde zaman zarflarını izlersen olay sırasını kolayca kurarsın."
     }
   ]
 });

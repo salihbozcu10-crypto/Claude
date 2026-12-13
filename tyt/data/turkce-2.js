@@ -1834,3 +1834,530 @@ TYT.topic({
   ]
 });
 
+TYT.topic({
+  "unit": "tr-9-t4",
+  "id": "tr-anlatim-ozellikleri-uslup",
+  "title": "Anlatımın Özellikleri ve Üslup",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Duruluk, yalınlık, özlülük gibi anlatım özelliklerini, üslubu oluşturan tercihleri, edebî dil ile sosyal medya dilinin farkını ve öznel-nesnel ayrımını öğreneceksin; bir metni gerekçeli değerlendirmeyi de deneyeceksin.",
+  "goals": [
+    "Bir metnin anlatımını duruluk, akıcılık, yalınlık, açıklık, özlülük, özgünlük, tutarlılık ve içtenlik açısından belirler.",
+    "Aynı konudaki metinleri söz varlığı, cümle yapısı, anlatım biçimi ve bakış açısı yönünden karşılaştırarak üslup farklarını yorumlar.",
+    "Edebî dil, günlük dil ve sosyal medya dilini karşılaştırır; Türkçenin özenli kullanımına dair çıkarım yapar.",
+    "Öznel ve nesnel yargıları ayırt eder.",
+    "Bir metne yönelik beğeni ve eleştirilerin dayanağını bulur, kendi değerlendirmesini gerekçelendirir."
+  ],
+  "outcomes": [
+    {
+      "code": "TDE2.3",
+      "text": "9. sınıf, 4. tema (Dilin Zenginliği): “Dilin Zenginliği” temasında ele alınan metinleri çözümleyebilme"
+    },
+    {
+      "code": "TDE2.4",
+      "text": "9. sınıf, 4. tema (Dilin Zenginliği): “Dilin Zenginliği” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme"
+    },
+    {
+      "code": "TDE1.3",
+      "text": "9. sınıf, 4. tema (Dilin Zenginliği): “Dilin Zenginliği” temasında ele alınan metinleri çözümleyebilme"
+    },
+    {
+      "code": "TDE1.4",
+      "text": "9. sınıf, 4. tema (Dilin Zenginliği): “Dilin Zenginliği” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme"
+    },
+    {
+      "code": "TDE3.3",
+      "text": "10. sınıf, 1. tema (Sözün Ezgisi): Seçilen şiirleri etkili ve güzel bir biçimde sunabilmek için kural uygulayabilme"
+    }
+  ],
+  "basis": "9/T4 temanın odağı üslup; anahtar kavramları anlatım özellikleri (duruluk, akıcılık, yalınlık, özgünlük, tutarlılık vb.), edebî dil, tenkit, üslup; 12/T2 anahtar kavramları açıklık, akıcılık, özlülük; TDE2.3.1 dil ve anlatım özelliklerini belirlemeyi, TDE2.4.2 beğeni ve eleştirileri gerekçelendirmeyi ister.",
+  "sections": [
+    {
+      "h": "Anlatım özellikleri: iyi bir metnin ölçütleri",
+      "body": "Bir metin değerlendirilirken **ne anlattığı** kadar **nasıl anlattığı** da önemlidir. TYT'deki “Bu parçanın anlatımıyla ilgili hangisi söylenemez?” sorusu, aşağıdaki özellikleri tanımanı ister.\n\n| Özellik | Ne demek? | Mini örnek |\n| --- | --- | --- |\n| Duruluk | Gereksiz sözcük ya da tekrar yok | “Yaklaşık on kadar kişi” duru değil; “on kadar kişi” yeter. |\n| Akıcılık | Metin takılmadan okunur, cümleler doğal bağlanır | Söyleyişi zorlaştıran ses yığılması, dolambaçlı cümle yok |\n| Yalınlık | Süssüz, sanatsız, dolaysız anlatım | “Kar yağdı, yollar kapandı.” |\n| Açıklık | Herkes aynı anlamı çıkarır, belirsizlik yok | “Seni benden çok seviyor.” iki anlama gelir, açık değildir. |\n| Özlülük | Az sözle çok anlam | “Damlaya damlaya göl olur.” |\n| Özgünlük | Konuya kendine özgü bakış, taklit yok | Bilinen bir konuyu yeni bir açıdan ele almak |\n| Tutarlılık | Düşünceler birbiriyle çelişmez | “Hiç yalan söylemem; dün de küçük bir yalan söyledim.” tutarsızdır. |\n| İçtenlik | Duygular yapmacıksız, sohbet eder gibi aktarılır | “Doğrusu, o gün çok korkmuştum.” |"
+    },
+    {
+      "h": "Sık karıştırılan çiftler",
+      "body": "- **Yalın ≠ duru:** Yalınlık süsün, duruluk fazlalığın olmamasıdır. “Ayın gümüş ışığı denize döküldü.” cümlesinde atılacak söz yoktur, duru sayılır; ama mecaz içerdiği için yalın değildir. “Yaklaşık on kadar kişi geldi.” ise yalındır ama duru değildir.\n- **Özlü ≠ kısa:** Özlülük, anlamın yoğunluğuyla ilgilidir. “Hava güzel.” kısadır ama özlü değildir; atasözleri hem kısa hem özlüdür.\n- **Duru ≠ özlü:** Duru metinden bir şey atılamaz; özlü metin ise okura söylediğinden fazlasını düşündürür."
+    },
+    {
+      "h": "Üslup: yazarın parmak izi",
+      "body": "**Üslup (biçem)**, yazarın söz varlığı, cümle yapısı, anlatım biçimi ve bakış açısı tercihlerinin bütünüdür. Aynı sahne iki farklı üslupla şöyle yazılabilir:\n\n- **1. metin:** “Yağmur başladı. Sokak boşaldı. Camın önünde bekledim.”\n- **2. metin:** “Gök, sabahtan beri biriktirdiği hüznü ince ince sokağa bıraktığında kaldırımlar bir anda sessizliğe gömüldü.”\n\nİlki kısa ve kurallı cümlelerle, birinci kişi ağzından, yalın bir dille yazılmıştır. İkincisi olayı dışarıdan, uzun ve betimleyici bir cümleyle anlatır; yağmuru adıyla söylemeden kişileştirme ve mecazla sezdirir.\n\n> Dikkat: Yazarın hangi konuları işlediği, karakterlerinin kimler olduğu **içerikle** ilgilidir. “Eserlerinde köy hayatını anlatır.” bir üslup özelliği değildir; “yöresel söyleyişlere yer verir” ise üsluptur."
+    },
+    {
+      "h": "Edebî dil, günlük dil, sosyal medya dili",
+      "body": "| Ölçüt | Edebî dil | Günlük dil | Sosyal medya dili |\n| --- | --- | --- | --- |\n| Amaç | Estetik etki, çağrışım | Hızlı ve doğal iletişim | Anlık paylaşım, etkileşim |\n| Söz varlığı | Mecaz, imge, özenli seçim | Sade, yer yer yöresel | Kısaltma (slm, tşk), emoji, yabancı sözcük |\n| Kurallar | Özenle uygulanır | Esnek, devrik cümle sık | Yazım ve noktalama çoğu kez ihmal edilir |\n\nTürkçeyi özenle kullanmak, yerleşmiş karşılığı olan yabancı sözcük yerine Türkçesini seçmeyi gerektirir: “online” yerine “çevrim içi”, “feedback” yerine “geri bildirim”, “e-mail” yerine “e-posta”. Emoji duyguyu hızla iletir; ama resmî bir yazıda duyguyu sözcüklerle anlatmalısın."
+    },
+    {
+      "h": "Öznel ve nesnel anlatım",
+      "body": "**Öznel** anlatım kişisel duygu, beğeni ve yorum içerir; kişiden kişiye değişir, kanıtlanamaz: “Romanın sonu çok etkileyici.” **Nesnel** anlatımın doğruluğu araştırılarak sınanabilir: “Roman üç bölümden oluşuyor.”\n\nAnı, otobiyografi ve denemede öznel yargılar sık görülür; haber ve ansiklopedi maddesinde ise nesnellik beklenir. Eleştiride öznel beğeni, metinden kanıtlarla desteklenmelidir.\n\n> Dikkat: Yanlış bilgi de nesneldir, çünkü doğruluğu kontrol edilebilir: “Türkiye'nin başkenti İstanbul'dur.” Öznellik için “bence” şart değildir; “sıkıcı, harika, ne yazık ki” gibi değer bildiren sözler de cümleyi öznel yapar."
+    },
+    {
+      "h": "Bir metni gerekçeli değerlendirmek",
+      "body": "Eleştiri metinlerinde ve TYT sorularında beğeni ya da eleştiri cümlesinin **dayanağını** bulman istenir:\n\n1. Yargıyı bul: “Oyun, ilk perdeden seyirciyi yakalıyor.”\n2. Gerekçeyi ara: “Perde açılır açılmaz kapı çalınıyor ve gerilim başlıyor.”\n3. Gerekçenin metinden somut bir kanıt mı yoksa yalnızca yeni bir beğeni mi olduğunu ayırt et.\n\n“Çok güzeldi, herkes okusun!” gibi gerekçesiz bir paylaşım beğeni bildirir ama nitelikli bir eleştiri sayılmaz.\n\n> TYT'de: “Söylenemez” sorusunda her seçeneği parçada kanıtla; kanıtını bulamadığın seçenek cevaptır."
+    }
+  ],
+  "keyPoints": [
+    "Duruluk: gereksiz sözcük ve tekrar olmaması. Yalınlık: süssüz, sanatsız, dolaysız anlatım.",
+    "Özlülük: az sözle çok anlam; kısa olmak tek başına özlülük değildir.",
+    "Açıklık: herkesin aynı anlamı çıkarması; akıcılık: metnin takılmadan okunması.",
+    "Özgünlük: konuya kendine özgü bakış; tutarlılık: düşünceler arasında çelişki olmaması; içtenlik: yapmacıksız, samimi anlatım.",
+    "Üslup (biçem): söz varlığı, cümle yapısı, anlatım biçimi ve bakış açısı tercihlerinin bütünü; işlenen konu üslup değildir.",
+    "Sosyal medya dilinde kısaltma, emoji, yabancı sözcük ve kural ihmali sık görülür; özenli Türkçe, yerleşmiş Türkçe karşılıkları seçer.",
+    "Öznel yargı kanıtlanamaz ve kişiye göre değişir; nesnel yargı sınanabilir. Yanlış bilgi de nesneldir.",
+    "Nitelikli eleştiri, beğeni ya da itirazını metinden somut kanıtlarla gerekçelendirir."
+  ],
+  "pitfalls": [
+    "Yalın ile duruyu karıştırmak: mecazlı ama fazlalıksız bir cümle durudur, yalın değildir.",
+    "Kısa her cümleyi özlü saymak: özlülük, anlamın yoğunluğuyla ilgilidir.",
+    "Yazarın işlediği konuyu, karakterlerini ya da dönemini üslup özelliği sanmak.",
+    "“Bence” gibi bir sözcük yoksa cümleyi nesnel saymak; “sıkıcı, harika, ne yazık ki” gibi değer yargıları da öznellik bildirir.",
+    "Yanlış bilgi içeren ya da “en” sözcüğü geçen her cümleyi öznel sanmak: doğruluğu sınanabiliyorsa nesneldir.",
+    "“Söylenemez” sorusunda genel olarak doğru görünen ama parçada kanıtı olmayan seçeneği gözden kaçırmak."
+  ],
+  "examples": [
+    {
+      "q": "Bir tiyatro eleştirisinden alınan şu kesitteki olumlu ve olumsuz yargıları dayanaklarıyla birlikte bul: “Oyunun ilk perdesi seyirciyi hemen yakalıyor. Perde açılır açılmaz kapı çalınıyor, ev halkı birbirine bakıyor ve kimse kapıyı açmaya cesaret edemiyor. Ne var ki ikinci perdede bu gerilim dağılıyor; karakterler aynı şikâyetleri uzun uzun tekrarlıyor.”",
+      "a": "1. **Yargıları ayıkla:** Olumlu yargı “İlk perde seyirciyi hemen yakalıyor.”, olumsuz yargı “İkinci perdede gerilim dağılıyor.” cümlesidir. “Ne var ki” bağlacı, görüşün olumsuza döndüğünü haber verir.\n2. **Olumlu yargının dayanağını bul:** Kapının çalınması ve kimsenin açmaya cesaret edememesi; bu, oyundan somut bir sahnedir.\n3. **Olumsuz yargının dayanağını bul:** Karakterlerin aynı şikâyetleri uzun uzun tekrarlaması.\n4. **Değerlendir:** İki yargı da oyundan somut örneklerle desteklendiği için bu kesit, gerekçeli ve nitelikli bir eleştiridir."
+    },
+    {
+      "q": "Aşağıdaki iki roman kesitini söz varlığı, cümle yapısı, anlatım biçimi ve bakış açısı yönünden karşılaştır.\n\nI. “Kapıyı açtı. Oda boştu. Masada soğumuş bir çay duruyordu.”\n\nII. “Kapıyı araladığında yıllardır kimsenin uğramadığı izlenimini veren oda, tozlu perdelerin süzdüğü solgun bir ışıkla karşıladı onu.”",
+      "a": "1. **Cümle yapısı:** I. kesitte üç kısa, kurallı cümle vardır. II. kesit tek, uzun ve devrik bir cümledir; yüklem (“karşıladı”) sonda değildir.\n2. **Söz varlığı:** I. kesitte gündelik, somut sözcükler kullanılmıştır. II. kesitte “tozlu, solgun” gibi sıfatlar ve odanın birini “karşılaması” gibi bir kişileştirme vardır.\n3. **Anlatım biçimi:** I. kesit tek bir eylemle (kapıyı açma) başlar, ardından odayı iki kısa cümleyle, ayrıntıya girmeden betimler (“Oda boştu.”, “Masada soğumuş bir çay duruyordu.”). II. kesit de odayı betimler ama bunu tek, uzun cümlede ayrıntılı ve imgeli bir dille yapar.\n4. **Bakış açısı:** İkisi de üçüncü kişi ağzından anlatılmıştır; fark bu noktada değildir.\n5. **Sonuç:** I. kesit yalın ve hızlı, II. kesit ayrıntılı ve imgeli bir üsluba sahiptir."
+    },
+    {
+      "q": "Şu paylaşımı Türkçenin özenli kullanımına uygun hâle getir: “slm arkadaşlar yarınki etkinlik online olcak feedbacklerinizi bekliyoruz 🙏”",
+      "a": "1. **Kısaltmayı aç:** “slm” yerine “Selam” yaz; cümle büyük harfle başlar.\n2. **Söyleyişe göre yazılmış sözcüğü düzelt:** “olcak” yerine “olacak” yaz.\n3. **Yabancı sözcüklerin yerine Türkçesini koy:** “online” yerine “çevrim içi”, “feedback” yerine “geri bildirim” kullan.\n4. **Emojiyi sözcükle anlat:** Teşekkür bildiren emoji yerine “teşekkür ederiz” yaz.\n5. **Noktalamayı ekle:** Hitaptan sonra virgül, cümle sonlarına nokta koy.\n\nSonuç: “Selam arkadaşlar, yarınki etkinlik çevrim içi olacak. Geri bildirimlerinizi bekliyoruz, teşekkür ederiz.”"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Çocukken her yaz dedemin bağına giderdik. Sabahları erkenden kalkar, üzüm salkımlarının arasında dolaşırdım. Dedem az konuşurdu ama bir şey söylediğinde hepimiz susardık. Bugün ne o bağ var ne de dedem. Yine de ne zaman bir salkım üzüm görsem o sabahları özlemle hatırlıyorum.\n\nBu parçanın anlatımıyla ilgili aşağıdakilerden hangisi söylenemez?",
+      "choices": [
+        "Birinci kişi ağzından anlatılmıştır.",
+        "Geçmişte yaşanmış anılara yer verilmiştir.",
+        "Nesnel bir anlatım tutumu benimsenmiştir.",
+        "Duygular yapmacıksız, içten bir dille aktarılmıştır.",
+        "Söz sanatlarına başvurulmadan yalın bir dil kullanılmıştır."
+      ],
+      "answer": 2,
+      "why": "Parça, yazarın çocukluk anılarını özlem duygusuyla aktaran öznel bir anlatımdır; nesnel bir tutumdan söz edilemez. Anlatım birinci kişi ağzındandır (giderdik, dolaşırdım), anılara dayanır, içtendir ve mecaz içermeyen yalın cümlelerle kurulmuştur."
+    },
+    {
+      "q": "Yazar, romanlarında Anadolu kasabalarının sıradan insanlarını anlatıyor. Cümleleri kısa ve kesik; okuru soluk soluğa bırakıyor. Kasaba ağzından aldığı sözcükleri çekinmeden metne taşıyor, bu da konuşmalara canlılık katıyor. Betimlemeye pek yer vermiyor; olayları art arda, hızla anlatmayı seçiyor.\n\nBu parçada sözü edilen yazarla ilgili aşağıdakilerden hangisi bir üslup özelliği değildir?",
+      "choices": [
+        "Kısa ve kesik cümleler kurması",
+        "Yöresel söyleyişlere yer vermesi",
+        "Betimlemeye az yer vermesi",
+        "Olayları hızlı bir tempoyla aktarması",
+        "Anadolu kasabalarının sıradan insanlarını konu edinmesi"
+      ],
+      "answer": 4,
+      "why": "Üslup; söz varlığı, cümle yapısı, anlatım biçimi ve bakış açısı tercihlerinden oluşur. Kısa cümleler (cümle yapısı), yöresel sözcükler (söz varlığı), az betimleme ve hızlı öyküleme (anlatım biçimi) üslupla ilgilidir. Yazarın hangi insanları anlattığı ise içerikle, yani konu seçimiyle ilgilidir."
+    },
+    {
+      "q": "Aşağıda aynı konuyu işleyen bir sosyal medya paylaşımı (I) ve bir deneme kesiti (II) verilmiştir.\n\nI. Bugün kütüphanede 3 saat ders çalıştım 📚 çok yoruldum ama değdi!! online kaynaklardan bile verimliydi, tşk kütüphane ekibi #motivasyon\n\nII. Kütüphane, sessizliğin bir öğretmen gibi insanı terbiye ettiği nadir yerlerden biridir. Orada geçirdiğim saatler bana yalnızca bilgi değil, sabır da kazandırdı. Belki de asıl öğrendiğim, acele etmeden düşünmekti.\n\nBu iki metnin dil ve anlatım özellikleriyle ilgili aşağıdakilerden hangisi söylenebilir?",
+      "choices": [
+        "I. metinde kısaltma, emoji ve yabancı sözcük gibi sosyal medya diline özgü ögeler varken II. metinde özenli bir dil kullanılmıştır.",
+        "Her iki metinde de benzetmeye dayalı, imgeli bir anlatım vardır.",
+        "I. metin nesnel, II. metin öznel bir anlatıma sahiptir.",
+        "II. metinde günlük konuşmaya özgü devrik cümleler ağırlıktadır.",
+        "I. metin, Türkçenin özenli kullanımı açısından II. metinden daha başarılıdır."
+      ],
+      "answer": 0,
+      "why": "I. metinde “tşk” kısaltması, emoji, “online” gibi yabancı bir sözcük, etiket ve özensiz noktalama vardır; II. metin kurallı cümlelerle ve özenli bir dille yazılmıştır. Benzetme yalnızca II. metindedir (bir öğretmen gibi). “Değdi, verimliydi” gibi değer yargıları taşıdığı için I. metin de özneldir."
+    },
+    {
+      "q": "(I) Yazarın otobiyografisi ilk kez 1998 yılında tek cilt olarak yayımlandı. (II) Kitap, yazarın çocukluğundan ilk romanını yazdığı yıllara kadar uzanıyor. (III) Kitap, kütüphanelerde en çok ödünç alınan eserler arasında yer alıyor. (IV) Ne var ki İstanbul bölümü, kitabın en sıkıcı kısmı. (V) Eser, yayımlandığı yıl bir ödüle değer görüldü.\n\nBu tanıtım yazısındaki numaralanmış cümlelerin hangisinde kişisel bir değerlendirme vardır?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 3,
+      "why": "IV. cümledeki “en sıkıcı” ifadesi, kişiden kişiye değişen bir beğeni yargısıdır. III. cümlede “en” sözcüğü geçse de bu bilgi ödünç alma kayıtlarıyla sınanabilir. Diğer cümleler de tarih, içerik ve ödül gibi kontrol edilebilir bilgiler verdiği için nesneldir."
+    },
+    {
+      "q": "Onun cümlelerinde tek bir fazlalık bulamazsınız; her sözcük yerini hak etmiştir, birini çıkarsanız cümle eksik kalır. Yine de bu cümleler süsten uzak değildir: Benzetmeler, kişileştirmeler ve beklenmedik imgeler okuru sık sık şaşırtır.\n\nBu parçada sözü edilen yazarın anlatımıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+      "choices": [
+        "Yalındır ama duru değildir.",
+        "Durudur ama yalın değildir.",
+        "Hem yalın hem durudur.",
+        "Ne duru ne de yalındır.",
+        "Akıcılıktan yoksun, kapalı bir anlatımdır."
+      ],
+      "answer": 1,
+      "why": "“Tek bir fazlalık bulamazsınız” yargısı duruluğu gösterir. Benzetme, kişileştirme ve imge ise anlatımın süslü olduğunu, yani yalın olmadığını gösterir. Parçada akıcılık ya da açıklıkla ilgili olumsuz bir yargı yoktur."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Anlatımın Özellikleri ve Üslup",
+      "subtitle": "Bir metin nasıl anlatır?",
+      "say": "Merhaba! Bir metni değerlendirirken yalnızca ne anlattığına değil, nasıl anlattığına da bakarız. Bu derste duruluktan yalınlığa anlatım özelliklerini, yazarın parmak izi sayılan üslubu, farklı dil türlerini ve öznel ile nesnel anlatımı birlikte öğreneceğiz. Hazırsan başlayalım."
+    },
+    {
+      "type": "bullets",
+      "title": "Sekiz anlatım özelliği",
+      "items": [
+        "Duruluk: gereksiz söz yok",
+        "Akıcılık: takılmadan okunur",
+        "Yalınlık: süssüz, sanatsız",
+        "Açıklık: tek ve net anlam",
+        "Özlülük: az sözle çok anlam",
+        "Özgünlük, tutarlılık, içtenlik"
+      ],
+      "say": "Duru bir metinde gereksiz sözcük ve tekrar bulunmaz. Akıcı metin takılmadan okunur, yalın metin ise süsten ve sanattan uzaktır. Açık anlatımda herkes aynı anlamı çıkarır, özlü anlatımda az sözle çok şey söylenir. Özgünlük kendine özgü bakışı, tutarlılık çelişkisizliği, içtenlik de samimiyeti anlatır."
+    },
+    {
+      "type": "compare",
+      "title": "Yalın mı, duru mu?",
+      "left": {
+        "label": "Yalınlık",
+        "items": [
+          "Süs ve sanat yok",
+          "Sözcükler gerçek anlamında",
+          "Sor: Mecaz var mı?"
+        ]
+      },
+      "right": {
+        "label": "Duruluk",
+        "items": [
+          "Gereksiz söz yok",
+          "Tekrar ve fazlalık yok",
+          "Sor: Atılacak söz var mı?"
+        ]
+      },
+      "say": "Bu ikisi sınavın en sevdiği tuzaktır. Yalınlık süsün yokluğudur, duruluk ise fazlalığın. Ayın gümüş ışığı denize döküldü cümlesinde atılacak söz yoktur, yani durudur; ama mecaz içerdiği için yalın değildir. Unutma, kısa bir cümle de her zaman özlü sayılmaz, özlülük anlamın yoğunluğuyla ilgilidir."
+    },
+    {
+      "type": "bullets",
+      "title": "Üslup: yazarın parmak izi",
+      "items": [
+        "Söz varlığı: sözcük seçimi",
+        "Cümle yapısı: kısa, uzun, devrik",
+        "Anlatım biçimi: öyküleme, betimleme",
+        "Bakış açısı: kimin ağzından?",
+        "Konu seçimi üslup değildir"
+      ],
+      "say": "Üslup, yazarın dili kullanma biçimidir. Hangi sözcükleri seçtiği, cümlelerini nasıl kurduğu, öykülemeyi mi betimlemeyi mi öne çıkardığı ve olayı kimin gözünden anlattığı üslubu oluşturur. Dikkat et, yazarın köy hayatını ya da savaşı anlatması içerikle ilgilidir, üslupla değil."
+    },
+    {
+      "type": "compare",
+      "title": "Edebî dil ve sosyal medya dili",
+      "left": {
+        "label": "Edebî dil",
+        "items": [
+          "Mecaz ve imge",
+          "Özenli sözcük seçimi",
+          "Yazım ve noktalama kurallı"
+        ]
+      },
+      "right": {
+        "label": "Sosyal medya dili",
+        "items": [
+          "Kısaltma ve emoji",
+          "Yabancı sözcükler",
+          "Kurallar çoğu kez ihmal edilir"
+        ]
+      },
+      "say": "Edebî dil estetik bir amaç taşır; mecazlara, imgelere ve özenli bir söz dizimine yaslanır. Günlük konuşma dili daha doğal ve esnektir. Sosyal medya dili ise hız peşindedir; kısaltmalar, emojiler ve yabancı sözcükler çoğalır. Türkçeyi özenle kullanmak için online yerine çevrim içi, feedback yerine geri bildirim gibi yerleşmiş karşılıkları seçebilirsin."
+    },
+    {
+      "type": "compare",
+      "title": "Öznel mi, nesnel mi?",
+      "left": {
+        "label": "Öznel",
+        "items": [
+          "Duygu, beğeni, yorum",
+          "Kişiden kişiye değişir",
+          "Kanıtlanamaz, tartışılabilir"
+        ]
+      },
+      "right": {
+        "label": "Nesnel",
+        "items": [
+          "Doğruluğu sınanabilir",
+          "Kişiye göre değişmez",
+          "Yanlış bilgi de nesneldir"
+        ]
+      },
+      "say": "Öznel bir yargı kişisel beğeni ve duygu taşır; kanıtlanamaz, tartışılabilir. Nesnel bir yargının doğruluğu ise araştırılarak sınanabilir. Ünlü bir tuzak var: Türkiye'nin başkenti İstanbul'dur cümlesi yanlıştır ama nesneldir, çünkü doğruluğu kontrol edilebilir. Ayrıca bence sözcüğü olmadan da bir cümle öznel olabilir."
+    },
+    {
+      "type": "steps",
+      "title": "Metni gerekçeli değerlendir",
+      "items": [
+        "Beğeni ya da eleştiri cümlesini bul",
+        "Yargının dayanağını metinde ara",
+        "Dayanak somut bir kanıt mı, sına"
+      ],
+      "say": "Bir eleştiri metninde önce yazarın yargısını bul; örneğin oyunun ilk perdesi seyirciyi yakalıyor. Sonra bu yargının dayanağını ara: perde açılır açılmaz kapının çalınması gibi somut bir kanıt var mı? Gerekçesiz bir çok güzeldi cümlesi beğeni bildirir ama nitelikli bir eleştiri sayılmaz."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Yalın: süssüz; duru: fazlalıksız",
+        "Özlü: az sözle çok anlam",
+        "Üslup: dil tercihlerinin bütünü",
+        "Konu seçimi üslup değildir",
+        "Yanlış bilgi de nesneldir",
+        "Yargıyı gerekçesiyle değerlendir"
+      ],
+      "say": "Toparlayalım. Yalınlık süssüzlük, duruluk fazlalıksızlıktır; özlülük ise kısalık değil, anlam yoğunluğudur. Üslup, yazarın dil tercihlerinin bütünüdür ve konu seçimini kapsamaz. Öznel ile nesneli ayırırken kanıtlanabilirliğe bak, sonra mini testle kendini dene!"
+    }
+  ]
+});
+
+TYT.topic({
+  "unit": "tr-9-t4",
+  "id": "tr-bagdasiklik-tutarlilik",
+  "title": "Bağdaşıklık ve Tutarlılık: Metni Bağlayan Dil Ögeleri",
+  "minutes": 45,
+  "level": 2,
+  "freq": 2,
+  "summary": "Metni yüzeyde bağlayan bağdaşıklık ögelerini (eksiltili yapı, bağlama, gönderim, değiştirim, sözcük bağdaşıklığı) ve anlam bütünlüğü demek olan tutarlılığı ayırt etmeyi, bu bilgiyi TYT paragraf sorularında kullanmayı öğreneceksin.",
+  "goals": [
+    "Bağdaşıklık ile tutarlılığı tanımlar ve örnek metinler üzerinden karşılaştırır.",
+    "Bir metindeki eksiltili yapı, bağlama, gönderim, değiştirim ve sözcük bağdaşıklığı ögelerini belirler.",
+    "Gönderim sözcüklerinin metinde hangi ögeyi ya da durumu gösterdiğini çözümler.",
+    "Boşluğa uygun bağlayıcı ifadeyi seçer ve akışı bozan cümleyi gerekçesiyle tespit eder.",
+    "Kendi yazı ve konuşmalarında bağdaşıklık ve bağlaşıklık ögelerini kurala uygun kullanır."
+  ],
+  "outcomes": [
+    {
+      "code": "TDE4.3",
+      "text": "9. sınıf, 4. tema (Dilin Zenginliği): Öz yaşam öyküsünü aktarmak için kendi üslup özelliklerini yansıtan yazısında kural uygulayabilme"
+    },
+    {
+      "code": "TDE3.3",
+      "text": "9. sınıf, 4. tema (Dilin Zenginliği): Konusunu dilin zenginliğinden yararlanarak oluşturduğu konuşmasında kural uygulayabilme"
+    },
+    {
+      "code": "TDE3.3",
+      "text": "10. sınıf, 2. tema (Kelimelerin Ritmi): Hazırlanan podcastleri sunarken kural uygulayabilme"
+    },
+    {
+      "code": "TDE3.3",
+      "text": "10. sınıf, 4. tema (Nesillerin Mirası): Dede Korkut hikâyelerinden birini canlandırdığı konuşmasında kural uygulayabilme"
+    },
+    {
+      "code": "TDE4.3",
+      "text": "12. sınıf, 1. tema (Benim Yolculuğum): Kariyer hedefleri, eğitim planları ve diğer kişisel gelişim hedeflerine yönelik yazısında kural uygulayabilme"
+    }
+  ],
+  "basis": "TDE3.3.6 ve TDE4.3.6 bağdaşıklık ögelerini kullanmayı ister; 9/T4 ve 10/T2'de bağdaşıklık ve bağlaşıklık unsurlarının doğru kullanımı, 12/T1'de eksiltili cümle/yapı, bağlama, gönderim, değiştirim ve sözcük bağdaşıklığı ögeleri açıkça sayılır; 9/T4 anahtar kavramı tutarlılık.",
+  "sections": [
+    {
+      "h": "Metni bir arada tutan iki bağ",
+      "body": "Bir forum yazısını ya da bir podcast dökümünü okurken cümlelerin birbirine eklemlendiğini hissedersin. Bu bağı iki kavramla açıklarız.\n\n**Bağdaşıklık**, metnin yüzeyindeki bağdır. Cümleler ek, bağlaç, zamir, tekrar edilen sözcük gibi dil ögeleriyle birbirine bağlanır. Bu ögeleri metinde gösterebilir, altlarını çizebilirsin.\n\n**Tutarlılık** ise metnin anlamındaki bağdır: dil ögeleri arasındaki mantıksal ve anlamsal bütünlük. Tutarlı bir metinde cümleler aynı konuya ve amaca hizmet eder, birbiriyle çelişmez, mantıklı bir sırayla ilerler.\n\n| | Bağdaşıklık | Tutarlılık |\n| --- | --- | --- |\n| Nerede? | Metnin yüzeyinde | Metnin anlamında |\n| Neyle kurulur? | Ek, bağlaç, zamir, sözcük | Konu birliği ve mantık sırası |\n| Sorulacak soru | Cümleler neyle bağlanmış? | Söylenenler birbirini tutuyor mu? |\n\n> Dikkat: İyi bir metinde ikisi birlikte bulunur ama biri diğerini garanti etmez."
+    },
+    {
+      "h": "Bağdaşıklığın beş ögesi",
+      "body": "Programda bağdaşıklık ögeleri beş başlıkta sayılır. Her birini iki cümlelik bir örnekle incele:\n\n1. **Eksiltili yapı:** İki cümlede ortak olan öge ikinci kez yazılmaz, okur onu önceki cümleden tamamlar. “Ben tarih bölümünü seçtim. Kardeşim ise biyolojiyi.” İkinci cümlede “seçti” yüklemi eksiltilmiştir.\n2. **Bağlama:** Bağlaçlar ve bağlama ifadeleri (ama, çünkü, bu nedenle, öte yandan, sonuç olarak) cümleler arasındaki ilişkiyi gösterir. “Kayıt cihazımız bozuldu. Bu nedenle podcast bölümünü bir hafta erteledik.”\n3. **Gönderim:** Zamirler ve işaret sözcükleri (o, bu, şu, böyle, kendisi) önceki ya da sonraki bir ögeyi gösterir. “Dede Korkut hikâyeleri yüzyıllarca ağızdan ağıza aktarıldı. Bunlar daha sonra yazıya geçirildi.” Burada “bunlar” geriye gönderir. “Dedem hep şunu söylerdi: Söz ağızdan bir kez çıkar.” cümlesinde ise “şunu” ileriye gönderir.\n4. **Değiştirim:** Aynı varlık tekrar edilmez, başka bir sözcük ya da sözcük grubuyla karşılanır. “Yunus Emre şiirlerini sade bir Türkçeyle yazdı. Büyük ozan, bu sayede geniş halk kesimlerine ulaştı.”\n5. **Sözcük bağdaşıklığı:** Sözcüğün tekrarı, eş anlamlısı ya da alt-üst anlamlısıyla kurulur. “Bahçeye lale ve sümbül diktik. Çiçekler nisanda açtı.” (lale ve sümbül alt, çiçek üst anlamlı) “Yarın sınavım var. Bu imtihana iyi hazırlandım.” (eş anlamlı)"
+    },
+    {
+      "h": "Bağlaşıklık: Ekler ve bağlaçlar",
+      "body": "Programda bağdaşıklıkla birlikte anılan **bağlaşıklık**, cümlelerin ve cümle parçalarının ekler ve bağlaçlar aracılığıyla birbirine bağlanmasıdır.\n\n- Eklerle: “Otobiyografimi yazarken çocukluk fotoğraflarıma baktım.” “Destanı okuyup sınıfa sundum.” Burada -ken ve -ip ekleri iki yargıyı tek cümlede birleştirir.\n- Bağlaçlarla: “Hem araştırdım hem de notlarımı düzenledim.” “Sunuma geç kaldım çünkü otobüs gelmedi.”\n\n> Dikkat: Ortak öge her iki yargıya uymuyorsa bağ kopar. “Sanata ilgi duyuyor ve seviyor.” cümlesinde ortak öge “sanata”, “seviyor” yüklemine uymaz; bu yüklem “sanatı” biçimini ister. Doğrusu “Sanata ilgi duyuyor ve onu seviyor.” olmalıdır. Bu tür hataları anlatım bozuklukları konusunda ayrıntılı göreceksin."
+    },
+    {
+      "h": "Bağdaşık ama tutarsız metin",
+      "body": "Bir metin dil ögeleriyle bağlanmış olduğu hâlde tutarsız olabilir. Şu forum yazısına bak:\n\n“Dün kütüphaneye gittim. Kütüphanenin bahçesinde kediler vardı. Kediler günün büyük bölümünü uyuyarak geçirir. Uyku düzeni sınav başarısını etkiler.”\n\nHer cümle bir öncekine tekrar edilen bir sözcükle bağlanmış, yani metin **bağdaşık**. Ama ortada tek bir konu ve amaç yok; metin **tutarsız**.\n\nTersi de olur: “Hava karardı. Sokak lambaları yandı. Çocuklar evlerine döndü.” Bu cümlelerde hiç bağlaç yoktur, yine de olaylar mantıklı bir sırayla ilerlediği için metin tutarlıdır."
+    },
+    {
+      "h": "TYT'de nasıl sorulur?",
+      "body": "Bu konu paragraf sorularında dört kalıpta karşına çıkar:\n\n1. **Boşluğa gelecek bağlayıcı:** Boşluktan önceki ve sonraki cümlenin ilişkisini adlandır. Karşıtlık varsa ama, oysa; neden-sonuç varsa çünkü, bu nedenle; örnek veriliyorsa örneğin; farklı bir açı varsa öte yandan; özetleme varsa kısacası, sonuç olarak gelir.\n2. **“Bu” neyi gösteriyor?** Aday ögeyi gönderim sözcüğünün yerine koyarak oku. Cümle anlamlı kalıyorsa doğru ögeyi bulmuşsundur. “Bu” tek bir sözcüğü de bütün bir durumu da gösterebilir.\n3. **Akışı bozan cümle:** “Bu nedenle”, “bunun üzerine”, “o” gibi bir ifade önceki cümleyle bağ kuramıyorsa ya o cümle konudan sapmıştır ya da araya konu dışı bir cümle girmiştir. Şüphelendiğin cümleyi çıkarıp yeniden oku; akış düzeliyorsa aradığın cümle odur. Bu soru tipini paragrafın yapısı konusunda da çalışacaksın.\n4. **Bağdaşık ama tutarsız metin:** Sözcük tekrarlarına aldanma; cümlelerin aynı ana düşünceye hizmet edip etmediğine bak."
+    }
+  ],
+  "keyPoints": [
+    "Bağdaşıklık: Cümlelerin ek, bağlaç, zamir ve sözcük gibi dil ögeleriyle yüzeyde birbirine bağlanması.",
+    "Tutarlılık: Dil ögeleri arasındaki mantıksal ve anlamsal bütünlük; konu birliği, çelişkisizlik ve mantıklı sıra.",
+    "Beş bağdaşıklık ögesi: eksiltili yapı, bağlama, gönderim, değiştirim, sözcük bağdaşıklığı.",
+    "Eksiltili yapı: Ortak öge ikinci kez yazılmaz, okur onu önceki cümleden tamamlar.",
+    "Bağlama ifadeleri ilişkiyi adlandırır: ama ve oysa karşıtlık, çünkü ve bu nedenle neden-sonuç, öte yandan farklı bir açı, kısacası ve sonuç olarak özet bildirir.",
+    "Gönderim: o, bu, şu, böyle, kendisi gibi sözcükler önceki ögeyi (geri gönderim) ya da sonraki ögeyi (ileri gönderim) gösterir.",
+    "Değiştirim: Aynı varlık başka bir adla anılır: Yunus Emre → büyük ozan.",
+    "Sözcük bağdaşıklığı: tekrar, eş anlamlı (sınav, imtihan) ve alt-üst anlamlı (lale, çiçek) sözcüklerle kurulur.",
+    "Bağlaşıklık: Ekler (-ip, -ken, -ince) ve bağlaçlar (ama, çünkü, hem... hem) cümleleri ve yargıları birbirine bağlar.",
+    "Bağdaşık bir metin tutarsız, bağlacı olmayan bir metin tutarlı olabilir; asıl ölçüt anlam bütünlüğüdür."
+  ],
+  "pitfalls": [
+    "Sözcük tekrarı gördüğün her metni tutarlı sanmak: Tekrar bağdaşıklık sağlar ama konu birliğini garanti etmez.",
+    "“Bu” sözcüğünün hep en yakın sözcüğü gösterdiğini düşünmek: Çoğu zaman önceki cümlede anlatılan bütün bir durumu gösterir; adayları yerine koyarak dene.",
+    "Boşluk sorusunda bağlacı anlamına bakmadan seçmek: “Oysa” karşıtlık, “bu nedenle” sonuç, “örneğin” örnekleme, “kısacası” özetleme bildirir.",
+    "Değiştirimi yeni bir kişiye geçiş sanmak: “Yunus Emre” yerine “büyük ozan” denmesi konunun değiştiği anlamına gelmez.",
+    "Akışı bozan cümle sorusunda bağı kopuk görünen cümleyi hemen işaretlemek: Sorun bazen o cümlede değil, araya giren bir önceki cümlededir.",
+    "Ortak ögeyi her iki yükleme uymadığı hâlde eksiltmek: “Sanata ilgi duyuyor ve seviyor.” bir anlatım bozukluğudur."
+  ],
+  "examples": [
+    {
+      "q": "Destanlarla ilgili bir sunum metninden alınan parça: “Destanlar, bir milletin ortak hafızasını taşır. ( ) Oğuz Kağan Destanı, Oğuzların kökenini, yaşayışını ve devlet anlayışını yansıtır.” Boşluğa “Örneğin”, “Oysa” ve “Bu nedenle” ifadelerinden hangisi getirilmelidir?",
+      "a": "1. İlk cümleyi adlandır: Destanların tümüyle ilgili **genel** bir yargı bildiriyor.\n2. İkinci cümleyi adlandır: Söz konusu olan tek bir destandır (Oğuz Kağan Destanı). Yani genel yargıya **somut bir örnek** veriliyor.\n3. İlişki genelden örneğe doğru olduğu için boşluğa “Örneğin” gelmelidir.\n4. Çeldiricileri ele: “Oysa” karşıtlık bildirir ama iki cümle birbiriyle çelişmiyor. “Bu nedenle” ise ikinci cümleyi birincinin sonucu gibi gösterir; oysa bir destanın Oğuzları yansıtması, destanların ortak hafıza taşımasının sonucu değildir.\n\nCevap: Örneğin."
+    },
+    {
+      "q": "Bir otobiyografiden alınan parça: “Çocukluğum, babamın görevi nedeniyle iki yılda bir başka şehre taşınarak geçti. Bu, yeni arkadaşlar edinmeyi bana erken yaşta öğretti.” Parçadaki “Bu” sözcüğü neyi göstermektedir?",
+      "a": "1. “Bu” bir gönderim sözcüğüdür ve geriye, önceki cümleye bakar.\n2. Aday ögeleri sırala: “çocukluğum”, “babamın görevi”, “iki yılda bir başka şehre taşınmak”.\n3. Her adayı “Bu” sözcüğünün yerine koyarak oku. “Babamın görevi bana arkadaş edinmeyi öğretti.” zorlama bir anlam verir. “Çocukluğum öğretti.” belirsiz kalır. Oysa “İki yılda bir taşınmak bana yeni arkadaşlar edinmeyi erken yaşta öğretti.” cümlesi doğal ve mantıklıdır.\n4. Demek ki “Bu”, tek bir sözcüğü değil, önceki cümlede anlatılan **durumu** gösterir.\n\nCevap: İki yılda bir başka şehre taşınmak."
+    },
+    {
+      "q": "Bir okul forumuna yazılan paylaşım: “(I) Okulumuzun kütüphanesi geçen ay yenilendi. (II) Eski rafların bir kısmının yerine geniş çalışma masaları kondu. (III) Bu nedenle tarihî romanları okumayı çok severim. (IV) Masaların yanına şarj prizleri de eklendi. (V) Artık teneffüslerde burası hiç boş kalmıyor.” Numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+      "a": "1. Bağlama ve gönderim ifadelerini işaretle: III'te “Bu nedenle”, V'te “burası”.\n2. “Bu nedenle” bir önceki cümlede bir neden ister. II'de çalışma masalarının konduğu söyleniyor; bu, tarihî roman sevmenin nedeni olamaz. Bağ kopuktur.\n3. III, konu bakımından da kütüphanenin yenilenmesinden kişisel okuma zevkine sapıyor.\n4. Sağlamasını yap: III çıkarılınca I, II, IV ve V sorunsuz ilerler; V'teki “burası” da kütüphaneyi gösterir.\n\nCevap: III. cümle."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Bir forum yazısından alınan parça:\n\n“Pek çok öğrenci, sınavdan önceki gece sabaha kadar çalışmanın işe yaradığını düşünüyor. ( ) Uzmanlar, uykusuz kalmanın dikkati ve hatırlama becerisini zayıflattığını vurguluyor.”\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "choices": [
+        "Örneğin",
+        "Bu nedenle",
+        "Oysa",
+        "Kısacası",
+        "Üstelik"
+      ],
+      "answer": 2,
+      "why": "İlk cümle öğrencilerin inancını, ikinci cümle bu inanca ters düşen uzman görüşünü veriyor; ilişki karşıtlıktır ve boşluğa “Oysa” gelir. “Bu nedenle” uzman görüşünü öğrencilerin inancının sonucu gibi gösterir, “Üstelik” aynı yönde ekleme yapar. “Örneğin” ve “Kısacası” ise örnekleme ve özetleme bildirir; parçada bu ilişkiler yoktur."
+    },
+    {
+      "q": "Destanlarla ilgili bir sunum metninden alınan parça:\n\n“Destanlar, yazının yaygınlaşmasından önce kuşaktan kuşağa sözlü olarak aktarıldı. Bu, anlatıcıların zamanla bazı ayrıntıları değiştirmesine yol açtı. Bu yüzden aynı destanın farklı anlatımlarına rastlıyoruz.”\n\nParçadaki ilk “Bu” sözcüğüyle gösterilen aşağıdakilerden hangisidir?",
+      "choices": [
+        "Destanların kuşaktan kuşağa sözlü olarak aktarılması",
+        "Yazının yaygınlaşması",
+        "Anlatıcıların bazı ayrıntıları değiştirmesi",
+        "Aynı destanın farklı anlatımlarının bulunması",
+        "Destanların yazıya geçirilmesi"
+      ],
+      "answer": 0,
+      "why": "“Bu” geri gönderim yapar ve önceki cümlede anlatılan durumu gösterir. Yerine koyarak dene: “Destanların sözlü aktarılması, anlatıcıların ayrıntıları değiştirmesine yol açtı.” cümlesi anlamlıdır. Ayrıntıların değişmesi ve farklı anlatımların ortaya çıkması bu durumun sonuçlarıdır; yazının yaygınlaşması değişikliğe yol açan şey değildir, destanların yazıya geçirilmesinden ise parçada söz edilmez."
+    },
+    {
+      "q": "Bir otobiyografiden alınan parça:\n\n“Çocukluğumu Trabzon'da, dedemin çay bahçesinde geçirdim. Annem öğretmenlik yapıyordu, babam da balıkçılık. Dedem bana sabırlı olmayı öğretti. O yaşlı adamın sözleri hâlâ kulağımdadır.”\n\nBu parçayla ilgili aşağıdakilerden hangisi söylenemez?",
+      "choices": [
+        "İkinci cümlede, iki yargıda ortak olan yüklem tekrar edilmemiştir.",
+        "“O yaşlı adam” sözü, dedeyi başka bir adla karşılayan bir değiştirim örneğidir.",
+        "“Dede” sözcüğünün tekrarı, cümleler arasında sözcük bağdaşıklığı sağlamıştır.",
+        "Üçüncü cümledeki “bana” sözcüğü, anlatıcının kendisini göstermektedir.",
+        "Son cümledeki “O” sözcüğü, ikinci cümlede sözü edilen babayı göstermektedir."
+      ],
+      "answer": 4,
+      "why": "Son cümledeki “O yaşlı adam”, hemen önceki cümlede anlatıcıya sabrı öğreten dedeyi gösterir; babaya gönderme yapmaz. İkinci cümlede ortak yüklem “yapıyordu” eksiltilmiş, “dede” sözcüğü tekrarlanmış, “bana” anlatıcıyı göstermiş, dede de “yaşlı adam” diye değiştirimle anılmıştır; bu yüzden diğer yargılar doğrudur."
+    },
+    {
+      "q": "Bir podcast bölümünün dökümünden alınan parça:\n\n“(I) Bu bölümde sizlere Dede Korkut hikâyelerinden Deli Dumrul'u anlatacağız. (II) Deli Dumrul, kuru bir çayın üzerine köprü kurar; geçenden de geçmeyenden de zorla para alır. (III) Bir gün bir yiğidin öldüğünü ve canını Azrail'in aldığını duyunca Azrail'e meydan okur. (IV) Dede Korkut hikâyeleri, Oğuz boylarının yaşayışı hakkında da değerli bilgiler verir. (V) Bunun üzerine Azrail ona görünür ve canını almak ister.”\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "answer": 3,
+      "why": "V. cümledeki “Bunun üzerine” ifadesi, Deli Dumrul'un Azrail'e meydan okumasını, yani III. cümleyi göstermelidir. Araya giren IV. cümle olay akışından Dede Korkut hikâyeleri hakkında genel bir bilgiye sapar ve bu gönderimi koparır. IV çıkarılınca III ile V doğrudan bağlanır ve anlatım akıcı hâle gelir."
+    },
+    {
+      "q": "Bir öğrenci forumunda paylaşılan aşağıdaki metinlerden hangisi, cümleleri dil ögeleriyle birbirine bağlanmış olduğu hâlde tutarlı değildir?",
+      "choices": [
+        "Sınav haftası yaklaşıyor. Bu yüzden çalışma programımı yeniden düzenledim. Artık her akşam iki saatimi konu tekrarına ayırıyorum.",
+        "Dün yeni bir telefon aldım. Telefonların fiyatları her yıl artıyor. Fiyat etiketlerini sarı kâğıda basan marketler hemen dikkat çekiyor. Sarı, en sevdiğim renktir.",
+        "Kütüphanede sessizlik kuralı var. Yine de bazı öğrenciler yüksek sesle konuşuyor. Bu durum, çalışmak isteyenleri rahatsız ediyor.",
+        "Otobiyografimi yazarken eski fotoğraflarıma baktım. Onlar bana unuttuğum anıları hatırlattı. Böylece metnim daha ayrıntılı oldu.",
+        "Okulumuzda bir podcast kulübü kuruldu. Kulüp üyeleri her hafta yeni bir bölüm kaydediyor. İlk bölümün konusu Türk destanlarıydı."
+      ],
+      "answer": 1,
+      "why": "Telefonla başlayan paylaşımda cümleler “telefon”, “fiyat” ve “sarı” sözcüklerinin tekrarıyla birbirine bağlanmıştır; yani metin bağdaşıktır. Ancak konu telefondan fiyat artışına, oradan market etiketlerine ve sevilen renge kayar; ortak bir konu ve amaç olmadığı için metin tutarsızdır. Diğer paylaşımlarda tek bir konu mantıklı bir sırayla gelişir."
+    }
+  ],
+  "video": [
+    {
+      "type": "intro",
+      "title": "Bağdaşıklık ve Tutarlılık",
+      "subtitle": "Metni bağlayan dil ögeleri",
+      "say": "Merhaba! Bir metni okurken cümlelerin birbirine sıkı sıkı bağlı olduğunu hissedersin. Bugün bu bağı kuran dil ögelerini ve metnin anlam bütünlüğünü inceleyeceğiz. Bu bilgi, sınavdaki paragraf sorularında sana çok zaman kazandıracak."
+    },
+    {
+      "type": "compare",
+      "title": "İki bağ: Yüzey ve anlam",
+      "left": {
+        "label": "Bağdaşıklık",
+        "items": [
+          "Metnin yüzeyindeki bağ",
+          "Ek, bağlaç, zamir, sözcük",
+          "Gözle görülür, işaretlenir"
+        ]
+      },
+      "right": {
+        "label": "Tutarlılık",
+        "items": [
+          "Metnin anlamındaki bağ",
+          "Mantıksal ve anlamsal bütünlük",
+          "Konu birliği, çelişkisizlik"
+        ]
+      },
+      "say": "Bağdaşıklık, metnin yüzeyindeki bağdır. Cümleler ekler, bağlaçlar, zamirler ve tekrar edilen sözcüklerle birbirine bağlanır; bunları metinde gösterebilirsin. Tutarlılık ise dil ögeleri arasındaki mantıksal ve anlamsal bütünlüktür. Yani cümleler aynı konuya hizmet eder, çelişmez ve mantıklı bir sırayla ilerler."
+    },
+    {
+      "type": "bullets",
+      "title": "Bağdaşıklığın beş ögesi",
+      "items": [
+        "Eksiltili yapı: Ortak öge tekrar edilmez",
+        "Bağlama: ama, çünkü, bu nedenle, sonuç olarak",
+        "Gönderim: o, bu, şu, böyle, kendisi",
+        "Değiştirim: Yunus Emre yerine büyük ozan",
+        "Sözcük bağdaşıklığı: tekrar, eş ve alt-üst anlam"
+      ],
+      "say": "Bağdaşıklığın beş ögesi var. Eksiltili yapıda ortak öge ikinci kez yazılmaz. Bağlamada ama, çünkü, bu nedenle gibi ifadeler cümleleri bağlar. Gönderimde o, bu, şu gibi sözcükler başka bir ögeyi gösterir. Değiştirimde aynı varlığa başka bir ad verilir. Sözcük bağdaşıklığında ise tekrar, eş anlamlı ve alt üst anlamlı sözcükler kullanılır."
+    },
+    {
+      "type": "example",
+      "title": "Ögeleri bul",
+      "q": "“Yunus Emre sade bir Türkçeyle yazdı. Büyük ozan, bu sayede halka ulaştı.” Hangi ögeler var?",
+      "a": "“Büyük ozan” değiştirimdir; “bu sayede” hem gönderim hem bağlama ögesidir.",
+      "say": "Şu iki cümleye bak. İkinci cümlede Yunus Emre adı tekrar edilmemiş, onun yerine büyük ozan denmiş; bu bir değiştirimdir. Bu sayede ifadesi ise sade bir Türkçeyle yazmayı gösterir; hem gönderim yapar hem de iki cümle arasında sonuç ilişkisi kurar."
+    },
+    {
+      "type": "bullets",
+      "title": "Bağlaşıklık: Ekler ve bağlaçlar",
+      "items": [
+        "-ken, -ip, -ince ekleri yargıları birleştirir",
+        "Örnek: Yazarken fotoğraflara baktım.",
+        "Bağlaçlar: ve, ama, çünkü, hem... hem",
+        "Ortak öge iki yükleme de uymalı"
+      ],
+      "say": "Bağlaşıklıkta cümleler ekler ve bağlaçlarla bağlanır. Otobiyografimi yazarken fotoğraflara baktım cümlesinde ken eki iki yargıyı tek cümlede birleştirir. Ve, ama, çünkü gibi bağlaçlar da aynı işi görür. Dikkat et, ortak bir öge kullanıyorsan iki yükleme de uymalı; yoksa anlatım bozukluğu oluşur."
+    },
+    {
+      "type": "example",
+      "title": "Bağdaşık ama tutarsız",
+      "q": "Dün kütüphaneye gittim. Kütüphanenin bahçesinde kediler vardı. Kediler çok uyur. Uyku sınav başarısını etkiler. Bu metin tutarlı mı?",
+      "a": "Hayır. Tekrarlarla bağlanmış ama tek bir konusu yok: bağdaşık ama tutarsız.",
+      "say": "Bu kısa metne dikkat et. Her cümle bir öncekine tekrar edilen bir sözcükle bağlanmış: kütüphane, kedi, uyku. Yani metin bağdaşık. Ama ortada tek bir konu ve amaç yok, bu yüzden metin tutarsız. Bağlayıcı sözcükler tek başına yetmez; asıl ölçüt anlam bütünlüğüdür."
+    },
+    {
+      "type": "steps",
+      "title": "TYT'de çözüm adımları",
+      "items": [
+        "Boşluk: İki cümlenin ilişkisini adlandır",
+        "Bağlayıcıyı bu ilişkiye göre seç",
+        "“Bu” sorusu: Adayı yerine koyup oku",
+        "Akış: Kopuk gönderimi işaretle",
+        "Şüpheli cümleyi çıkar, yeniden oku"
+      ],
+      "say": "Sınavda boşluk sorusu gelirse önce iki cümlenin ilişkisini adlandır: karşıtlık mı, neden sonuç mu, örnek mi? Sonra bağlayıcıyı buna göre seç. Bu sözcüğü sorulursa aday ögeyi yerine koyup oku. Akışı bozan cümlede kopuk gönderimi işaretle, şüpheli cümleyi çıkarıp metni yeniden oku; akış düzeliyorsa doğru cümleyi bulmuşsundur."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "items": [
+        "Bağdaşıklık: yüzeydeki dil bağı",
+        "Tutarlılık: mantıksal ve anlamsal bütünlük",
+        "Eksiltili yapı, bağlama, gönderim, değiştirim, sözcük",
+        "Bağlaşıklık: ekler ve bağlaçlar",
+        "Bağdaşık metin tutarsız olabilir"
+      ],
+      "say": "Özetleyelim. Bağdaşıklık metnin yüzeyindeki dil bağıdır, tutarlılık ise anlam bütünlüğüdür. Beş bağdaşıklık ögesini ve ek ile bağlaçlarla kurulan bağlaşıklığı artık tanıyorsun. Unutma, cümleler birbirine bağlı görünse bile ortak bir konu yoksa metin tutarsızdır. Şimdi mini testle kendini dene!"
+    }
+  ]
+});
+
